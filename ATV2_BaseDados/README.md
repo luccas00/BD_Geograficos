@@ -134,11 +134,6 @@ As duas regras espaciais são aplicadas por triggers no momento de inserção/al
 
 Toda a documentação da base, atributos, domínios, relacionamentos, qualidade, limitações e exemplos está no arquivo [`DICIONARIO.md`](DICIONARIO.md).
 
-## Como citar
-
-> CARNEIRO, Luccas Vinicius Prudencio Aliani Santos; PREENCHER SEGUNDO INTEGRANTE. Base Geográfica Sintética de Acessibilidade a Serviços de Saúde. Trabalho da disciplina CSI803 — Banco de Dados Geográficos, UFOP, 2026.
-
-
 ## Validação final antes da entrega
 
 Execute o teste em um banco PostGIS limpo antes do envio:
