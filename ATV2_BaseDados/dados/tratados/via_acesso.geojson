@@ -1,0 +1,7812 @@
+{
+  "type": "FeatureCollection",
+  "name": "synthetic",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::31983"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 1,
+        "bairro_id": 1,
+        "nome": "Via de Acesso 001",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            688830.0,
+            7805429.797
+          ],
+          [
+            689710.0,
+            7805429.797
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 2,
+        "bairro_id": 1,
+        "nome": "Via de Acesso 002",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            688830.0,
+            7805828.543
+          ],
+          [
+            689710.0,
+            7805828.543
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 3,
+        "bairro_id": 1,
+        "nome": "Via de Acesso 003",
+        "categoria": "local",
+        "pavimentada": true,
+        "velocidade_max_kmh": 30,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            688830.0,
+            7805606.26
+          ],
+          [
+            689710.0,
+            7805606.26
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 4,
+        "bairro_id": 1,
+        "nome": "Via de Acesso 004",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            688830.0,
+            7805812.818
+          ],
+          [
+            689710.0,
+            7805812.818
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 5,
+        "bairro_id": 1,
+        "nome": "Via de Acesso 005",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            688830.0,
+            7806057.015
+          ],
+          [
+            689710.0,
+            7806057.015
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 6,
+        "bairro_id": 1,
+        "nome": "Via de Acesso 006",
+        "categoria": "local",
+        "pavimentada": true,
+        "velocidade_max_kmh": 30,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            689381.889,
+            7805349.0
+          ],
+          [
+            689381.889,
+            7806229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 7,
+        "bairro_id": 1,
+        "nome": "Via de Acesso 007",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            689141.592,
+            7805349.0
+          ],
+          [
+            689141.592,
+            7806229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 8,
+        "bairro_id": 1,
+        "nome": "Via de Acesso 008",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            689275.522,
+            7805349.0
+          ],
+          [
+            689275.522,
+            7806229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 9,
+        "bairro_id": 1,
+        "nome": "Via de Acesso 009",
+        "categoria": "local",
+        "pavimentada": true,
+        "velocidade_max_kmh": 30,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            688969.186,
+            7805349.0
+          ],
+          [
+            688969.186,
+            7806229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 10,
+        "bairro_id": 1,
+        "nome": "Via de Acesso 010",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            689506.285,
+            7805349.0
+          ],
+          [
+            689506.285,
+            7806229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 11,
+        "bairro_id": 2,
+        "nome": "Via de Acesso 011",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            689830.0,
+            7805872.891
+          ],
+          [
+            690710.0,
+            7805872.891
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 12,
+        "bairro_id": 2,
+        "nome": "Via de Acesso 012",
+        "categoria": "local",
+        "pavimentada": true,
+        "velocidade_max_kmh": 30,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            689830.0,
+            7805694.657
+          ],
+          [
+            690710.0,
+            7805694.657
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 13,
+        "bairro_id": 2,
+        "nome": "Via de Acesso 013",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            689830.0,
+            7806049.158
+          ],
+          [
+            690710.0,
+            7806049.158
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 14,
+        "bairro_id": 2,
+        "nome": "Via de Acesso 014",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            689830.0,
+            7805408.003
+          ],
+          [
+            690710.0,
+            7805408.003
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 15,
+        "bairro_id": 2,
+        "nome": "Via de Acesso 015",
+        "categoria": "local",
+        "pavimentada": false,
+        "velocidade_max_kmh": 30,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            689830.0,
+            7806204.91
+          ],
+          [
+            690710.0,
+            7806204.91
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 16,
+        "bairro_id": 2,
+        "nome": "Via de Acesso 016",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            690461.671,
+            7805349.0
+          ],
+          [
+            690461.671,
+            7806229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 17,
+        "bairro_id": 2,
+        "nome": "Via de Acesso 017",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            690046.734,
+            7805349.0
+          ],
+          [
+            690046.734,
+            7806229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 18,
+        "bairro_id": 2,
+        "nome": "Via de Acesso 018",
+        "categoria": "local",
+        "pavimentada": true,
+        "velocidade_max_kmh": 30,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            690470.12,
+            7805349.0
+          ],
+          [
+            690470.12,
+            7806229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 19,
+        "bairro_id": 2,
+        "nome": "Via de Acesso 019",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            690563.865,
+            7805349.0
+          ],
+          [
+            690563.865,
+            7806229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 20,
+        "bairro_id": 2,
+        "nome": "Via de Acesso 020",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            690573.916,
+            7805349.0
+          ],
+          [
+            690573.916,
+            7806229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 21,
+        "bairro_id": 3,
+        "nome": "Via de Acesso 021",
+        "categoria": "local",
+        "pavimentada": true,
+        "velocidade_max_kmh": 30,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            690830.0,
+            7805758.332
+          ],
+          [
+            691710.0,
+            7805758.332
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 22,
+        "bairro_id": 3,
+        "nome": "Via de Acesso 022",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            690830.0,
+            7805429.956
+          ],
+          [
+            691710.0,
+            7805429.956
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 23,
+        "bairro_id": 3,
+        "nome": "Via de Acesso 023",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            690830.0,
+            7805371.534
+          ],
+          [
+            691710.0,
+            7805371.534
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 24,
+        "bairro_id": 3,
+        "nome": "Via de Acesso 024",
+        "categoria": "local",
+        "pavimentada": true,
+        "velocidade_max_kmh": 30,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            690830.0,
+            7805397.738
+          ],
+          [
+            691710.0,
+            7805397.738
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 25,
+        "bairro_id": 3,
+        "nome": "Via de Acesso 025",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            690830.0,
+            7806051.869
+          ],
+          [
+            691710.0,
+            7806051.869
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 26,
+        "bairro_id": 3,
+        "nome": "Via de Acesso 026",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            691417.176,
+            7805349.0
+          ],
+          [
+            691417.176,
+            7806229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 27,
+        "bairro_id": 3,
+        "nome": "Via de Acesso 027",
+        "categoria": "local",
+        "pavimentada": true,
+        "velocidade_max_kmh": 30,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            691683.771,
+            7805349.0
+          ],
+          [
+            691683.771,
+            7806229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 28,
+        "bairro_id": 3,
+        "nome": "Via de Acesso 028",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            690928.376,
+            7805349.0
+          ],
+          [
+            690928.376,
+            7806229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 29,
+        "bairro_id": 3,
+        "nome": "Via de Acesso 029",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            691325.233,
+            7805349.0
+          ],
+          [
+            691325.233,
+            7806229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 30,
+        "bairro_id": 3,
+        "nome": "Via de Acesso 030",
+        "categoria": "local",
+        "pavimentada": false,
+        "velocidade_max_kmh": 30,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            691436.47,
+            7805349.0
+          ],
+          [
+            691436.47,
+            7806229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 31,
+        "bairro_id": 4,
+        "nome": "Via de Acesso 031",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            691830.0,
+            7805519.199
+          ],
+          [
+            692710.0,
+            7805519.199
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 32,
+        "bairro_id": 4,
+        "nome": "Via de Acesso 032",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            691830.0,
+            7805694.017
+          ],
+          [
+            692710.0,
+            7805694.017
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 33,
+        "bairro_id": 4,
+        "nome": "Via de Acesso 033",
+        "categoria": "local",
+        "pavimentada": true,
+        "velocidade_max_kmh": 30,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            691830.0,
+            7805707.706
+          ],
+          [
+            692710.0,
+            7805707.706
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 34,
+        "bairro_id": 4,
+        "nome": "Via de Acesso 034",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            691830.0,
+            7805608.976
+          ],
+          [
+            692710.0,
+            7805608.976
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 35,
+        "bairro_id": 4,
+        "nome": "Via de Acesso 035",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            691830.0,
+            7805973.218
+          ],
+          [
+            692710.0,
+            7805973.218
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 36,
+        "bairro_id": 4,
+        "nome": "Via de Acesso 036",
+        "categoria": "local",
+        "pavimentada": true,
+        "velocidade_max_kmh": 30,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            691873.09,
+            7805349.0
+          ],
+          [
+            691873.09,
+            7806229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 37,
+        "bairro_id": 4,
+        "nome": "Via de Acesso 037",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            692150.484,
+            7805349.0
+          ],
+          [
+            692150.484,
+            7806229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 38,
+        "bairro_id": 4,
+        "nome": "Via de Acesso 038",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            692649.492,
+            7805349.0
+          ],
+          [
+            692649.492,
+            7806229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 39,
+        "bairro_id": 4,
+        "nome": "Via de Acesso 039",
+        "categoria": "local",
+        "pavimentada": true,
+        "velocidade_max_kmh": 30,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            692632.366,
+            7805349.0
+          ],
+          [
+            692632.366,
+            7806229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 40,
+        "bairro_id": 4,
+        "nome": "Via de Acesso 040",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            692496.378,
+            7805349.0
+          ],
+          [
+            692496.378,
+            7806229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 41,
+        "bairro_id": 5,
+        "nome": "Via de Acesso 041",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            692830.0,
+            7806066.943
+          ],
+          [
+            693710.0,
+            7806066.943
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 42,
+        "bairro_id": 5,
+        "nome": "Via de Acesso 042",
+        "categoria": "local",
+        "pavimentada": true,
+        "velocidade_max_kmh": 30,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            692830.0,
+            7805684.558
+          ],
+          [
+            693710.0,
+            7805684.558
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 43,
+        "bairro_id": 5,
+        "nome": "Via de Acesso 043",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            692830.0,
+            7805529.157
+          ],
+          [
+            693710.0,
+            7805529.157
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 44,
+        "bairro_id": 5,
+        "nome": "Via de Acesso 044",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            692830.0,
+            7805954.985
+          ],
+          [
+            693710.0,
+            7805954.985
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 45,
+        "bairro_id": 5,
+        "nome": "Via de Acesso 045",
+        "categoria": "local",
+        "pavimentada": false,
+        "velocidade_max_kmh": 30,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            692830.0,
+            7805846.612
+          ],
+          [
+            693710.0,
+            7805846.612
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 46,
+        "bairro_id": 5,
+        "nome": "Via de Acesso 046",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            693316.73,
+            7805349.0
+          ],
+          [
+            693316.73,
+            7806229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 47,
+        "bairro_id": 5,
+        "nome": "Via de Acesso 047",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            692969.913,
+            7805349.0
+          ],
+          [
+            692969.913,
+            7806229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 48,
+        "bairro_id": 5,
+        "nome": "Via de Acesso 048",
+        "categoria": "local",
+        "pavimentada": true,
+        "velocidade_max_kmh": 30,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            693364.082,
+            7805349.0
+          ],
+          [
+            693364.082,
+            7806229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 49,
+        "bairro_id": 5,
+        "nome": "Via de Acesso 049",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            693595.271,
+            7805349.0
+          ],
+          [
+            693595.271,
+            7806229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 50,
+        "bairro_id": 5,
+        "nome": "Via de Acesso 050",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            692890.479,
+            7805349.0
+          ],
+          [
+            692890.479,
+            7806229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 51,
+        "bairro_id": 6,
+        "nome": "Via de Acesso 051",
+        "categoria": "local",
+        "pavimentada": true,
+        "velocidade_max_kmh": 30,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            688830.0,
+            7806675.371
+          ],
+          [
+            689710.0,
+            7806675.371
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 52,
+        "bairro_id": 6,
+        "nome": "Via de Acesso 052",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            688830.0,
+            7806446.424
+          ],
+          [
+            689710.0,
+            7806446.424
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 53,
+        "bairro_id": 6,
+        "nome": "Via de Acesso 053",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            688830.0,
+            7806598.641
+          ],
+          [
+            689710.0,
+            7806598.641
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 54,
+        "bairro_id": 6,
+        "nome": "Via de Acesso 054",
+        "categoria": "local",
+        "pavimentada": true,
+        "velocidade_max_kmh": 30,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            688830.0,
+            7806360.511
+          ],
+          [
+            689710.0,
+            7806360.511
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 55,
+        "bairro_id": 6,
+        "nome": "Via de Acesso 055",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            688830.0,
+            7806946.527
+          ],
+          [
+            689710.0,
+            7806946.527
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 56,
+        "bairro_id": 6,
+        "nome": "Via de Acesso 056",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            689607.013,
+            7806349.0
+          ],
+          [
+            689607.013,
+            7807229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 57,
+        "bairro_id": 6,
+        "nome": "Via de Acesso 057",
+        "categoria": "local",
+        "pavimentada": true,
+        "velocidade_max_kmh": 30,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            689272.467,
+            7806349.0
+          ],
+          [
+            689272.467,
+            7807229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 58,
+        "bairro_id": 6,
+        "nome": "Via de Acesso 058",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            689243.92,
+            7806349.0
+          ],
+          [
+            689243.92,
+            7807229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 59,
+        "bairro_id": 6,
+        "nome": "Via de Acesso 059",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            689207.252,
+            7806349.0
+          ],
+          [
+            689207.252,
+            7807229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 60,
+        "bairro_id": 6,
+        "nome": "Via de Acesso 060",
+        "categoria": "local",
+        "pavimentada": false,
+        "velocidade_max_kmh": 30,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            689526.898,
+            7806349.0
+          ],
+          [
+            689526.898,
+            7807229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 61,
+        "bairro_id": 7,
+        "nome": "Via de Acesso 061",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            689830.0,
+            7806898.835
+          ],
+          [
+            690710.0,
+            7806898.835
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 62,
+        "bairro_id": 7,
+        "nome": "Via de Acesso 062",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            689830.0,
+            7806476.987
+          ],
+          [
+            690710.0,
+            7806476.987
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 63,
+        "bairro_id": 7,
+        "nome": "Via de Acesso 063",
+        "categoria": "local",
+        "pavimentada": true,
+        "velocidade_max_kmh": 30,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            689830.0,
+            7806368.573
+          ],
+          [
+            690710.0,
+            7806368.573
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 64,
+        "bairro_id": 7,
+        "nome": "Via de Acesso 064",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            689830.0,
+            7806683.694
+          ],
+          [
+            690710.0,
+            7806683.694
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 65,
+        "bairro_id": 7,
+        "nome": "Via de Acesso 065",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            689830.0,
+            7806527.696
+          ],
+          [
+            690710.0,
+            7806527.696
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 66,
+        "bairro_id": 7,
+        "nome": "Via de Acesso 066",
+        "categoria": "local",
+        "pavimentada": true,
+        "velocidade_max_kmh": 30,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            690109.339,
+            7806349.0
+          ],
+          [
+            690109.339,
+            7807229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 67,
+        "bairro_id": 7,
+        "nome": "Via de Acesso 067",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            690127.506,
+            7806349.0
+          ],
+          [
+            690127.506,
+            7807229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 68,
+        "bairro_id": 7,
+        "nome": "Via de Acesso 068",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            690427.045,
+            7806349.0
+          ],
+          [
+            690427.045,
+            7807229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 69,
+        "bairro_id": 7,
+        "nome": "Via de Acesso 069",
+        "categoria": "local",
+        "pavimentada": true,
+        "velocidade_max_kmh": 30,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            690438.535,
+            7806349.0
+          ],
+          [
+            690438.535,
+            7807229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 70,
+        "bairro_id": 7,
+        "nome": "Via de Acesso 070",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            689971.001,
+            7806349.0
+          ],
+          [
+            689971.001,
+            7807229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 71,
+        "bairro_id": 8,
+        "nome": "Via de Acesso 071",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            690830.0,
+            7806884.936
+          ],
+          [
+            691710.0,
+            7806884.936
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 72,
+        "bairro_id": 8,
+        "nome": "Via de Acesso 072",
+        "categoria": "local",
+        "pavimentada": true,
+        "velocidade_max_kmh": 30,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            690830.0,
+            7806733.51
+          ],
+          [
+            691710.0,
+            7806733.51
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 73,
+        "bairro_id": 8,
+        "nome": "Via de Acesso 073",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            690830.0,
+            7806496.999
+          ],
+          [
+            691710.0,
+            7806496.999
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 74,
+        "bairro_id": 8,
+        "nome": "Via de Acesso 074",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            690830.0,
+            7806859.388
+          ],
+          [
+            691710.0,
+            7806859.388
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 75,
+        "bairro_id": 8,
+        "nome": "Via de Acesso 075",
+        "categoria": "local",
+        "pavimentada": false,
+        "velocidade_max_kmh": 30,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            690830.0,
+            7806528.648
+          ],
+          [
+            691710.0,
+            7806528.648
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 76,
+        "bairro_id": 8,
+        "nome": "Via de Acesso 076",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            691684.362,
+            7806349.0
+          ],
+          [
+            691684.362,
+            7807229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 77,
+        "bairro_id": 8,
+        "nome": "Via de Acesso 077",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            691640.174,
+            7806349.0
+          ],
+          [
+            691640.174,
+            7807229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 78,
+        "bairro_id": 8,
+        "nome": "Via de Acesso 078",
+        "categoria": "local",
+        "pavimentada": true,
+        "velocidade_max_kmh": 30,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            690989.088,
+            7806349.0
+          ],
+          [
+            690989.088,
+            7807229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 79,
+        "bairro_id": 8,
+        "nome": "Via de Acesso 079",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            691166.646,
+            7806349.0
+          ],
+          [
+            691166.646,
+            7807229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 80,
+        "bairro_id": 8,
+        "nome": "Via de Acesso 080",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            691182.738,
+            7806349.0
+          ],
+          [
+            691182.738,
+            7807229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 81,
+        "bairro_id": 9,
+        "nome": "Via de Acesso 081",
+        "categoria": "local",
+        "pavimentada": true,
+        "velocidade_max_kmh": 30,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            691830.0,
+            7807172.905
+          ],
+          [
+            692710.0,
+            7807172.905
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 82,
+        "bairro_id": 9,
+        "nome": "Via de Acesso 082",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            691830.0,
+            7807160.777
+          ],
+          [
+            692710.0,
+            7807160.777
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 83,
+        "bairro_id": 9,
+        "nome": "Via de Acesso 083",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            691830.0,
+            7806794.295
+          ],
+          [
+            692710.0,
+            7806794.295
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 84,
+        "bairro_id": 9,
+        "nome": "Via de Acesso 084",
+        "categoria": "local",
+        "pavimentada": true,
+        "velocidade_max_kmh": 30,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            691830.0,
+            7806659.232
+          ],
+          [
+            692710.0,
+            7806659.232
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 85,
+        "bairro_id": 9,
+        "nome": "Via de Acesso 085",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            691830.0,
+            7807099.864
+          ],
+          [
+            692710.0,
+            7807099.864
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 86,
+        "bairro_id": 9,
+        "nome": "Via de Acesso 086",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            692055.824,
+            7806349.0
+          ],
+          [
+            692055.824,
+            7807229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 87,
+        "bairro_id": 9,
+        "nome": "Via de Acesso 087",
+        "categoria": "local",
+        "pavimentada": true,
+        "velocidade_max_kmh": 30,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            692571.177,
+            7806349.0
+          ],
+          [
+            692571.177,
+            7807229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 88,
+        "bairro_id": 9,
+        "nome": "Via de Acesso 088",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            691977.222,
+            7806349.0
+          ],
+          [
+            691977.222,
+            7807229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 89,
+        "bairro_id": 9,
+        "nome": "Via de Acesso 089",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            691952.493,
+            7806349.0
+          ],
+          [
+            691952.493,
+            7807229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 90,
+        "bairro_id": 9,
+        "nome": "Via de Acesso 090",
+        "categoria": "local",
+        "pavimentada": false,
+        "velocidade_max_kmh": 30,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            692695.629,
+            7806349.0
+          ],
+          [
+            692695.629,
+            7807229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 91,
+        "bairro_id": 10,
+        "nome": "Via de Acesso 091",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            692830.0,
+            7806407.675
+          ],
+          [
+            693710.0,
+            7806407.675
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 92,
+        "bairro_id": 10,
+        "nome": "Via de Acesso 092",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            692830.0,
+            7806407.288
+          ],
+          [
+            693710.0,
+            7806407.288
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 93,
+        "bairro_id": 10,
+        "nome": "Via de Acesso 093",
+        "categoria": "local",
+        "pavimentada": true,
+        "velocidade_max_kmh": 30,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            692830.0,
+            7807161.043
+          ],
+          [
+            693710.0,
+            7807161.043
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 94,
+        "bairro_id": 10,
+        "nome": "Via de Acesso 094",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            692830.0,
+            7807089.391
+          ],
+          [
+            693710.0,
+            7807089.391
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 95,
+        "bairro_id": 10,
+        "nome": "Via de Acesso 095",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            692830.0,
+            7806359.284
+          ],
+          [
+            693710.0,
+            7806359.284
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 96,
+        "bairro_id": 10,
+        "nome": "Via de Acesso 096",
+        "categoria": "local",
+        "pavimentada": true,
+        "velocidade_max_kmh": 30,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            693598.699,
+            7806349.0
+          ],
+          [
+            693598.699,
+            7807229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 97,
+        "bairro_id": 10,
+        "nome": "Via de Acesso 097",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            693532.746,
+            7806349.0
+          ],
+          [
+            693532.746,
+            7807229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 98,
+        "bairro_id": 10,
+        "nome": "Via de Acesso 098",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            693283.845,
+            7806349.0
+          ],
+          [
+            693283.845,
+            7807229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 99,
+        "bairro_id": 10,
+        "nome": "Via de Acesso 099",
+        "categoria": "local",
+        "pavimentada": true,
+        "velocidade_max_kmh": 30,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            693087.623,
+            7806349.0
+          ],
+          [
+            693087.623,
+            7807229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 100,
+        "bairro_id": 10,
+        "nome": "Via de Acesso 100",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            693331.939,
+            7806349.0
+          ],
+          [
+            693331.939,
+            7807229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 101,
+        "bairro_id": 11,
+        "nome": "Via de Acesso 101",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            688830.0,
+            7807527.312
+          ],
+          [
+            689710.0,
+            7807527.312
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 102,
+        "bairro_id": 11,
+        "nome": "Via de Acesso 102",
+        "categoria": "local",
+        "pavimentada": true,
+        "velocidade_max_kmh": 30,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            688830.0,
+            7807955.759
+          ],
+          [
+            689710.0,
+            7807955.759
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 103,
+        "bairro_id": 11,
+        "nome": "Via de Acesso 103",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            688830.0,
+            7807700.186
+          ],
+          [
+            689710.0,
+            7807700.186
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 104,
+        "bairro_id": 11,
+        "nome": "Via de Acesso 104",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            688830.0,
+            7807766.294
+          ],
+          [
+            689710.0,
+            7807766.294
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 105,
+        "bairro_id": 11,
+        "nome": "Via de Acesso 105",
+        "categoria": "local",
+        "pavimentada": false,
+        "velocidade_max_kmh": 30,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            688830.0,
+            7807849.417
+          ],
+          [
+            689710.0,
+            7807849.417
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 106,
+        "bairro_id": 11,
+        "nome": "Via de Acesso 106",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            689274.615,
+            7807349.0
+          ],
+          [
+            689274.615,
+            7808229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 107,
+        "bairro_id": 11,
+        "nome": "Via de Acesso 107",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            689572.202,
+            7807349.0
+          ],
+          [
+            689572.202,
+            7808229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 108,
+        "bairro_id": 11,
+        "nome": "Via de Acesso 108",
+        "categoria": "local",
+        "pavimentada": true,
+        "velocidade_max_kmh": 30,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            689127.289,
+            7807349.0
+          ],
+          [
+            689127.289,
+            7808229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 109,
+        "bairro_id": 11,
+        "nome": "Via de Acesso 109",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            688992.065,
+            7807349.0
+          ],
+          [
+            688992.065,
+            7808229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 110,
+        "bairro_id": 11,
+        "nome": "Via de Acesso 110",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            689459.473,
+            7807349.0
+          ],
+          [
+            689459.473,
+            7808229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 111,
+        "bairro_id": 12,
+        "nome": "Via de Acesso 111",
+        "categoria": "local",
+        "pavimentada": true,
+        "velocidade_max_kmh": 30,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            689830.0,
+            7807820.995
+          ],
+          [
+            690710.0,
+            7807820.995
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 112,
+        "bairro_id": 12,
+        "nome": "Via de Acesso 112",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            689830.0,
+            7807423.998
+          ],
+          [
+            690710.0,
+            7807423.998
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 113,
+        "bairro_id": 12,
+        "nome": "Via de Acesso 113",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            689830.0,
+            7807786.175
+          ],
+          [
+            690710.0,
+            7807786.175
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 114,
+        "bairro_id": 12,
+        "nome": "Via de Acesso 114",
+        "categoria": "local",
+        "pavimentada": true,
+        "velocidade_max_kmh": 30,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            689830.0,
+            7808065.035
+          ],
+          [
+            690710.0,
+            7808065.035
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 115,
+        "bairro_id": 12,
+        "nome": "Via de Acesso 115",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            689830.0,
+            7807423.345
+          ],
+          [
+            690710.0,
+            7807423.345
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 116,
+        "bairro_id": 12,
+        "nome": "Via de Acesso 116",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            690237.269,
+            7807349.0
+          ],
+          [
+            690237.269,
+            7808229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 117,
+        "bairro_id": 12,
+        "nome": "Via de Acesso 117",
+        "categoria": "local",
+        "pavimentada": true,
+        "velocidade_max_kmh": 30,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            690115.178,
+            7807349.0
+          ],
+          [
+            690115.178,
+            7808229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 118,
+        "bairro_id": 12,
+        "nome": "Via de Acesso 118",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            689958.318,
+            7807349.0
+          ],
+          [
+            689958.318,
+            7808229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 119,
+        "bairro_id": 12,
+        "nome": "Via de Acesso 119",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            690540.398,
+            7807349.0
+          ],
+          [
+            690540.398,
+            7808229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 120,
+        "bairro_id": 12,
+        "nome": "Via de Acesso 120",
+        "categoria": "local",
+        "pavimentada": false,
+        "velocidade_max_kmh": 30,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            690060.082,
+            7807349.0
+          ],
+          [
+            690060.082,
+            7808229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 121,
+        "bairro_id": 13,
+        "nome": "Via de Acesso 121",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            690830.0,
+            7808116.12
+          ],
+          [
+            691710.0,
+            7808116.12
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 122,
+        "bairro_id": 13,
+        "nome": "Via de Acesso 122",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            690830.0,
+            7808148.828
+          ],
+          [
+            691710.0,
+            7808148.828
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 123,
+        "bairro_id": 13,
+        "nome": "Via de Acesso 123",
+        "categoria": "local",
+        "pavimentada": true,
+        "velocidade_max_kmh": 30,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            690830.0,
+            7807472.672
+          ],
+          [
+            691710.0,
+            7807472.672
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 124,
+        "bairro_id": 13,
+        "nome": "Via de Acesso 124",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            690830.0,
+            7808196.134
+          ],
+          [
+            691710.0,
+            7808196.134
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 125,
+        "bairro_id": 13,
+        "nome": "Via de Acesso 125",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            690830.0,
+            7807691.133
+          ],
+          [
+            691710.0,
+            7807691.133
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 126,
+        "bairro_id": 13,
+        "nome": "Via de Acesso 126",
+        "categoria": "local",
+        "pavimentada": true,
+        "velocidade_max_kmh": 30,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            691489.03,
+            7807349.0
+          ],
+          [
+            691489.03,
+            7808229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 127,
+        "bairro_id": 13,
+        "nome": "Via de Acesso 127",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            691007.477,
+            7807349.0
+          ],
+          [
+            691007.477,
+            7808229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 128,
+        "bairro_id": 13,
+        "nome": "Via de Acesso 128",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            690998.872,
+            7807349.0
+          ],
+          [
+            690998.872,
+            7808229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 129,
+        "bairro_id": 13,
+        "nome": "Via de Acesso 129",
+        "categoria": "local",
+        "pavimentada": true,
+        "velocidade_max_kmh": 30,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            690906.556,
+            7807349.0
+          ],
+          [
+            690906.556,
+            7808229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 130,
+        "bairro_id": 13,
+        "nome": "Via de Acesso 130",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            691135.898,
+            7807349.0
+          ],
+          [
+            691135.898,
+            7808229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 131,
+        "bairro_id": 14,
+        "nome": "Via de Acesso 131",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            691830.0,
+            7808062.436
+          ],
+          [
+            692710.0,
+            7808062.436
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 132,
+        "bairro_id": 14,
+        "nome": "Via de Acesso 132",
+        "categoria": "local",
+        "pavimentada": true,
+        "velocidade_max_kmh": 30,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            691830.0,
+            7808011.204
+          ],
+          [
+            692710.0,
+            7808011.204
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 133,
+        "bairro_id": 14,
+        "nome": "Via de Acesso 133",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            691830.0,
+            7808143.803
+          ],
+          [
+            692710.0,
+            7808143.803
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 134,
+        "bairro_id": 14,
+        "nome": "Via de Acesso 134",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            691830.0,
+            7807820.169
+          ],
+          [
+            692710.0,
+            7807820.169
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 135,
+        "bairro_id": 14,
+        "nome": "Via de Acesso 135",
+        "categoria": "local",
+        "pavimentada": false,
+        "velocidade_max_kmh": 30,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            691830.0,
+            7807476.594
+          ],
+          [
+            692710.0,
+            7807476.594
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 136,
+        "bairro_id": 14,
+        "nome": "Via de Acesso 136",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            692550.131,
+            7807349.0
+          ],
+          [
+            692550.131,
+            7808229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 137,
+        "bairro_id": 14,
+        "nome": "Via de Acesso 137",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            692502.582,
+            7807349.0
+          ],
+          [
+            692502.582,
+            7808229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 138,
+        "bairro_id": 14,
+        "nome": "Via de Acesso 138",
+        "categoria": "local",
+        "pavimentada": true,
+        "velocidade_max_kmh": 30,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            691981.052,
+            7807349.0
+          ],
+          [
+            691981.052,
+            7808229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 139,
+        "bairro_id": 14,
+        "nome": "Via de Acesso 139",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            691944.096,
+            7807349.0
+          ],
+          [
+            691944.096,
+            7808229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 140,
+        "bairro_id": 14,
+        "nome": "Via de Acesso 140",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            692115.679,
+            7807349.0
+          ],
+          [
+            692115.679,
+            7808229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 141,
+        "bairro_id": 15,
+        "nome": "Via de Acesso 141",
+        "categoria": "local",
+        "pavimentada": true,
+        "velocidade_max_kmh": 30,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            692830.0,
+            7807418.29
+          ],
+          [
+            693710.0,
+            7807418.29
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 142,
+        "bairro_id": 15,
+        "nome": "Via de Acesso 142",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            692830.0,
+            7807802.287
+          ],
+          [
+            693710.0,
+            7807802.287
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 143,
+        "bairro_id": 15,
+        "nome": "Via de Acesso 143",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            692830.0,
+            7807826.951
+          ],
+          [
+            693710.0,
+            7807826.951
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 144,
+        "bairro_id": 15,
+        "nome": "Via de Acesso 144",
+        "categoria": "local",
+        "pavimentada": true,
+        "velocidade_max_kmh": 30,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            692830.0,
+            7808174.716
+          ],
+          [
+            693710.0,
+            7808174.716
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 145,
+        "bairro_id": 15,
+        "nome": "Via de Acesso 145",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            692830.0,
+            7807891.933
+          ],
+          [
+            693710.0,
+            7807891.933
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 146,
+        "bairro_id": 15,
+        "nome": "Via de Acesso 146",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            692972.919,
+            7807349.0
+          ],
+          [
+            692972.919,
+            7808229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 147,
+        "bairro_id": 15,
+        "nome": "Via de Acesso 147",
+        "categoria": "local",
+        "pavimentada": true,
+        "velocidade_max_kmh": 30,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            693641.038,
+            7807349.0
+          ],
+          [
+            693641.038,
+            7808229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 148,
+        "bairro_id": 15,
+        "nome": "Via de Acesso 148",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            693532.233,
+            7807349.0
+          ],
+          [
+            693532.233,
+            7808229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 149,
+        "bairro_id": 15,
+        "nome": "Via de Acesso 149",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            693588.378,
+            7807349.0
+          ],
+          [
+            693588.378,
+            7808229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 150,
+        "bairro_id": 15,
+        "nome": "Via de Acesso 150",
+        "categoria": "local",
+        "pavimentada": false,
+        "velocidade_max_kmh": 30,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            693513.134,
+            7807349.0
+          ],
+          [
+            693513.134,
+            7808229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 151,
+        "bairro_id": 16,
+        "nome": "Via de Acesso 151",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            688830.0,
+            7808545.931
+          ],
+          [
+            689710.0,
+            7808545.931
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 152,
+        "bairro_id": 16,
+        "nome": "Via de Acesso 152",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            688830.0,
+            7808597.8
+          ],
+          [
+            689710.0,
+            7808597.8
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 153,
+        "bairro_id": 16,
+        "nome": "Via de Acesso 153",
+        "categoria": "local",
+        "pavimentada": true,
+        "velocidade_max_kmh": 30,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            688830.0,
+            7809150.766
+          ],
+          [
+            689710.0,
+            7809150.766
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 154,
+        "bairro_id": 16,
+        "nome": "Via de Acesso 154",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            688830.0,
+            7808927.311
+          ],
+          [
+            689710.0,
+            7808927.311
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 155,
+        "bairro_id": 16,
+        "nome": "Via de Acesso 155",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            688830.0,
+            7808971.076
+          ],
+          [
+            689710.0,
+            7808971.076
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 156,
+        "bairro_id": 16,
+        "nome": "Via de Acesso 156",
+        "categoria": "local",
+        "pavimentada": true,
+        "velocidade_max_kmh": 30,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            689614.045,
+            7808349.0
+          ],
+          [
+            689614.045,
+            7809229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 157,
+        "bairro_id": 16,
+        "nome": "Via de Acesso 157",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            688900.107,
+            7808349.0
+          ],
+          [
+            688900.107,
+            7809229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 158,
+        "bairro_id": 16,
+        "nome": "Via de Acesso 158",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            689456.264,
+            7808349.0
+          ],
+          [
+            689456.264,
+            7809229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 159,
+        "bairro_id": 16,
+        "nome": "Via de Acesso 159",
+        "categoria": "local",
+        "pavimentada": true,
+        "velocidade_max_kmh": 30,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            688879.114,
+            7808349.0
+          ],
+          [
+            688879.114,
+            7809229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 160,
+        "bairro_id": 16,
+        "nome": "Via de Acesso 160",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            689364.926,
+            7808349.0
+          ],
+          [
+            689364.926,
+            7809229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 161,
+        "bairro_id": 17,
+        "nome": "Via de Acesso 161",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            689830.0,
+            7808383.02
+          ],
+          [
+            690710.0,
+            7808383.02
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 162,
+        "bairro_id": 17,
+        "nome": "Via de Acesso 162",
+        "categoria": "local",
+        "pavimentada": true,
+        "velocidade_max_kmh": 30,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            689830.0,
+            7809038.698
+          ],
+          [
+            690710.0,
+            7809038.698
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 163,
+        "bairro_id": 17,
+        "nome": "Via de Acesso 163",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            689830.0,
+            7808957.493
+          ],
+          [
+            690710.0,
+            7808957.493
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 164,
+        "bairro_id": 17,
+        "nome": "Via de Acesso 164",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            689830.0,
+            7808475.197
+          ],
+          [
+            690710.0,
+            7808475.197
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 165,
+        "bairro_id": 17,
+        "nome": "Via de Acesso 165",
+        "categoria": "local",
+        "pavimentada": false,
+        "velocidade_max_kmh": 30,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            689830.0,
+            7808651.86
+          ],
+          [
+            690710.0,
+            7808651.86
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 166,
+        "bairro_id": 17,
+        "nome": "Via de Acesso 166",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            689863.551,
+            7808349.0
+          ],
+          [
+            689863.551,
+            7809229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 167,
+        "bairro_id": 17,
+        "nome": "Via de Acesso 167",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            690067.218,
+            7808349.0
+          ],
+          [
+            690067.218,
+            7809229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 168,
+        "bairro_id": 17,
+        "nome": "Via de Acesso 168",
+        "categoria": "local",
+        "pavimentada": true,
+        "velocidade_max_kmh": 30,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            690599.693,
+            7808349.0
+          ],
+          [
+            690599.693,
+            7809229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 169,
+        "bairro_id": 17,
+        "nome": "Via de Acesso 169",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            690361.012,
+            7808349.0
+          ],
+          [
+            690361.012,
+            7809229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 170,
+        "bairro_id": 17,
+        "nome": "Via de Acesso 170",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            689998.716,
+            7808349.0
+          ],
+          [
+            689998.716,
+            7809229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 171,
+        "bairro_id": 18,
+        "nome": "Via de Acesso 171",
+        "categoria": "local",
+        "pavimentada": true,
+        "velocidade_max_kmh": 30,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            690830.0,
+            7809028.111
+          ],
+          [
+            691710.0,
+            7809028.111
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 172,
+        "bairro_id": 18,
+        "nome": "Via de Acesso 172",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            690830.0,
+            7808500.304
+          ],
+          [
+            691710.0,
+            7808500.304
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 173,
+        "bairro_id": 18,
+        "nome": "Via de Acesso 173",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            690830.0,
+            7809060.742
+          ],
+          [
+            691710.0,
+            7809060.742
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 174,
+        "bairro_id": 18,
+        "nome": "Via de Acesso 174",
+        "categoria": "local",
+        "pavimentada": true,
+        "velocidade_max_kmh": 30,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            690830.0,
+            7809180.145
+          ],
+          [
+            691710.0,
+            7809180.145
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 175,
+        "bairro_id": 18,
+        "nome": "Via de Acesso 175",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            690830.0,
+            7809038.981
+          ],
+          [
+            691710.0,
+            7809038.981
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 176,
+        "bairro_id": 18,
+        "nome": "Via de Acesso 176",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            691182.394,
+            7808349.0
+          ],
+          [
+            691182.394,
+            7809229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 177,
+        "bairro_id": 18,
+        "nome": "Via de Acesso 177",
+        "categoria": "local",
+        "pavimentada": true,
+        "velocidade_max_kmh": 30,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            690868.53,
+            7808349.0
+          ],
+          [
+            690868.53,
+            7809229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 178,
+        "bairro_id": 18,
+        "nome": "Via de Acesso 178",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            691529.122,
+            7808349.0
+          ],
+          [
+            691529.122,
+            7809229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 179,
+        "bairro_id": 18,
+        "nome": "Via de Acesso 179",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            691515.501,
+            7808349.0
+          ],
+          [
+            691515.501,
+            7809229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 180,
+        "bairro_id": 18,
+        "nome": "Via de Acesso 180",
+        "categoria": "local",
+        "pavimentada": false,
+        "velocidade_max_kmh": 30,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            691210.825,
+            7808349.0
+          ],
+          [
+            691210.825,
+            7809229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 181,
+        "bairro_id": 19,
+        "nome": "Via de Acesso 181",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            691830.0,
+            7808365.042
+          ],
+          [
+            692710.0,
+            7808365.042
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 182,
+        "bairro_id": 19,
+        "nome": "Via de Acesso 182",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            691830.0,
+            7808750.777
+          ],
+          [
+            692710.0,
+            7808750.777
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 183,
+        "bairro_id": 19,
+        "nome": "Via de Acesso 183",
+        "categoria": "local",
+        "pavimentada": true,
+        "velocidade_max_kmh": 30,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            691830.0,
+            7808808.078
+          ],
+          [
+            692710.0,
+            7808808.078
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 184,
+        "bairro_id": 19,
+        "nome": "Via de Acesso 184",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            691830.0,
+            7809200.492
+          ],
+          [
+            692710.0,
+            7809200.492
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 185,
+        "bairro_id": 19,
+        "nome": "Via de Acesso 185",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            691830.0,
+            7808837.929
+          ],
+          [
+            692710.0,
+            7808837.929
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 186,
+        "bairro_id": 19,
+        "nome": "Via de Acesso 186",
+        "categoria": "local",
+        "pavimentada": true,
+        "velocidade_max_kmh": 30,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            692511.016,
+            7808349.0
+          ],
+          [
+            692511.016,
+            7809229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 187,
+        "bairro_id": 19,
+        "nome": "Via de Acesso 187",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            692160.521,
+            7808349.0
+          ],
+          [
+            692160.521,
+            7809229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 188,
+        "bairro_id": 19,
+        "nome": "Via de Acesso 188",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            692501.785,
+            7808349.0
+          ],
+          [
+            692501.785,
+            7809229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 189,
+        "bairro_id": 19,
+        "nome": "Via de Acesso 189",
+        "categoria": "local",
+        "pavimentada": true,
+        "velocidade_max_kmh": 30,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            691955.7,
+            7808349.0
+          ],
+          [
+            691955.7,
+            7809229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 190,
+        "bairro_id": 19,
+        "nome": "Via de Acesso 190",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            692039.471,
+            7808349.0
+          ],
+          [
+            692039.471,
+            7809229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 191,
+        "bairro_id": 20,
+        "nome": "Via de Acesso 191",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            692830.0,
+            7808552.674
+          ],
+          [
+            693710.0,
+            7808552.674
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 192,
+        "bairro_id": 20,
+        "nome": "Via de Acesso 192",
+        "categoria": "local",
+        "pavimentada": true,
+        "velocidade_max_kmh": 30,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            692830.0,
+            7808426.487
+          ],
+          [
+            693710.0,
+            7808426.487
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 193,
+        "bairro_id": 20,
+        "nome": "Via de Acesso 193",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            692830.0,
+            7808441.56
+          ],
+          [
+            693710.0,
+            7808441.56
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 194,
+        "bairro_id": 20,
+        "nome": "Via de Acesso 194",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            692830.0,
+            7808410.574
+          ],
+          [
+            693710.0,
+            7808410.574
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 195,
+        "bairro_id": 20,
+        "nome": "Via de Acesso 195",
+        "categoria": "local",
+        "pavimentada": false,
+        "velocidade_max_kmh": 30,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            692830.0,
+            7808522.774
+          ],
+          [
+            693710.0,
+            7808522.774
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 196,
+        "bairro_id": 20,
+        "nome": "Via de Acesso 196",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            692892.482,
+            7808349.0
+          ],
+          [
+            692892.482,
+            7809229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 197,
+        "bairro_id": 20,
+        "nome": "Via de Acesso 197",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            693671.619,
+            7808349.0
+          ],
+          [
+            693671.619,
+            7809229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 198,
+        "bairro_id": 20,
+        "nome": "Via de Acesso 198",
+        "categoria": "local",
+        "pavimentada": true,
+        "velocidade_max_kmh": 30,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            693189.346,
+            7808349.0
+          ],
+          [
+            693189.346,
+            7809229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 199,
+        "bairro_id": 20,
+        "nome": "Via de Acesso 199",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            692880.576,
+            7808349.0
+          ],
+          [
+            692880.576,
+            7809229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 200,
+        "bairro_id": 20,
+        "nome": "Via de Acesso 200",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            693695.262,
+            7808349.0
+          ],
+          [
+            693695.262,
+            7809229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 201,
+        "bairro_id": 21,
+        "nome": "Via de Acesso 201",
+        "categoria": "local",
+        "pavimentada": true,
+        "velocidade_max_kmh": 30,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            688830.0,
+            7809588.978
+          ],
+          [
+            689710.0,
+            7809588.978
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 202,
+        "bairro_id": 21,
+        "nome": "Via de Acesso 202",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            688830.0,
+            7810048.594
+          ],
+          [
+            689710.0,
+            7810048.594
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 203,
+        "bairro_id": 21,
+        "nome": "Via de Acesso 203",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            688830.0,
+            7809809.97
+          ],
+          [
+            689710.0,
+            7809809.97
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 204,
+        "bairro_id": 21,
+        "nome": "Via de Acesso 204",
+        "categoria": "local",
+        "pavimentada": true,
+        "velocidade_max_kmh": 30,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            688830.0,
+            7809975.709
+          ],
+          [
+            689710.0,
+            7809975.709
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 205,
+        "bairro_id": 21,
+        "nome": "Via de Acesso 205",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            688830.0,
+            7809699.342
+          ],
+          [
+            689710.0,
+            7809699.342
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 206,
+        "bairro_id": 21,
+        "nome": "Via de Acesso 206",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            688931.653,
+            7809349.0
+          ],
+          [
+            688931.653,
+            7810229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 207,
+        "bairro_id": 21,
+        "nome": "Via de Acesso 207",
+        "categoria": "local",
+        "pavimentada": true,
+        "velocidade_max_kmh": 30,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            689182.406,
+            7809349.0
+          ],
+          [
+            689182.406,
+            7810229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 208,
+        "bairro_id": 21,
+        "nome": "Via de Acesso 208",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            689208.785,
+            7809349.0
+          ],
+          [
+            689208.785,
+            7810229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 209,
+        "bairro_id": 21,
+        "nome": "Via de Acesso 209",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            688900.063,
+            7809349.0
+          ],
+          [
+            688900.063,
+            7810229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 210,
+        "bairro_id": 21,
+        "nome": "Via de Acesso 210",
+        "categoria": "local",
+        "pavimentada": false,
+        "velocidade_max_kmh": 30,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            689399.835,
+            7809349.0
+          ],
+          [
+            689399.835,
+            7810229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 211,
+        "bairro_id": 22,
+        "nome": "Via de Acesso 211",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            689830.0,
+            7810011.782
+          ],
+          [
+            690710.0,
+            7810011.782
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 212,
+        "bairro_id": 22,
+        "nome": "Via de Acesso 212",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            689830.0,
+            7809497.509
+          ],
+          [
+            690710.0,
+            7809497.509
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 213,
+        "bairro_id": 22,
+        "nome": "Via de Acesso 213",
+        "categoria": "local",
+        "pavimentada": true,
+        "velocidade_max_kmh": 30,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            689830.0,
+            7809852.84
+          ],
+          [
+            690710.0,
+            7809852.84
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 214,
+        "bairro_id": 22,
+        "nome": "Via de Acesso 214",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            689830.0,
+            7809836.615
+          ],
+          [
+            690710.0,
+            7809836.615
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 215,
+        "bairro_id": 22,
+        "nome": "Via de Acesso 215",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            689830.0,
+            7810119.408
+          ],
+          [
+            690710.0,
+            7810119.408
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 216,
+        "bairro_id": 22,
+        "nome": "Via de Acesso 216",
+        "categoria": "local",
+        "pavimentada": true,
+        "velocidade_max_kmh": 30,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            690282.26,
+            7809349.0
+          ],
+          [
+            690282.26,
+            7810229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 217,
+        "bairro_id": 22,
+        "nome": "Via de Acesso 217",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            690335.89,
+            7809349.0
+          ],
+          [
+            690335.89,
+            7810229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 218,
+        "bairro_id": 22,
+        "nome": "Via de Acesso 218",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            689880.338,
+            7809349.0
+          ],
+          [
+            689880.338,
+            7810229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 219,
+        "bairro_id": 22,
+        "nome": "Via de Acesso 219",
+        "categoria": "local",
+        "pavimentada": true,
+        "velocidade_max_kmh": 30,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            690131.072,
+            7809349.0
+          ],
+          [
+            690131.072,
+            7810229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 220,
+        "bairro_id": 22,
+        "nome": "Via de Acesso 220",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            690498.072,
+            7809349.0
+          ],
+          [
+            690498.072,
+            7810229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 221,
+        "bairro_id": 23,
+        "nome": "Via de Acesso 221",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            690830.0,
+            7809779.478
+          ],
+          [
+            691710.0,
+            7809779.478
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 222,
+        "bairro_id": 23,
+        "nome": "Via de Acesso 222",
+        "categoria": "local",
+        "pavimentada": true,
+        "velocidade_max_kmh": 30,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            690830.0,
+            7809387.63
+          ],
+          [
+            691710.0,
+            7809387.63
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 223,
+        "bairro_id": 23,
+        "nome": "Via de Acesso 223",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            690830.0,
+            7810160.219
+          ],
+          [
+            691710.0,
+            7810160.219
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 224,
+        "bairro_id": 23,
+        "nome": "Via de Acesso 224",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            690830.0,
+            7809855.53
+          ],
+          [
+            691710.0,
+            7809855.53
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 225,
+        "bairro_id": 23,
+        "nome": "Via de Acesso 225",
+        "categoria": "local",
+        "pavimentada": false,
+        "velocidade_max_kmh": 30,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            690830.0,
+            7810056.764
+          ],
+          [
+            691710.0,
+            7810056.764
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 226,
+        "bairro_id": 23,
+        "nome": "Via de Acesso 226",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            691400.253,
+            7809349.0
+          ],
+          [
+            691400.253,
+            7810229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 227,
+        "bairro_id": 23,
+        "nome": "Via de Acesso 227",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            691158.544,
+            7809349.0
+          ],
+          [
+            691158.544,
+            7810229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 228,
+        "bairro_id": 23,
+        "nome": "Via de Acesso 228",
+        "categoria": "local",
+        "pavimentada": true,
+        "velocidade_max_kmh": 30,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            691516.698,
+            7809349.0
+          ],
+          [
+            691516.698,
+            7810229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 229,
+        "bairro_id": 23,
+        "nome": "Via de Acesso 229",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            691296.018,
+            7809349.0
+          ],
+          [
+            691296.018,
+            7810229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 230,
+        "bairro_id": 23,
+        "nome": "Via de Acesso 230",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            691674.345,
+            7809349.0
+          ],
+          [
+            691674.345,
+            7810229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 231,
+        "bairro_id": 24,
+        "nome": "Via de Acesso 231",
+        "categoria": "local",
+        "pavimentada": true,
+        "velocidade_max_kmh": 30,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            691830.0,
+            7809609.967
+          ],
+          [
+            692710.0,
+            7809609.967
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 232,
+        "bairro_id": 24,
+        "nome": "Via de Acesso 232",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            691830.0,
+            7809676.905
+          ],
+          [
+            692710.0,
+            7809676.905
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 233,
+        "bairro_id": 24,
+        "nome": "Via de Acesso 233",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            691830.0,
+            7809775.574
+          ],
+          [
+            692710.0,
+            7809775.574
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 234,
+        "bairro_id": 24,
+        "nome": "Via de Acesso 234",
+        "categoria": "local",
+        "pavimentada": true,
+        "velocidade_max_kmh": 30,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            691830.0,
+            7809917.975
+          ],
+          [
+            692710.0,
+            7809917.975
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 235,
+        "bairro_id": 24,
+        "nome": "Via de Acesso 235",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            691830.0,
+            7809814.757
+          ],
+          [
+            692710.0,
+            7809814.757
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 236,
+        "bairro_id": 24,
+        "nome": "Via de Acesso 236",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            692598.57,
+            7809349.0
+          ],
+          [
+            692598.57,
+            7810229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 237,
+        "bairro_id": 24,
+        "nome": "Via de Acesso 237",
+        "categoria": "local",
+        "pavimentada": true,
+        "velocidade_max_kmh": 30,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            692201.195,
+            7809349.0
+          ],
+          [
+            692201.195,
+            7810229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 238,
+        "bairro_id": 24,
+        "nome": "Via de Acesso 238",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            692495.693,
+            7809349.0
+          ],
+          [
+            692495.693,
+            7810229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 239,
+        "bairro_id": 24,
+        "nome": "Via de Acesso 239",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            692166.377,
+            7809349.0
+          ],
+          [
+            692166.377,
+            7810229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 240,
+        "bairro_id": 24,
+        "nome": "Via de Acesso 240",
+        "categoria": "local",
+        "pavimentada": false,
+        "velocidade_max_kmh": 30,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            691919.415,
+            7809349.0
+          ],
+          [
+            691919.415,
+            7810229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 241,
+        "bairro_id": 25,
+        "nome": "Via de Acesso 241",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            692830.0,
+            7810158.765
+          ],
+          [
+            693710.0,
+            7810158.765
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 242,
+        "bairro_id": 25,
+        "nome": "Via de Acesso 242",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            692830.0,
+            7809782.487
+          ],
+          [
+            693710.0,
+            7809782.487
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 243,
+        "bairro_id": 25,
+        "nome": "Via de Acesso 243",
+        "categoria": "local",
+        "pavimentada": true,
+        "velocidade_max_kmh": 30,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            692830.0,
+            7809497.603
+          ],
+          [
+            693710.0,
+            7809497.603
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 244,
+        "bairro_id": 25,
+        "nome": "Via de Acesso 244",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            692830.0,
+            7810155.189
+          ],
+          [
+            693710.0,
+            7810155.189
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 245,
+        "bairro_id": 25,
+        "nome": "Via de Acesso 245",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            692830.0,
+            7810080.966
+          ],
+          [
+            693710.0,
+            7810080.966
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 246,
+        "bairro_id": 25,
+        "nome": "Via de Acesso 246",
+        "categoria": "local",
+        "pavimentada": true,
+        "velocidade_max_kmh": 30,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            693522.847,
+            7809349.0
+          ],
+          [
+            693522.847,
+            7810229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 247,
+        "bairro_id": 25,
+        "nome": "Via de Acesso 247",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            693438.031,
+            7809349.0
+          ],
+          [
+            693438.031,
+            7810229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 248,
+        "bairro_id": 25,
+        "nome": "Via de Acesso 248",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            693064.261,
+            7809349.0
+          ],
+          [
+            693064.261,
+            7810229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 249,
+        "bairro_id": 25,
+        "nome": "Via de Acesso 249",
+        "categoria": "local",
+        "pavimentada": true,
+        "velocidade_max_kmh": 30,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            693483.506,
+            7809349.0
+          ],
+          [
+            693483.506,
+            7810229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 250,
+        "bairro_id": 25,
+        "nome": "Via de Acesso 250",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            693468.882,
+            7809349.0
+          ],
+          [
+            693468.882,
+            7810229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 251,
+        "bairro_id": 26,
+        "nome": "Via de Acesso 251",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            688830.0,
+            7810919.461
+          ],
+          [
+            689710.0,
+            7810919.461
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 252,
+        "bairro_id": 26,
+        "nome": "Via de Acesso 252",
+        "categoria": "local",
+        "pavimentada": true,
+        "velocidade_max_kmh": 30,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            688830.0,
+            7810791.53
+          ],
+          [
+            689710.0,
+            7810791.53
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 253,
+        "bairro_id": 26,
+        "nome": "Via de Acesso 253",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            688830.0,
+            7811117.505
+          ],
+          [
+            689710.0,
+            7811117.505
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 254,
+        "bairro_id": 26,
+        "nome": "Via de Acesso 254",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            688830.0,
+            7810426.665
+          ],
+          [
+            689710.0,
+            7810426.665
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 255,
+        "bairro_id": 26,
+        "nome": "Via de Acesso 255",
+        "categoria": "local",
+        "pavimentada": false,
+        "velocidade_max_kmh": 30,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            688830.0,
+            7810528.625
+          ],
+          [
+            689710.0,
+            7810528.625
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 256,
+        "bairro_id": 26,
+        "nome": "Via de Acesso 256",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            689588.143,
+            7810349.0
+          ],
+          [
+            689588.143,
+            7811229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 257,
+        "bairro_id": 26,
+        "nome": "Via de Acesso 257",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            688946.707,
+            7810349.0
+          ],
+          [
+            688946.707,
+            7811229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 258,
+        "bairro_id": 26,
+        "nome": "Via de Acesso 258",
+        "categoria": "local",
+        "pavimentada": true,
+        "velocidade_max_kmh": 30,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            689382.729,
+            7810349.0
+          ],
+          [
+            689382.729,
+            7811229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 259,
+        "bairro_id": 26,
+        "nome": "Via de Acesso 259",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            688899.546,
+            7810349.0
+          ],
+          [
+            688899.546,
+            7811229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 260,
+        "bairro_id": 26,
+        "nome": "Via de Acesso 260",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            689609.555,
+            7810349.0
+          ],
+          [
+            689609.555,
+            7811229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 261,
+        "bairro_id": 27,
+        "nome": "Via de Acesso 261",
+        "categoria": "local",
+        "pavimentada": true,
+        "velocidade_max_kmh": 30,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            689830.0,
+            7810447.115
+          ],
+          [
+            690710.0,
+            7810447.115
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 262,
+        "bairro_id": 27,
+        "nome": "Via de Acesso 262",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            689830.0,
+            7810668.231
+          ],
+          [
+            690710.0,
+            7810668.231
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 263,
+        "bairro_id": 27,
+        "nome": "Via de Acesso 263",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            689830.0,
+            7810367.564
+          ],
+          [
+            690710.0,
+            7810367.564
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 264,
+        "bairro_id": 27,
+        "nome": "Via de Acesso 264",
+        "categoria": "local",
+        "pavimentada": true,
+        "velocidade_max_kmh": 30,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            689830.0,
+            7810454.838
+          ],
+          [
+            690710.0,
+            7810454.838
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 265,
+        "bairro_id": 27,
+        "nome": "Via de Acesso 265",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            689830.0,
+            7810808.469
+          ],
+          [
+            690710.0,
+            7810808.469
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 266,
+        "bairro_id": 27,
+        "nome": "Via de Acesso 266",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            690028.808,
+            7810349.0
+          ],
+          [
+            690028.808,
+            7811229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 267,
+        "bairro_id": 27,
+        "nome": "Via de Acesso 267",
+        "categoria": "local",
+        "pavimentada": true,
+        "velocidade_max_kmh": 30,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            689945.418,
+            7810349.0
+          ],
+          [
+            689945.418,
+            7811229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 268,
+        "bairro_id": 27,
+        "nome": "Via de Acesso 268",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            690493.971,
+            7810349.0
+          ],
+          [
+            690493.971,
+            7811229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 269,
+        "bairro_id": 27,
+        "nome": "Via de Acesso 269",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            689960.214,
+            7810349.0
+          ],
+          [
+            689960.214,
+            7811229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 270,
+        "bairro_id": 27,
+        "nome": "Via de Acesso 270",
+        "categoria": "local",
+        "pavimentada": false,
+        "velocidade_max_kmh": 30,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            690265.021,
+            7810349.0
+          ],
+          [
+            690265.021,
+            7811229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 271,
+        "bairro_id": 28,
+        "nome": "Via de Acesso 271",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            690830.0,
+            7810379.494
+          ],
+          [
+            691710.0,
+            7810379.494
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 272,
+        "bairro_id": 28,
+        "nome": "Via de Acesso 272",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            690830.0,
+            7810873.219
+          ],
+          [
+            691710.0,
+            7810873.219
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 273,
+        "bairro_id": 28,
+        "nome": "Via de Acesso 273",
+        "categoria": "local",
+        "pavimentada": true,
+        "velocidade_max_kmh": 30,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            690830.0,
+            7811158.85
+          ],
+          [
+            691710.0,
+            7811158.85
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 274,
+        "bairro_id": 28,
+        "nome": "Via de Acesso 274",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            690830.0,
+            7810891.379
+          ],
+          [
+            691710.0,
+            7810891.379
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 275,
+        "bairro_id": 28,
+        "nome": "Via de Acesso 275",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            690830.0,
+            7810598.239
+          ],
+          [
+            691710.0,
+            7810598.239
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 276,
+        "bairro_id": 28,
+        "nome": "Via de Acesso 276",
+        "categoria": "local",
+        "pavimentada": true,
+        "velocidade_max_kmh": 30,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            691109.626,
+            7810349.0
+          ],
+          [
+            691109.626,
+            7811229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 277,
+        "bairro_id": 28,
+        "nome": "Via de Acesso 277",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            691462.816,
+            7810349.0
+          ],
+          [
+            691462.816,
+            7811229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 278,
+        "bairro_id": 28,
+        "nome": "Via de Acesso 278",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            690884.826,
+            7810349.0
+          ],
+          [
+            690884.826,
+            7811229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 279,
+        "bairro_id": 28,
+        "nome": "Via de Acesso 279",
+        "categoria": "local",
+        "pavimentada": true,
+        "velocidade_max_kmh": 30,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            691303.481,
+            7810349.0
+          ],
+          [
+            691303.481,
+            7811229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 280,
+        "bairro_id": 28,
+        "nome": "Via de Acesso 280",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            690845.614,
+            7810349.0
+          ],
+          [
+            690845.614,
+            7811229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 281,
+        "bairro_id": 29,
+        "nome": "Via de Acesso 281",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            691830.0,
+            7810901.948
+          ],
+          [
+            692710.0,
+            7810901.948
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 282,
+        "bairro_id": 29,
+        "nome": "Via de Acesso 282",
+        "categoria": "local",
+        "pavimentada": true,
+        "velocidade_max_kmh": 30,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            691830.0,
+            7810778.424
+          ],
+          [
+            692710.0,
+            7810778.424
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 283,
+        "bairro_id": 29,
+        "nome": "Via de Acesso 283",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            691830.0,
+            7810873.603
+          ],
+          [
+            692710.0,
+            7810873.603
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 284,
+        "bairro_id": 29,
+        "nome": "Via de Acesso 284",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            691830.0,
+            7810830.978
+          ],
+          [
+            692710.0,
+            7810830.978
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 285,
+        "bairro_id": 29,
+        "nome": "Via de Acesso 285",
+        "categoria": "local",
+        "pavimentada": false,
+        "velocidade_max_kmh": 30,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            691830.0,
+            7810589.277
+          ],
+          [
+            692710.0,
+            7810589.277
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 286,
+        "bairro_id": 29,
+        "nome": "Via de Acesso 286",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            691946.194,
+            7810349.0
+          ],
+          [
+            691946.194,
+            7811229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 287,
+        "bairro_id": 29,
+        "nome": "Via de Acesso 287",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            691985.991,
+            7810349.0
+          ],
+          [
+            691985.991,
+            7811229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 288,
+        "bairro_id": 29,
+        "nome": "Via de Acesso 288",
+        "categoria": "local",
+        "pavimentada": true,
+        "velocidade_max_kmh": 30,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            692567.409,
+            7810349.0
+          ],
+          [
+            692567.409,
+            7811229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 289,
+        "bairro_id": 29,
+        "nome": "Via de Acesso 289",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            692663.248,
+            7810349.0
+          ],
+          [
+            692663.248,
+            7811229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 290,
+        "bairro_id": 29,
+        "nome": "Via de Acesso 290",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            692053.877,
+            7810349.0
+          ],
+          [
+            692053.877,
+            7811229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 291,
+        "bairro_id": 30,
+        "nome": "Via de Acesso 291",
+        "categoria": "local",
+        "pavimentada": true,
+        "velocidade_max_kmh": 30,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            692830.0,
+            7810478.596
+          ],
+          [
+            693710.0,
+            7810478.596
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 292,
+        "bairro_id": 30,
+        "nome": "Via de Acesso 292",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            692830.0,
+            7810645.667
+          ],
+          [
+            693710.0,
+            7810645.667
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 293,
+        "bairro_id": 30,
+        "nome": "Via de Acesso 293",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            692830.0,
+            7811081.912
+          ],
+          [
+            693710.0,
+            7811081.912
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 294,
+        "bairro_id": 30,
+        "nome": "Via de Acesso 294",
+        "categoria": "local",
+        "pavimentada": true,
+        "velocidade_max_kmh": 30,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            692830.0,
+            7811118.593
+          ],
+          [
+            693710.0,
+            7811118.593
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 295,
+        "bairro_id": 30,
+        "nome": "Via de Acesso 295",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            692830.0,
+            7811090.587
+          ],
+          [
+            693710.0,
+            7811090.587
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 296,
+        "bairro_id": 30,
+        "nome": "Via de Acesso 296",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            693593.068,
+            7810349.0
+          ],
+          [
+            693593.068,
+            7811229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 297,
+        "bairro_id": 30,
+        "nome": "Via de Acesso 297",
+        "categoria": "local",
+        "pavimentada": true,
+        "velocidade_max_kmh": 30,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            693618.031,
+            7810349.0
+          ],
+          [
+            693618.031,
+            7811229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 298,
+        "bairro_id": 30,
+        "nome": "Via de Acesso 298",
+        "categoria": "coletora",
+        "pavimentada": true,
+        "velocidade_max_kmh": 50,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            693339.931,
+            7810349.0
+          ],
+          [
+            693339.931,
+            7811229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 299,
+        "bairro_id": 30,
+        "nome": "Via de Acesso 299",
+        "categoria": "arterial",
+        "pavimentada": true,
+        "velocidade_max_kmh": 60,
+        "sentido": "unico",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            693006.78,
+            7810349.0
+          ],
+          [
+            693006.78,
+            7811229.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_via": 300,
+        "bairro_id": 30,
+        "nome": "Via de Acesso 300",
+        "categoria": "local",
+        "pavimentada": false,
+        "velocidade_max_kmh": 30,
+        "sentido": "duplo",
+        "comprimento_m": 880.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            693015.174,
+            7810349.0
+          ],
+          [
+            693015.174,
+            7811229.0
+          ]
+        ]
+      }
+    }
+  ]
+}

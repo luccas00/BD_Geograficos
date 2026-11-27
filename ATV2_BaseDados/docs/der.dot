@@ -1,0 +1,37 @@
+digraph DER {
+  graph [rankdir=LR, bgcolor="white", pad=0.3, nodesep=0.6, ranksep=1.0];
+  node [shape=plain, fontname="Helvetica"];
+  edge [fontname="Helvetica", fontsize=10];
+  bairro [label=<
+    <TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="5">
+      <TR><TD BGCOLOR="#e8e8e8"><B>bairro</B></TD></TR>
+      <TR><TD ALIGN="LEFT">PK id_bairro : integer</TD></TR>
+      <TR><TD ALIGN="LEFT">nome : varchar(80)</TD></TR>
+      <TR><TD ALIGN="LEFT">zona : varchar(20)</TD></TR>
+      <TR><TD ALIGN="LEFT">populacao : integer</TD></TR>
+      <TR><TD ALIGN="LEFT">renda_media : numeric</TD></TR>
+      <TR><TD ALIGN="LEFT">geom : Polygon (31983)</TD></TR>
+    </TABLE>>];
+  unidade [label=<
+    <TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="5">
+      <TR><TD BGCOLOR="#e8e8e8"><B>unidade_saude</B></TD></TR>
+      <TR><TD ALIGN="LEFT">PK id_unidade : integer</TD></TR>
+      <TR><TD ALIGN="LEFT">FK bairro_id : integer</TD></TR>
+      <TR><TD ALIGN="LEFT">nome : varchar(120)</TD></TR>
+      <TR><TD ALIGN="LEFT">tipo : varchar(30)</TD></TR>
+      <TR><TD ALIGN="LEFT">capacidade_diaria : integer</TD></TR>
+      <TR><TD ALIGN="LEFT">geom : Point (31983)</TD></TR>
+    </TABLE>>];
+  via [label=<
+    <TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="5">
+      <TR><TD BGCOLOR="#e8e8e8"><B>via_acesso</B></TD></TR>
+      <TR><TD ALIGN="LEFT">PK id_via : integer</TD></TR>
+      <TR><TD ALIGN="LEFT">FK bairro_id : integer</TD></TR>
+      <TR><TD ALIGN="LEFT">nome : varchar(120)</TD></TR>
+      <TR><TD ALIGN="LEFT">categoria : varchar(20)</TD></TR>
+      <TR><TD ALIGN="LEFT">velocidade_max_kmh : integer</TD></TR>
+      <TR><TD ALIGN="LEFT">geom : LineString (31983)</TD></TR>
+    </TABLE>>];
+  bairro -> unidade [label="1 : N  /  ST_CoveredBy"];
+  bairro -> via [label="1 : N  /  ST_CoveredBy"];
+}

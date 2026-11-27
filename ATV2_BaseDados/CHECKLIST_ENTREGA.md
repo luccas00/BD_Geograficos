@@ -1,0 +1,28 @@
+# Checklist de conformidade com o enunciado
+
+- [x] Domínio e recorte definidos.
+- [x] Dados sintéticos permitidos pelo enunciado.
+- [x] Método, versão, semente, parâmetros e distribuições documentados.
+- [x] Licença permite redistribuição.
+- [x] 3 tabelas espaciais relacionadas.
+- [x] 3 tipos geométricos: Polygon, Point e LineString.
+- [x] Pelo menos 4 atributos não geométricos por tabela espacial.
+- [x] 630 feições no total.
+- [x] SRID explícito e coerente: EPSG:31983.
+- [x] PK/FK, NOT NULL, UNIQUE e CHECK.
+- [x] Geometrias tipadas no PostGIS.
+- [x] Validação ST_IsValid, não vazias e não nulas.
+- [x] Integridade espacial com ST_CoveredBy.
+- [x] Índices espaciais GiST.
+- [x] Nomes em minúsculas e snake_case.
+- [x] UTF-8 explicitado.
+- [x] schema.sql, dados.sql e consultas.sql.
+- [x] verificacao.sql com assertivas automáticas.
+- [x] README.md com importação, versões, licença e citação.
+- [x] DICIONARIO.md com todas as colunas e metadados exigidos.
+- [x] DER.
+- [x] Scripts reprodutíveis.
+- [x] Validação local: 0 geometrias inválidas/vazias e 0 feições fora do bairro.
+- [ ] Executar teste PostGIS em banco limpo (`testar_postgis.sh` ou `.ps1`) e confirmar término sem erros.
+- [ ] Preencher nome e matrícula do segundo integrante.
+- [ ] Publicar em repositório GitHub público.

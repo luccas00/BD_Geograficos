@@ -1,0 +1,35 @@
+erDiagram
+    BAIRRO ||--o{ UNIDADE_SAUDE : possui
+    BAIRRO ||--o{ VIA_ACESSO : contem
+
+    BAIRRO {
+      integer id_bairro PK
+      varchar nome
+      varchar zona
+      integer populacao
+      numeric renda_media
+      numeric area_km2
+      numeric densidade_hab_km2
+      geometry geom_polygon_31983
+    }
+    UNIDADE_SAUDE {
+      integer id_unidade PK
+      integer bairro_id FK
+      varchar nome
+      varchar tipo
+      integer capacidade_diaria
+      boolean atendimento_24h
+      date data_implantacao
+      geometry geom_point_31983
+    }
+    VIA_ACESSO {
+      integer id_via PK
+      integer bairro_id FK
+      varchar nome
+      varchar categoria
+      boolean pavimentada
+      integer velocidade_max_kmh
+      varchar sentido
+      numeric comprimento_m
+      geometry geom_linestring_31983
+    }

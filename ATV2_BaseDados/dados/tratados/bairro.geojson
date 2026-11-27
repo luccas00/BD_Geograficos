@@ -1,0 +1,1182 @@
+{
+  "type": "FeatureCollection",
+  "name": "synthetic",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::31983"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id_bairro": 1,
+        "nome": "Bairro Sintetico 01",
+        "zona": "norte",
+        "populacao": 14942,
+        "renda_media": 6116.03,
+        "area_km2": 1.0,
+        "densidade_hab_km2": 14942.0
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              688770.0,
+              7805289.0
+            ],
+            [
+              689770.0,
+              7805289.0
+            ],
+            [
+              689770.0,
+              7806289.0
+            ],
+            [
+              688770.0,
+              7806289.0
+            ],
+            [
+              688770.0,
+              7805289.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_bairro": 2,
+        "nome": "Bairro Sintetico 02",
+        "zona": "sul",
+        "populacao": 11998,
+        "renda_media": 5609.91,
+        "area_km2": 1.0,
+        "densidade_hab_km2": 11998.0
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              689770.0,
+              7805289.0
+            ],
+            [
+              690770.0,
+              7805289.0
+            ],
+            [
+              690770.0,
+              7806289.0
+            ],
+            [
+              689770.0,
+              7806289.0
+            ],
+            [
+              689770.0,
+              7805289.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_bairro": 3,
+        "nome": "Bairro Sintetico 03",
+        "zona": "leste",
+        "populacao": 14813,
+        "renda_media": 5138.79,
+        "area_km2": 1.0,
+        "densidade_hab_km2": 14813.0
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              690770.0,
+              7805289.0
+            ],
+            [
+              691770.0,
+              7805289.0
+            ],
+            [
+              691770.0,
+              7806289.0
+            ],
+            [
+              690770.0,
+              7806289.0
+            ],
+            [
+              690770.0,
+              7805289.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_bairro": 4,
+        "nome": "Bairro Sintetico 04",
+        "zona": "oeste",
+        "populacao": 11054,
+        "renda_media": 5458.51,
+        "area_km2": 1.0,
+        "densidade_hab_km2": 11054.0
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              691770.0,
+              7805289.0
+            ],
+            [
+              692770.0,
+              7805289.0
+            ],
+            [
+              692770.0,
+              7806289.0
+            ],
+            [
+              691770.0,
+              7806289.0
+            ],
+            [
+              691770.0,
+              7805289.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_bairro": 5,
+        "nome": "Bairro Sintetico 05",
+        "zona": "central",
+        "populacao": 12778,
+        "renda_media": 2228.0,
+        "area_km2": 1.0,
+        "densidade_hab_km2": 12778.0
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              692770.0,
+              7805289.0
+            ],
+            [
+              693770.0,
+              7805289.0
+            ],
+            [
+              693770.0,
+              7806289.0
+            ],
+            [
+              692770.0,
+              7806289.0
+            ],
+            [
+              692770.0,
+              7805289.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_bairro": 6,
+        "nome": "Bairro Sintetico 06",
+        "zona": "sul",
+        "populacao": 7783,
+        "renda_media": 2431.78,
+        "area_km2": 1.0,
+        "densidade_hab_km2": 7783.0
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              688770.0,
+              7806289.0
+            ],
+            [
+              689770.0,
+              7806289.0
+            ],
+            [
+              689770.0,
+              7807289.0
+            ],
+            [
+              688770.0,
+              7807289.0
+            ],
+            [
+              688770.0,
+              7806289.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_bairro": 7,
+        "nome": "Bairro Sintetico 07",
+        "zona": "leste",
+        "populacao": 14426,
+        "renda_media": 2296.61,
+        "area_km2": 1.0,
+        "densidade_hab_km2": 14426.0
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              689770.0,
+              7806289.0
+            ],
+            [
+              690770.0,
+              7806289.0
+            ],
+            [
+              690770.0,
+              7807289.0
+            ],
+            [
+              689770.0,
+              7807289.0
+            ],
+            [
+              689770.0,
+              7806289.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_bairro": 8,
+        "nome": "Bairro Sintetico 08",
+        "zona": "oeste",
+        "populacao": 13731,
+        "renda_media": 2708.9,
+        "area_km2": 1.0,
+        "densidade_hab_km2": 13731.0
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              690770.0,
+              7806289.0
+            ],
+            [
+              691770.0,
+              7806289.0
+            ],
+            [
+              691770.0,
+              7807289.0
+            ],
+            [
+              690770.0,
+              7807289.0
+            ],
+            [
+              690770.0,
+              7806289.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_bairro": 9,
+        "nome": "Bairro Sintetico 09",
+        "zona": "central",
+        "populacao": 5959,
+        "renda_media": 4195.62,
+        "area_km2": 1.0,
+        "densidade_hab_km2": 5959.0
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              691770.0,
+              7806289.0
+            ],
+            [
+              692770.0,
+              7806289.0
+            ],
+            [
+              692770.0,
+              7807289.0
+            ],
+            [
+              691770.0,
+              7807289.0
+            ],
+            [
+              691770.0,
+              7806289.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_bairro": 10,
+        "nome": "Bairro Sintetico 10",
+        "zona": "norte",
+        "populacao": 13720,
+        "renda_media": 3214.18,
+        "area_km2": 1.0,
+        "densidade_hab_km2": 13720.0
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              692770.0,
+              7806289.0
+            ],
+            [
+              693770.0,
+              7806289.0
+            ],
+            [
+              693770.0,
+              7807289.0
+            ],
+            [
+              692770.0,
+              7807289.0
+            ],
+            [
+              692770.0,
+              7806289.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_bairro": 11,
+        "nome": "Bairro Sintetico 11",
+        "zona": "leste",
+        "populacao": 6506,
+        "renda_media": 4474.33,
+        "area_km2": 1.0,
+        "densidade_hab_km2": 6506.0
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              688770.0,
+              7807289.0
+            ],
+            [
+              689770.0,
+              7807289.0
+            ],
+            [
+              689770.0,
+              7808289.0
+            ],
+            [
+              688770.0,
+              7808289.0
+            ],
+            [
+              688770.0,
+              7807289.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_bairro": 12,
+        "nome": "Bairro Sintetico 12",
+        "zona": "oeste",
+        "populacao": 14291,
+        "renda_media": 5465.72,
+        "area_km2": 1.0,
+        "densidade_hab_km2": 14291.0
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              689770.0,
+              7807289.0
+            ],
+            [
+              690770.0,
+              7807289.0
+            ],
+            [
+              690770.0,
+              7808289.0
+            ],
+            [
+              689770.0,
+              7808289.0
+            ],
+            [
+              689770.0,
+              7807289.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_bairro": 13,
+        "nome": "Bairro Sintetico 13",
+        "zona": "central",
+        "populacao": 11684,
+        "renda_media": 4409.86,
+        "area_km2": 1.0,
+        "densidade_hab_km2": 11684.0
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              690770.0,
+              7807289.0
+            ],
+            [
+              691770.0,
+              7807289.0
+            ],
+            [
+              691770.0,
+              7808289.0
+            ],
+            [
+              690770.0,
+              7808289.0
+            ],
+            [
+              690770.0,
+              7807289.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_bairro": 14,
+        "nome": "Bairro Sintetico 14",
+        "zona": "norte",
+        "populacao": 8808,
+        "renda_media": 4679.52,
+        "area_km2": 1.0,
+        "densidade_hab_km2": 8808.0
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              691770.0,
+              7807289.0
+            ],
+            [
+              692770.0,
+              7807289.0
+            ],
+            [
+              692770.0,
+              7808289.0
+            ],
+            [
+              691770.0,
+              7808289.0
+            ],
+            [
+              691770.0,
+              7807289.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_bairro": 15,
+        "nome": "Bairro Sintetico 15",
+        "zona": "sul",
+        "populacao": 11493,
+        "renda_media": 4990.05,
+        "area_km2": 1.0,
+        "densidade_hab_km2": 11493.0
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              692770.0,
+              7807289.0
+            ],
+            [
+              693770.0,
+              7807289.0
+            ],
+            [
+              693770.0,
+              7808289.0
+            ],
+            [
+              692770.0,
+              7808289.0
+            ],
+            [
+              692770.0,
+              7807289.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_bairro": 16,
+        "nome": "Bairro Sintetico 16",
+        "zona": "oeste",
+        "populacao": 14227,
+        "renda_media": 2020.86,
+        "area_km2": 1.0,
+        "densidade_hab_km2": 14227.0
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              688770.0,
+              7808289.0
+            ],
+            [
+              689770.0,
+              7808289.0
+            ],
+            [
+              689770.0,
+              7809289.0
+            ],
+            [
+              688770.0,
+              7809289.0
+            ],
+            [
+              688770.0,
+              7808289.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_bairro": 17,
+        "nome": "Bairro Sintetico 17",
+        "zona": "central",
+        "populacao": 13216,
+        "renda_media": 1679.36,
+        "area_km2": 1.0,
+        "densidade_hab_km2": 13216.0
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              689770.0,
+              7808289.0
+            ],
+            [
+              690770.0,
+              7808289.0
+            ],
+            [
+              690770.0,
+              7809289.0
+            ],
+            [
+              689770.0,
+              7809289.0
+            ],
+            [
+              689770.0,
+              7808289.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_bairro": 18,
+        "nome": "Bairro Sintetico 18",
+        "zona": "norte",
+        "populacao": 9760,
+        "renda_media": 2198.01,
+        "area_km2": 1.0,
+        "densidade_hab_km2": 9760.0
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              690770.0,
+              7808289.0
+            ],
+            [
+              691770.0,
+              7808289.0
+            ],
+            [
+              691770.0,
+              7809289.0
+            ],
+            [
+              690770.0,
+              7809289.0
+            ],
+            [
+              690770.0,
+              7808289.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_bairro": 19,
+        "nome": "Bairro Sintetico 19",
+        "zona": "sul",
+        "populacao": 11348,
+        "renda_media": 3310.73,
+        "area_km2": 1.0,
+        "densidade_hab_km2": 11348.0
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              691770.0,
+              7808289.0
+            ],
+            [
+              692770.0,
+              7808289.0
+            ],
+            [
+              692770.0,
+              7809289.0
+            ],
+            [
+              691770.0,
+              7809289.0
+            ],
+            [
+              691770.0,
+              7808289.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_bairro": 20,
+        "nome": "Bairro Sintetico 20",
+        "zona": "leste",
+        "populacao": 13288,
+        "renda_media": 2094.3,
+        "area_km2": 1.0,
+        "densidade_hab_km2": 13288.0
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              692770.0,
+              7808289.0
+            ],
+            [
+              693770.0,
+              7808289.0
+            ],
+            [
+              693770.0,
+              7809289.0
+            ],
+            [
+              692770.0,
+              7809289.0
+            ],
+            [
+              692770.0,
+              7808289.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_bairro": 21,
+        "nome": "Bairro Sintetico 21",
+        "zona": "central",
+        "populacao": 14448,
+        "renda_media": 1613.18,
+        "area_km2": 1.0,
+        "densidade_hab_km2": 14448.0
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              688770.0,
+              7809289.0
+            ],
+            [
+              689770.0,
+              7809289.0
+            ],
+            [
+              689770.0,
+              7810289.0
+            ],
+            [
+              688770.0,
+              7810289.0
+            ],
+            [
+              688770.0,
+              7809289.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_bairro": 22,
+        "nome": "Bairro Sintetico 22",
+        "zona": "norte",
+        "populacao": 13673,
+        "renda_media": 3535.87,
+        "area_km2": 1.0,
+        "densidade_hab_km2": 13673.0
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              689770.0,
+              7809289.0
+            ],
+            [
+              690770.0,
+              7809289.0
+            ],
+            [
+              690770.0,
+              7810289.0
+            ],
+            [
+              689770.0,
+              7810289.0
+            ],
+            [
+              689770.0,
+              7809289.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_bairro": 23,
+        "nome": "Bairro Sintetico 23",
+        "zona": "sul",
+        "populacao": 12973,
+        "renda_media": 4799.88,
+        "area_km2": 1.0,
+        "densidade_hab_km2": 12973.0
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              690770.0,
+              7809289.0
+            ],
+            [
+              691770.0,
+              7809289.0
+            ],
+            [
+              691770.0,
+              7810289.0
+            ],
+            [
+              690770.0,
+              7810289.0
+            ],
+            [
+              690770.0,
+              7809289.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_bairro": 24,
+        "nome": "Bairro Sintetico 24",
+        "zona": "leste",
+        "populacao": 14830,
+        "renda_media": 4854.41,
+        "area_km2": 1.0,
+        "densidade_hab_km2": 14830.0
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              691770.0,
+              7809289.0
+            ],
+            [
+              692770.0,
+              7809289.0
+            ],
+            [
+              692770.0,
+              7810289.0
+            ],
+            [
+              691770.0,
+              7810289.0
+            ],
+            [
+              691770.0,
+              7809289.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_bairro": 25,
+        "nome": "Bairro Sintetico 25",
+        "zona": "oeste",
+        "populacao": 8020,
+        "renda_media": 4699.98,
+        "area_km2": 1.0,
+        "densidade_hab_km2": 8020.0
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              692770.0,
+              7809289.0
+            ],
+            [
+              693770.0,
+              7809289.0
+            ],
+            [
+              693770.0,
+              7810289.0
+            ],
+            [
+              692770.0,
+              7810289.0
+            ],
+            [
+              692770.0,
+              7809289.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_bairro": 26,
+        "nome": "Bairro Sintetico 26",
+        "zona": "norte",
+        "populacao": 10844,
+        "renda_media": 3299.87,
+        "area_km2": 1.0,
+        "densidade_hab_km2": 10844.0
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              688770.0,
+              7810289.0
+            ],
+            [
+              689770.0,
+              7810289.0
+            ],
+            [
+              689770.0,
+              7811289.0
+            ],
+            [
+              688770.0,
+              7811289.0
+            ],
+            [
+              688770.0,
+              7810289.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_bairro": 27,
+        "nome": "Bairro Sintetico 27",
+        "zona": "sul",
+        "populacao": 14896,
+        "renda_media": 5403.84,
+        "area_km2": 1.0,
+        "densidade_hab_km2": 14896.0
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              689770.0,
+              7810289.0
+            ],
+            [
+              690770.0,
+              7810289.0
+            ],
+            [
+              690770.0,
+              7811289.0
+            ],
+            [
+              689770.0,
+              7811289.0
+            ],
+            [
+              689770.0,
+              7810289.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_bairro": 28,
+        "nome": "Bairro Sintetico 28",
+        "zona": "leste",
+        "populacao": 4322,
+        "renda_media": 2693.13,
+        "area_km2": 1.0,
+        "densidade_hab_km2": 4322.0
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              690770.0,
+              7810289.0
+            ],
+            [
+              691770.0,
+              7810289.0
+            ],
+            [
+              691770.0,
+              7811289.0
+            ],
+            [
+              690770.0,
+              7811289.0
+            ],
+            [
+              690770.0,
+              7810289.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_bairro": 29,
+        "nome": "Bairro Sintetico 29",
+        "zona": "oeste",
+        "populacao": 7402,
+        "renda_media": 2839.24,
+        "area_km2": 1.0,
+        "densidade_hab_km2": 7402.0
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              691770.0,
+              7810289.0
+            ],
+            [
+              692770.0,
+              7810289.0
+            ],
+            [
+              692770.0,
+              7811289.0
+            ],
+            [
+              691770.0,
+              7811289.0
+            ],
+            [
+              691770.0,
+              7810289.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_bairro": 30,
+        "nome": "Bairro Sintetico 30",
+        "zona": "central",
+        "populacao": 7834,
+        "renda_media": 5356.65,
+        "area_km2": 1.0,
+        "densidade_hab_km2": 7834.0
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              692770.0,
+              7810289.0
+            ],
+            [
+              693770.0,
+              7810289.0
+            ],
+            [
+              693770.0,
+              7811289.0
+            ],
+            [
+              692770.0,
+              7811289.0
+            ],
+            [
+              692770.0,
+              7810289.0
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

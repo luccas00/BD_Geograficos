@@ -1,0 +1,174 @@
+<mxfile host="app.diagrams.net" pages="2">
+  <diagram name="Diagrama de Transformacao" id="FSz7k_JFMwfHZ4p_MhZ_">
+    <mxGraphModel dx="3535" dy="1943" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1920" pageHeight="1080" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title2" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=28;fontStyle=1;" value="Diagrama de Transformação" vertex="1">
+          <mxGeometry height="50" width="700" x="40" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="t_ocorr" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingTop=10;spacingLeft=10;fontSize=16;strokeWidth=1.5;fontStyle=0" value="&lt;span&gt;Ocorrencia_Crime&lt;/span&gt;&lt;br&gt;&lt;i&gt;Point&lt;/i&gt;&lt;hr&gt;tipo&lt;br&gt;data&lt;br&gt;hora" vertex="1">
+          <mxGeometry height="150" width="240" x="100" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="t_area" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingTop=10;spacingLeft=10;fontSize=16;strokeWidth=1.5;fontStyle=0" value="&lt;span&gt;Area_Responsabilidade&lt;/span&gt;&lt;br&gt;&lt;i&gt;Planar Subdivision&lt;/i&gt;&lt;hr&gt;idArea&lt;br&gt;nome" vertex="1">
+          <mxGeometry height="130" width="240" x="100" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="op_agreg" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=16;strokeWidth=1.5;fontStyle=0" value="&lt;span&gt;Agregação Espacial&lt;/span&gt;&lt;br&gt;Contagem de ocorrências por área&lt;br&gt;&lt;i&gt;Entrada: pontos + subdivisão planar&lt;/i&gt;" vertex="1">
+          <mxGeometry height="110" width="270" x="480" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="t_crimes_area" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingTop=10;spacingLeft=10;fontSize=16;strokeWidth=1.5;dashed=1;dashPattern=6 4;fontStyle=0" value="&lt;span&gt;Crimes_Por_Area&lt;/span&gt;&lt;br&gt;&lt;i&gt;Planar Subdivision — derivada&lt;/i&gt;&lt;hr&gt;idArea&lt;br&gt;quantidadeCrimes: INTEGER&lt;br&gt;taxaCrimes: REAL" vertex="1">
+          <mxGeometry height="165" width="290" x="980" y="242.5" as="geometry" />
+        </mxCell>
+        <mxCell id="te1" edge="1" parent="1" source="t_ocorr" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;fontSize=16;fontStyle=0" target="op_agreg" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="te2" edge="1" parent="1" source="t_area" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;fontSize=16;fontStyle=0" target="op_agreg" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="te3" edge="1" parent="1" source="op_agreg" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;fontSize=16;fontStyle=0" target="t_crimes_area" value="materializada">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t_gps" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingTop=10;spacingLeft=10;fontSize=16;strokeWidth=1.5;fontStyle=0" value="&lt;span&gt;Posicao_GPS&lt;/span&gt;&lt;br&gt;&lt;i&gt;Point&lt;/i&gt;&lt;hr&gt;idPosicao&lt;br&gt;data&lt;br&gt;hora" vertex="1">
+          <mxGeometry height="135" width="240" x="100" y="687.5" as="geometry" />
+        </mxCell>
+        <mxCell id="op_sel" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=16;strokeWidth=1.5;fontStyle=0" value="&lt;span&gt;Seleção Temporal&lt;/span&gt;&lt;br&gt;Maior data/hora de cada viatura&lt;br&gt;&lt;i&gt;Última posição conhecida&lt;/i&gt;" vertex="1">
+          <mxGeometry height="110" width="270" x="480" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="t_pos_atual" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingTop=10;spacingLeft=10;fontSize=16;strokeWidth=1.5;dashed=1;dashPattern=6 4;fontStyle=0" value="&lt;span&gt;Posicao_Atual_Viatura&lt;/span&gt;&lt;br&gt;&lt;i&gt;Point — derivada&lt;/i&gt;&lt;hr&gt;idViatura&lt;br&gt;data&lt;br&gt;hora" vertex="1">
+          <mxGeometry height="135" width="290" x="920" y="687.5" as="geometry" />
+        </mxCell>
+        <mxCell id="te4" edge="1" parent="1" source="t_gps" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;fontSize=16;fontStyle=0" target="op_sel" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="te5" edge="1" parent="1" source="op_sel" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;fontSize=16;fontStyle=0" target="t_pos_atual" value="materializada">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nota_t" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontStyle=0" value="As classes tracejadas representam resultados derivados. &lt;br&gt;&lt;br&gt;A primeira transformação apoia a análise geoestatística a segunda obtém a posição atual das viaturas." vertex="1">
+          <mxGeometry height="170" width="600" x="640" y="470" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="Diagrama de Apresentacao" id="sDuf9xtivbrowx5gq0oH">
+    <mxGraphModel dx="2049" dy="1126" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1920" pageHeight="1080" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title3" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=28;fontStyle=1;" value="Diagrama de Apresentação" vertex="1">
+          <mxGeometry height="50" width="700" x="40" y="25" as="geometry" />
+        </mxCell>
+        <mxCell id="note3" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=14;" value="Classe/representação à esquerda e apresentação à direita, ligada por linha tracejada." vertex="1">
+          <mxGeometry height="45" width="1200" x="40" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_src" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=8;fontSize=14;strokeWidth=1.3;" value="&lt;b&gt;Regiao_Metropolitana&lt;/b&gt;&lt;br&gt;&lt;i&gt;Polygon&lt;/i&gt;" vertex="1">
+          <mxGeometry height="75" width="210" x="60" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_pres" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingTop=7;spacingLeft=8;fontSize=14;strokeWidth=1.3;dashed=1;dashPattern=6 4;" value="&lt;b&gt;Regiao_Metropolitana — Limite metropolitano&lt;/b&gt;&lt;br&gt;&lt;i&gt;Contexto territorial&lt;/i&gt;&lt;hr&gt;&lt;b&gt;Operação:&lt;/b&gt; Apresentar&lt;br&gt;&lt;b&gt;Simbologia:&lt;/b&gt; contorno destacado, sem preenchimento" vertex="1">
+          <mxGeometry height="115" width="390" x="370" y="145" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_edge" edge="1" parent="1" source="p1_src" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;dashed=1;dashPattern=6 4;fontSize=14;" target="p1_pres" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_src" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=8;fontSize=14;strokeWidth=1.3;" value="&lt;b&gt;Municipio&lt;/b&gt;&lt;br&gt;&lt;i&gt;Polygon&lt;/i&gt;" vertex="1">
+          <mxGeometry height="75" width="210" x="60" y="305" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_pres" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingTop=7;spacingLeft=8;fontSize=14;strokeWidth=1.3;dashed=1;dashPattern=6 4;" value="&lt;b&gt;Municipio — Limites municipais&lt;/b&gt;&lt;br&gt;&lt;i&gt;Referência administrativa&lt;/i&gt;&lt;hr&gt;&lt;b&gt;Operação:&lt;/b&gt; Apresentar(nome)&lt;br&gt;&lt;b&gt;Simbologia:&lt;/b&gt; contorno fino; rótulo pelo nome" vertex="1">
+          <mxGeometry height="115" width="390" x="370" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_edge" edge="1" parent="1" source="p2_src" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;dashed=1;dashPattern=6 4;fontSize=14;" target="p2_pres" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_src" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=8;fontSize=14;strokeWidth=1.3;" value="&lt;b&gt;Area_Responsabilidade&lt;/b&gt;&lt;br&gt;&lt;i&gt;Planar Subdivision&lt;/i&gt;" vertex="1">
+          <mxGeometry height="75" width="210" x="60" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_pres" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingTop=7;spacingLeft=8;fontSize=14;strokeWidth=1.3;dashed=1;dashPattern=6 4;" value="&lt;b&gt;Area_Responsabilidade — Áreas por companhia&lt;/b&gt;&lt;br&gt;&lt;i&gt;Responsabilidade operacional&lt;/i&gt;&lt;hr&gt;&lt;b&gt;Operação:&lt;/b&gt; Classificar(companhia)&lt;br&gt;&lt;b&gt;Simbologia:&lt;/b&gt; preenchimentos distintos por companhia; limites visíveis" vertex="1">
+          <mxGeometry height="115" width="390" x="370" y="435" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_edge" edge="1" parent="1" source="p3_src" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;dashed=1;dashPattern=6 4;fontSize=14;" target="p3_pres" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p4_src" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=8;fontSize=14;strokeWidth=1.3;" value="&lt;b&gt;Ocorrencia_Crime&lt;/b&gt;&lt;br&gt;&lt;i&gt;Point&lt;/i&gt;" vertex="1">
+          <mxGeometry height="75" width="210" x="60" y="595" as="geometry" />
+        </mxCell>
+        <mxCell id="p4_pres" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingTop=7;spacingLeft=8;fontSize=14;strokeWidth=1.3;dashed=1;dashPattern=6 4;" value="&lt;b&gt;Ocorrencia_Crime — Ocorrências por tipo&lt;/b&gt;&lt;br&gt;&lt;i&gt;Análise criminal&lt;/i&gt;&lt;hr&gt;&lt;b&gt;Operação:&lt;/b&gt; Classificar(tipo)&lt;br&gt;&lt;b&gt;Simbologia:&lt;/b&gt; símbolos distintos conforme o tipo de crime" vertex="1">
+          <mxGeometry height="115" width="390" x="370" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="p4_edge" edge="1" parent="1" source="p4_src" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;dashed=1;dashPattern=6 4;fontSize=14;" target="p4_pres" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p5_src" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=8;fontSize=14;strokeWidth=1.3;" value="&lt;b&gt;Ponto_Problematico&lt;/b&gt;&lt;br&gt;&lt;i&gt;Point&lt;/i&gt;" vertex="1">
+          <mxGeometry height="75" width="210" x="60" y="740" as="geometry" />
+        </mxCell>
+        <mxCell id="p5_pres" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingTop=7;spacingLeft=8;fontSize=14;strokeWidth=1.3;dashed=1;dashPattern=6 4;" value="&lt;b&gt;Ponto_Problematico — Pontos problemáticos&lt;/b&gt;&lt;br&gt;&lt;i&gt;Apoio ao patrulhamento&lt;/i&gt;&lt;hr&gt;&lt;b&gt;Operação:&lt;/b&gt; Simbolizar(tipo)&lt;br&gt;&lt;b&gt;Simbologia:&lt;/b&gt; símbolo de alerta; rótulo opcional do tipo" vertex="1">
+          <mxGeometry height="115" width="390" x="370" y="725" as="geometry" />
+        </mxCell>
+        <mxCell id="p5_edge" edge="1" parent="1" source="p5_src" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;dashed=1;dashPattern=6 4;fontSize=14;" target="p5_pres" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p6_src" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=8;fontSize=14;strokeWidth=1.3;" value="&lt;b&gt;Crimes_Por_Area&lt;/b&gt;&lt;br&gt;&lt;i&gt;Planar Subdivision&lt;/i&gt;" vertex="1">
+          <mxGeometry height="75" width="210" x="60" y="885" as="geometry" />
+        </mxCell>
+        <mxCell id="p6_pres" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingTop=7;spacingLeft=8;fontSize=14;strokeWidth=1.3;dashed=1;dashPattern=6 4;" value="&lt;b&gt;Crimes_Por_Area — Mapa de concentração de crimes&lt;/b&gt;&lt;br&gt;&lt;i&gt;Análise geoestatística&lt;/i&gt;&lt;hr&gt;&lt;b&gt;Operação:&lt;/b&gt; Classificar(quantidadeCrimes)&lt;br&gt;&lt;b&gt;Simbologia:&lt;/b&gt; classes graduadas pela quantidade/taxa de crimes" vertex="1">
+          <mxGeometry height="115" width="390" x="370" y="870" as="geometry" />
+        </mxCell>
+        <mxCell id="p6_edge" edge="1" parent="1" source="p6_src" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;dashed=1;dashPattern=6 4;fontSize=14;" target="p6_pres" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p7_src" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=8;fontSize=14;strokeWidth=1.3;" value="&lt;b&gt;Unidade_PM&lt;/b&gt;&lt;br&gt;&lt;i&gt;Point&lt;/i&gt;" vertex="1">
+          <mxGeometry height="75" width="210" x="1000" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="p7_pres" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingTop=7;spacingLeft=8;fontSize=14;strokeWidth=1.3;dashed=1;dashPattern=6 4;" value="&lt;b&gt;Unidade_PM — Quartéis da PM&lt;/b&gt;&lt;br&gt;&lt;i&gt;Referência operacional&lt;/i&gt;&lt;hr&gt;&lt;b&gt;Operação:&lt;/b&gt; Apresentar&lt;br&gt;&lt;b&gt;Simbologia:&lt;/b&gt; símbolo de unidade policial" vertex="1">
+          <mxGeometry height="115" width="390" x="1310" y="145" as="geometry" />
+        </mxCell>
+        <mxCell id="p7_edge" edge="1" parent="1" source="p7_src" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;dashed=1;dashPattern=6 4;fontSize=14;" target="p7_pres" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_src" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=8;fontSize=14;strokeWidth=1.3;" value="&lt;b&gt;Delegacia&lt;/b&gt;&lt;br&gt;&lt;i&gt;Point&lt;/i&gt;" vertex="1">
+          <mxGeometry height="75" width="210" x="1000" y="305" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_pres" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingTop=7;spacingLeft=8;fontSize=14;strokeWidth=1.3;dashed=1;dashPattern=6 4;" value="&lt;b&gt;Delegacia — Delegacias da Polícia Civil&lt;/b&gt;&lt;br&gt;&lt;i&gt;Referência policial&lt;/i&gt;&lt;hr&gt;&lt;b&gt;Operação:&lt;/b&gt; Apresentar&lt;br&gt;&lt;b&gt;Simbologia:&lt;/b&gt; símbolo distinto de delegacia" vertex="1">
+          <mxGeometry height="115" width="390" x="1310" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_edge" edge="1" parent="1" source="p8_src" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;dashed=1;dashPattern=6 4;fontSize=14;" target="p8_pres" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p9_src" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=8;fontSize=14;strokeWidth=1.3;" value="&lt;b&gt;Itinerario_Ronda&lt;/b&gt;&lt;br&gt;&lt;i&gt;Line&lt;/i&gt;" vertex="1">
+          <mxGeometry height="75" width="210" x="1000" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="p9_pres" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingTop=7;spacingLeft=8;fontSize=14;strokeWidth=1.3;dashed=1;dashPattern=6 4;" value="&lt;b&gt;Itinerario_Ronda — Itinerários de ronda&lt;/b&gt;&lt;br&gt;&lt;i&gt;Planejamento de patrulhamento&lt;/i&gt;&lt;hr&gt;&lt;b&gt;Operação:&lt;/b&gt; Apresentar&lt;br&gt;&lt;b&gt;Simbologia:&lt;/b&gt; linha contínua; espessura uniforme" vertex="1">
+          <mxGeometry height="115" width="390" x="1310" y="435" as="geometry" />
+        </mxCell>
+        <mxCell id="p9_edge" edge="1" parent="1" source="p9_src" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;dashed=1;dashPattern=6 4;fontSize=14;" target="p9_pres" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p10_src" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=8;fontSize=14;strokeWidth=1.3;" value="&lt;b&gt;Posicao_Atual_Viatura&lt;/b&gt;&lt;br&gt;&lt;i&gt;Point&lt;/i&gt;" vertex="1">
+          <mxGeometry height="75" width="210" x="1000" y="595" as="geometry" />
+        </mxCell>
+        <mxCell id="p10_pres" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingTop=7;spacingLeft=8;fontSize=14;strokeWidth=1.3;dashed=1;dashPattern=6 4;" value="&lt;b&gt;Posicao_Atual_Viatura — Posição atual das viaturas&lt;/b&gt;&lt;br&gt;&lt;i&gt;Despacho de emergência&lt;/i&gt;&lt;hr&gt;&lt;b&gt;Operação:&lt;/b&gt; Destacar&lt;br&gt;&lt;b&gt;Simbologia:&lt;/b&gt; símbolo de viatura com destaque" vertex="1">
+          <mxGeometry height="115" width="390" x="1310" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="p10_edge" edge="1" parent="1" source="p10_src" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;dashed=1;dashPattern=6 4;fontSize=14;" target="p10_pres" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p11_src" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=8;fontSize=14;strokeWidth=1.3;" value="&lt;b&gt;Hospital&lt;/b&gt;&lt;br&gt;&lt;i&gt;Point&lt;/i&gt;" vertex="1">
+          <mxGeometry height="75" width="210" x="1000" y="740" as="geometry" />
+        </mxCell>
+        <mxCell id="p11_pres" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingTop=7;spacingLeft=8;fontSize=14;strokeWidth=1.3;dashed=1;dashPattern=6 4;" value="&lt;b&gt;Hospital — Hospitais de pronto-socorro&lt;/b&gt;&lt;br&gt;&lt;i&gt;Apoio a emergências&lt;/i&gt;&lt;hr&gt;&lt;b&gt;Operação:&lt;/b&gt; Apresentar&lt;br&gt;&lt;b&gt;Simbologia:&lt;/b&gt; símbolo hospitalar" vertex="1">
+          <mxGeometry height="115" width="390" x="1310" y="725" as="geometry" />
+        </mxCell>
+        <mxCell id="p11_edge" edge="1" parent="1" source="p11_src" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;dashed=1;dashPattern=6 4;fontSize=14;" target="p11_pres" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p12_src" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=8;fontSize=14;strokeWidth=1.3;" value="&lt;b&gt;Viatura_SAMU&lt;/b&gt;&lt;br&gt;&lt;i&gt;Point&lt;/i&gt;" vertex="1">
+          <mxGeometry height="75" width="210" x="1000" y="885" as="geometry" />
+        </mxCell>
+        <mxCell id="p12_pres" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingTop=7;spacingLeft=8;fontSize=14;strokeWidth=1.3;dashed=1;dashPattern=6 4;" value="&lt;b&gt;Viatura_SAMU — Viaturas do SAMU&lt;/b&gt;&lt;br&gt;&lt;i&gt;Apoio a emergências&lt;/i&gt;&lt;hr&gt;&lt;b&gt;Operação:&lt;/b&gt; Destacar&lt;br&gt;&lt;b&gt;Simbologia:&lt;/b&gt; símbolo de ambulância" vertex="1">
+          <mxGeometry height="115" width="390" x="1310" y="870" as="geometry" />
+        </mxCell>
+        <mxCell id="p12_edge" edge="1" parent="1" source="p12_src" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;dashed=1;dashPattern=6 4;fontSize=14;" target="p12_pres" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

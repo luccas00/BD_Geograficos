@@ -1,0 +1,11 @@
+OK bairro: 30 feições
+OK unidade_saude: 300 feições
+OK via_acesso: 300 feições
+OK total: 630 feições (mínimo exigido: 500)
+Validação estrutural local concluída. A validação espacial definitiva está em sql/verificacao.sql para PostGIS.
+
+Observação: esta validação é estrutural. A validação espacial em PostGIS deve ser executada com scripts/testar_postgis.sh ou .ps1.
+Validação geométrica adicional no ambiente de geração (Shapely 2.1.2):
+- bairros inválidos/vazios: 0
+- unidades inválidas ou fora do bairro referenciado: 0
+- vias inválidas ou fora do bairro referenciado: 0

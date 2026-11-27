@@ -1,0 +1,72 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazil]{babel}
+\usepackage{geometry}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{hyperref}
+\usepackage{setspace}
+\geometry{top=2.2cm,bottom=2.2cm,left=2.5cm,right=2.5cm}
+\setstretch{1.08}
+\setlength{\parindent}{1.2cm}
+\setlength{\parskip}{3pt}
+
+% Edite apenas estes campos se necessário.
+\newcommand{\integranteUm}{Luccas Carneiro}
+\newcommand{\matriculaUm}{20.1.8015}
+\newcommand{\integranteDois}{Thiago Ker}
+\newcommand{\matriculaDois}{23.2.8019}
+
+\begin{document}
+\begin{center}
+{\Large\textbf{CSI803 -- Banco de Dados Geográficos}}\\[0.15cm]
+{\large\textbf{Coleta e Documentação de uma Base de Dados Geográficos}}\\[0.2cm]
+\textbf{Base Geográfica Sintética de Acessibilidade a Serviços de Saúde}\\[0.45cm]
+
+\begin{tabular}{ll}
+\textbf{Integrante} & \textbf{Matrícula} \\
+\integranteUm & \matriculaUm \\
+\integranteDois & \matriculaDois \\
+\end{tabular}
+\end{center}
+
+\section*{1. Objetivo e estrutura da base}
+A base, na versão 1.0.0, foi construída para apoiar análises acadêmicas de acessibilidade espacial a serviços de saúde. Optou-se por dados sintéticos para tornar a atividade totalmente reprodutível, evitar restrições de redistribuição e não utilizar dados pessoais. A geração utiliza semente fixa \texttt{8032026}, com parâmetros e distribuições documentados no \texttt{DICIONARIO.md}. O recorte possui 30 bairros sintéticos, 300 unidades de saúde e 300 vias de acesso, totalizando \textbf{630 feições}.
+
+\begin{center}
+\begin{tabular}{lrrl}
+\toprule
+\textbf{Tabela} & \textbf{Registros} & \textbf{SRID} & \textbf{Geometria} \\
+\midrule
+\texttt{bairro} & 30 & 31983 & Polygon \\
+\texttt{unidade\_saude} & 300 & 31983 & Point \\
+\texttt{via\_acesso} & 300 & 31983 & LineString \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Os dados são gerados diretamente no sistema de referência final, sem necessidade de reprojeção. Foi adotado o EPSG:31983 (SIRGAS 2000 / UTM 23S), adequado ao recorte em Minas Gerais e conveniente para cálculos em metros. As tabelas possuem atributos alfanuméricos, chaves primárias e estrangeiras, restrições \texttt{CHECK}, colunas geométricas tipadas e índices espaciais GiST.
+
+\section*{2. Relacionamentos e integridade espacial}
+As tabelas \texttt{unidade\_saude} e \texttt{via\_acesso} possuem a chave estrangeira \texttt{bairro\_id}, formando relacionamentos N:1 com \texttt{bairro}. Além da integridade referencial, foram implementadas restrições espaciais por \textit{triggers}: uma unidade de saúde deve estar coberta pelo polígono do bairro informado e cada via deve estar totalmente contida no mesmo bairro, usando \texttt{ST\_CoveredBy}. Também são verificadas geometrias válidas, não vazias e não nulas.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.95\textwidth]{der.png}
+\caption{Diagrama entidade-relacionamento simplificado da base.}
+\end{figure}
+
+\section*{3. Geração, documentação e validação}
+O script \texttt{scripts/gerar\_dados.py} recria tanto o arquivo de carga \texttt{sql/dados.sql} quanto os três GeoJSON em \texttt{dados/tratados}. A carga principal é feita diretamente no PostGIS por \texttt{schema.sql} e \texttt{dados.sql}. O arquivo \texttt{verificacao.sql} confere volume, SRID, tipos geométricos, validade e relações espaciais. Já \texttt{consultas.sql} contém exemplos com \texttt{ST\_CoveredBy}, \texttt{ST\_DWithin}, \texttt{ST\_Distance}, busca KNN e \texttt{ST\_Length}.
+
+O dicionário completo está em \texttt{DICIONARIO.md}, contendo fonte/método de geração, cobertura, SRID, tratamentos, atributos, domínios, relacionamentos e limitações. A base pode ser validada em banco limpo com a imagem Docker \texttt{postgis/postgis:16-3.4}, por meio dos scripts \texttt{testar\_postgis.sh} ou \texttt{testar\_postgis.ps1}.
+
+\section*{4. Ferramentas utilizadas}
+Foram utilizados \textbf{Python} para geração determinística dos dados, \textbf{PostgreSQL/PostGIS} para modelagem e consultas espaciais, \textbf{Docker} para disponibilizar um ambiente reproduzível e \textbf{Graphviz/Mermaid} para documentação do modelo. O relatório foi preparado em \LaTeX{} para compilação no Overleaf.
+
+\section*{5. Limitações}
+A base é exclusivamente acadêmica. Bairros, serviços, população, renda e vias são sintéticos e não devem ser interpretados como informações reais de João Monlevade ou utilizados em decisões de saúde ou planejamento urbano.
+
+\end{document}

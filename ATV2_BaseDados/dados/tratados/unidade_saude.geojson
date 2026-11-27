@@ -1,0 +1,5712 @@
+{
+  "type": "FeatureCollection",
+  "name": "synthetic",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::31983"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 1,
+        "bairro_id": 1,
+        "nome": "Unidade de Saude 001",
+        "tipo": "hospital",
+        "capacidade_diaria": 587,
+        "atendimento_24h": true,
+        "data_implantacao": "2011-08-10"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          689353.06,
+          7805623.485
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 2,
+        "bairro_id": 1,
+        "nome": "Unidade de Saude 002",
+        "tipo": "clinica_publica",
+        "capacidade_diaria": 96,
+        "atendimento_24h": false,
+        "data_implantacao": "2023-03-11"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          689462.625,
+          7805783.315
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 3,
+        "bairro_id": 1,
+        "nome": "Unidade de Saude 003",
+        "tipo": "ubs",
+        "capacidade_diaria": 166,
+        "atendimento_24h": false,
+        "data_implantacao": "2010-05-28"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          689617.696,
+          7805498.867
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 4,
+        "bairro_id": 1,
+        "nome": "Unidade de Saude 004",
+        "tipo": "upa",
+        "capacidade_diaria": 339,
+        "atendimento_24h": true,
+        "data_implantacao": "2001-04-23"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          688891.171,
+          7806034.812
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 5,
+        "bairro_id": 1,
+        "nome": "Unidade de Saude 005",
+        "tipo": "hospital",
+        "capacidade_diaria": 533,
+        "atendimento_24h": true,
+        "data_implantacao": "2018-09-11"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          689575.944,
+          7805961.692
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 6,
+        "bairro_id": 1,
+        "nome": "Unidade de Saude 006",
+        "tipo": "clinica_publica",
+        "capacidade_diaria": 106,
+        "atendimento_24h": false,
+        "data_implantacao": "2006-01-26"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          689119.756,
+          7805939.988
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 7,
+        "bairro_id": 1,
+        "nome": "Unidade de Saude 007",
+        "tipo": "ubs",
+        "capacidade_diaria": 171,
+        "atendimento_24h": false,
+        "data_implantacao": "2005-09-18"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          689422.207,
+          7805379.357
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 8,
+        "bairro_id": 1,
+        "nome": "Unidade de Saude 008",
+        "tipo": "upa",
+        "capacidade_diaria": 369,
+        "atendimento_24h": true,
+        "data_implantacao": "2020-08-14"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          688850.336,
+          7806128.785
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 9,
+        "bairro_id": 1,
+        "nome": "Unidade de Saude 009",
+        "tipo": "hospital",
+        "capacidade_diaria": 579,
+        "atendimento_24h": true,
+        "data_implantacao": "2023-03-12"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          688914.698,
+          7805881.067
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 10,
+        "bairro_id": 1,
+        "nome": "Unidade de Saude 010",
+        "tipo": "clinica_publica",
+        "capacidade_diaria": 132,
+        "atendimento_24h": false,
+        "data_implantacao": "2008-03-26"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          689509.909,
+          7805407.329
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 11,
+        "bairro_id": 2,
+        "nome": "Unidade de Saude 011",
+        "tipo": "upa",
+        "capacidade_diaria": 338,
+        "atendimento_24h": true,
+        "data_implantacao": "2026-06-19"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          690202.82,
+          7805370.589
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 12,
+        "bairro_id": 2,
+        "nome": "Unidade de Saude 012",
+        "tipo": "hospital",
+        "capacidade_diaria": 576,
+        "atendimento_24h": true,
+        "data_implantacao": "2007-03-10"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          690631.764,
+          7805762.571
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 13,
+        "bairro_id": 2,
+        "nome": "Unidade de Saude 013",
+        "tipo": "clinica_publica",
+        "capacidade_diaria": 117,
+        "atendimento_24h": false,
+        "data_implantacao": "2007-07-02"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          690556.857,
+          7805499.495
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 14,
+        "bairro_id": 2,
+        "nome": "Unidade de Saude 014",
+        "tipo": "ubs",
+        "capacidade_diaria": 122,
+        "atendimento_24h": false,
+        "data_implantacao": "2002-02-05"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          690270.026,
+          7805797.495
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 15,
+        "bairro_id": 2,
+        "nome": "Unidade de Saude 015",
+        "tipo": "upa",
+        "capacidade_diaria": 352,
+        "atendimento_24h": true,
+        "data_implantacao": "2021-02-27"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          690079.483,
+          7805372.341
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 16,
+        "bairro_id": 2,
+        "nome": "Unidade de Saude 016",
+        "tipo": "hospital",
+        "capacidade_diaria": 531,
+        "atendimento_24h": true,
+        "data_implantacao": "2010-07-13"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          689880.307,
+          7806104.117
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 17,
+        "bairro_id": 2,
+        "nome": "Unidade de Saude 017",
+        "tipo": "clinica_publica",
+        "capacidade_diaria": 143,
+        "atendimento_24h": false,
+        "data_implantacao": "2020-09-05"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          690097.137,
+          7806073.141
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 18,
+        "bairro_id": 2,
+        "nome": "Unidade de Saude 018",
+        "tipo": "ubs",
+        "capacidade_diaria": 124,
+        "atendimento_24h": false,
+        "data_implantacao": "2020-05-28"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          690523.872,
+          7805786.375
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 19,
+        "bairro_id": 2,
+        "nome": "Unidade de Saude 019",
+        "tipo": "upa",
+        "capacidade_diaria": 313,
+        "atendimento_24h": true,
+        "data_implantacao": "2026-03-15"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          690441.227,
+          7805539.661
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 20,
+        "bairro_id": 2,
+        "nome": "Unidade de Saude 020",
+        "tipo": "hospital",
+        "capacidade_diaria": 554,
+        "atendimento_24h": true,
+        "data_implantacao": "2025-03-08"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          690611.958,
+          7805525.593
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 21,
+        "bairro_id": 3,
+        "nome": "Unidade de Saude 021",
+        "tipo": "ubs",
+        "capacidade_diaria": 137,
+        "atendimento_24h": false,
+        "data_implantacao": "2001-08-03"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          691331.836,
+          7805502.164
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 22,
+        "bairro_id": 3,
+        "nome": "Unidade de Saude 022",
+        "tipo": "upa",
+        "capacidade_diaria": 369,
+        "atendimento_24h": true,
+        "data_implantacao": "2017-10-13"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          691425.334,
+          7805602.273
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 23,
+        "bairro_id": 3,
+        "nome": "Unidade de Saude 023",
+        "tipo": "hospital",
+        "capacidade_diaria": 547,
+        "atendimento_24h": true,
+        "data_implantacao": "2007-04-07"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          691009.627,
+          7805396.8
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 24,
+        "bairro_id": 3,
+        "nome": "Unidade de Saude 024",
+        "tipo": "clinica_publica",
+        "capacidade_diaria": 85,
+        "atendimento_24h": false,
+        "data_implantacao": "2019-03-15"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          691308.245,
+          7806192.2
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 25,
+        "bairro_id": 3,
+        "nome": "Unidade de Saude 025",
+        "tipo": "ubs",
+        "capacidade_diaria": 126,
+        "atendimento_24h": false,
+        "data_implantacao": "2009-08-12"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          691575.661,
+          7805727.516
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 26,
+        "bairro_id": 3,
+        "nome": "Unidade de Saude 026",
+        "tipo": "upa",
+        "capacidade_diaria": 308,
+        "atendimento_24h": true,
+        "data_implantacao": "2002-02-22"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          690891.161,
+          7806150.013
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 27,
+        "bairro_id": 3,
+        "nome": "Unidade de Saude 027",
+        "tipo": "hospital",
+        "capacidade_diaria": 548,
+        "atendimento_24h": true,
+        "data_implantacao": "2012-05-20"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          691346.797,
+          7806136.539
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 28,
+        "bairro_id": 3,
+        "nome": "Unidade de Saude 028",
+        "tipo": "clinica_publica",
+        "capacidade_diaria": 74,
+        "atendimento_24h": false,
+        "data_implantacao": "2012-11-11"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          691179.313,
+          7805516.593
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 29,
+        "bairro_id": 3,
+        "nome": "Unidade de Saude 029",
+        "tipo": "ubs",
+        "capacidade_diaria": 117,
+        "atendimento_24h": false,
+        "data_implantacao": "2003-05-16"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          691413.725,
+          7805962.811
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 30,
+        "bairro_id": 3,
+        "nome": "Unidade de Saude 030",
+        "tipo": "upa",
+        "capacidade_diaria": 353,
+        "atendimento_24h": true,
+        "data_implantacao": "2001-11-07"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          691613.905,
+          7805520.489
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 31,
+        "bairro_id": 4,
+        "nome": "Unidade de Saude 031",
+        "tipo": "clinica_publica",
+        "capacidade_diaria": 110,
+        "atendimento_24h": false,
+        "data_implantacao": "2022-10-24"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          692437.007,
+          7806050.688
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 32,
+        "bairro_id": 4,
+        "nome": "Unidade de Saude 032",
+        "tipo": "ubs",
+        "capacidade_diaria": 113,
+        "atendimento_24h": false,
+        "data_implantacao": "2012-06-15"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          692408.894,
+          7805731.99
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 33,
+        "bairro_id": 4,
+        "nome": "Unidade de Saude 033",
+        "tipo": "upa",
+        "capacidade_diaria": 355,
+        "atendimento_24h": true,
+        "data_implantacao": "2014-07-06"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          692044.295,
+          7805686.988
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 34,
+        "bairro_id": 4,
+        "nome": "Unidade de Saude 034",
+        "tipo": "hospital",
+        "capacidade_diaria": 587,
+        "atendimento_24h": true,
+        "data_implantacao": "2004-06-13"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          691874.915,
+          7806027.306
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 35,
+        "bairro_id": 4,
+        "nome": "Unidade de Saude 035",
+        "tipo": "clinica_publica",
+        "capacidade_diaria": 96,
+        "atendimento_24h": false,
+        "data_implantacao": "2001-12-10"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          692111.809,
+          7805746.299
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 36,
+        "bairro_id": 4,
+        "nome": "Unidade de Saude 036",
+        "tipo": "ubs",
+        "capacidade_diaria": 160,
+        "atendimento_24h": false,
+        "data_implantacao": "2009-05-11"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          692199.528,
+          7805577.214
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 37,
+        "bairro_id": 4,
+        "nome": "Unidade de Saude 037",
+        "tipo": "upa",
+        "capacidade_diaria": 348,
+        "atendimento_24h": true,
+        "data_implantacao": "2026-01-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          692289.866,
+          7805780.537
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 38,
+        "bairro_id": 4,
+        "nome": "Unidade de Saude 038",
+        "tipo": "hospital",
+        "capacidade_diaria": 570,
+        "atendimento_24h": true,
+        "data_implantacao": "2013-02-26"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          692251.015,
+          7805870.361
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 39,
+        "bairro_id": 4,
+        "nome": "Unidade de Saude 039",
+        "tipo": "clinica_publica",
+        "capacidade_diaria": 99,
+        "atendimento_24h": false,
+        "data_implantacao": "2026-05-26"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          691871.742,
+          7805756.897
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 40,
+        "bairro_id": 4,
+        "nome": "Unidade de Saude 040",
+        "tipo": "ubs",
+        "capacidade_diaria": 177,
+        "atendimento_24h": false,
+        "data_implantacao": "2008-09-22"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          692339.131,
+          7805976.102
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 41,
+        "bairro_id": 5,
+        "nome": "Unidade de Saude 041",
+        "tipo": "hospital",
+        "capacidade_diaria": 594,
+        "atendimento_24h": true,
+        "data_implantacao": "2002-01-07"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          693334.671,
+          7805490.931
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 42,
+        "bairro_id": 5,
+        "nome": "Unidade de Saude 042",
+        "tipo": "clinica_publica",
+        "capacidade_diaria": 137,
+        "atendimento_24h": false,
+        "data_implantacao": "2008-02-06"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          693458.784,
+          7805684.815
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 43,
+        "bairro_id": 5,
+        "nome": "Unidade de Saude 043",
+        "tipo": "ubs",
+        "capacidade_diaria": 132,
+        "atendimento_24h": false,
+        "data_implantacao": "2026-05-23"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          693627.481,
+          7805572.209
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 44,
+        "bairro_id": 5,
+        "nome": "Unidade de Saude 044",
+        "tipo": "upa",
+        "capacidade_diaria": 371,
+        "atendimento_24h": true,
+        "data_implantacao": "2016-03-13"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          693506.273,
+          7805741.444
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 45,
+        "bairro_id": 5,
+        "nome": "Unidade de Saude 045",
+        "tipo": "hospital",
+        "capacidade_diaria": 602,
+        "atendimento_24h": true,
+        "data_implantacao": "2008-02-26"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          693410.656,
+          7805944.057
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 46,
+        "bairro_id": 5,
+        "nome": "Unidade de Saude 046",
+        "tipo": "clinica_publica",
+        "capacidade_diaria": 98,
+        "atendimento_24h": false,
+        "data_implantacao": "2000-02-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          692897.752,
+          7806011.694
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 47,
+        "bairro_id": 5,
+        "nome": "Unidade de Saude 047",
+        "tipo": "ubs",
+        "capacidade_diaria": 175,
+        "atendimento_24h": false,
+        "data_implantacao": "2003-11-25"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          693526.729,
+          7805922.437
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 48,
+        "bairro_id": 5,
+        "nome": "Unidade de Saude 048",
+        "tipo": "upa",
+        "capacidade_diaria": 323,
+        "atendimento_24h": true,
+        "data_implantacao": "2017-09-06"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          693045.188,
+          7806045.953
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 49,
+        "bairro_id": 5,
+        "nome": "Unidade de Saude 049",
+        "tipo": "hospital",
+        "capacidade_diaria": 574,
+        "atendimento_24h": true,
+        "data_implantacao": "2016-07-08"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          693468.635,
+          7805826.966
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 50,
+        "bairro_id": 5,
+        "nome": "Unidade de Saude 050",
+        "tipo": "clinica_publica",
+        "capacidade_diaria": 143,
+        "atendimento_24h": false,
+        "data_implantacao": "2011-01-25"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          693083.691,
+          7805804.007
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 51,
+        "bairro_id": 6,
+        "nome": "Unidade de Saude 051",
+        "tipo": "upa",
+        "capacidade_diaria": 312,
+        "atendimento_24h": true,
+        "data_implantacao": "2005-04-12"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          689204.49,
+          7806675.729
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 52,
+        "bairro_id": 6,
+        "nome": "Unidade de Saude 052",
+        "tipo": "hospital",
+        "capacidade_diaria": 586,
+        "atendimento_24h": true,
+        "data_implantacao": "2000-12-03"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          688944.916,
+          7806844.255
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 53,
+        "bairro_id": 6,
+        "nome": "Unidade de Saude 053",
+        "tipo": "clinica_publica",
+        "capacidade_diaria": 120,
+        "atendimento_24h": false,
+        "data_implantacao": "2005-06-02"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          689115.936,
+          7807025.063
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 54,
+        "bairro_id": 6,
+        "nome": "Unidade de Saude 054",
+        "tipo": "ubs",
+        "capacidade_diaria": 127,
+        "atendimento_24h": false,
+        "data_implantacao": "2020-03-20"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          689161.884,
+          7806714.293
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 55,
+        "bairro_id": 6,
+        "nome": "Unidade de Saude 055",
+        "tipo": "upa",
+        "capacidade_diaria": 317,
+        "atendimento_24h": true,
+        "data_implantacao": "2006-04-05"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          688950.461,
+          7806709.372
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 56,
+        "bairro_id": 6,
+        "nome": "Unidade de Saude 056",
+        "tipo": "hospital",
+        "capacidade_diaria": 569,
+        "atendimento_24h": true,
+        "data_implantacao": "2006-10-23"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          689532.852,
+          7806508.392
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 57,
+        "bairro_id": 6,
+        "nome": "Unidade de Saude 057",
+        "tipo": "clinica_publica",
+        "capacidade_diaria": 103,
+        "atendimento_24h": false,
+        "data_implantacao": "2016-01-18"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          689049.433,
+          7807005.374
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 58,
+        "bairro_id": 6,
+        "nome": "Unidade de Saude 058",
+        "tipo": "ubs",
+        "capacidade_diaria": 124,
+        "atendimento_24h": false,
+        "data_implantacao": "2022-10-25"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          689483.076,
+          7806652.792
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 59,
+        "bairro_id": 6,
+        "nome": "Unidade de Saude 059",
+        "tipo": "upa",
+        "capacidade_diaria": 350,
+        "atendimento_24h": true,
+        "data_implantacao": "2017-03-15"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          689481.449,
+          7806624.602
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 60,
+        "bairro_id": 6,
+        "nome": "Unidade de Saude 060",
+        "tipo": "hospital",
+        "capacidade_diaria": 545,
+        "atendimento_24h": true,
+        "data_implantacao": "2009-05-02"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          689281.1,
+          7806451.937
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 61,
+        "bairro_id": 7,
+        "nome": "Unidade de Saude 061",
+        "tipo": "ubs",
+        "capacidade_diaria": 133,
+        "atendimento_24h": false,
+        "data_implantacao": "2023-10-02"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          690488.118,
+          7806813.588
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 62,
+        "bairro_id": 7,
+        "nome": "Unidade de Saude 062",
+        "tipo": "upa",
+        "capacidade_diaria": 300,
+        "atendimento_24h": true,
+        "data_implantacao": "2025-12-27"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          689878.935,
+          7806581.353
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 63,
+        "bairro_id": 7,
+        "nome": "Unidade de Saude 063",
+        "tipo": "hospital",
+        "capacidade_diaria": 573,
+        "atendimento_24h": true,
+        "data_implantacao": "2015-05-24"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          690480.772,
+          7806575.399
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 64,
+        "bairro_id": 7,
+        "nome": "Unidade de Saude 064",
+        "tipo": "clinica_publica",
+        "capacidade_diaria": 146,
+        "atendimento_24h": false,
+        "data_implantacao": "2006-07-06"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          690481.738,
+          7806705.227
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 65,
+        "bairro_id": 7,
+        "nome": "Unidade de Saude 065",
+        "tipo": "ubs",
+        "capacidade_diaria": 130,
+        "atendimento_24h": false,
+        "data_implantacao": "2014-06-20"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          689998.195,
+          7807002.598
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 66,
+        "bairro_id": 7,
+        "nome": "Unidade de Saude 066",
+        "tipo": "upa",
+        "capacidade_diaria": 367,
+        "atendimento_24h": true,
+        "data_implantacao": "2006-08-13"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          689876.629,
+          7807109.557
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 67,
+        "bairro_id": 7,
+        "nome": "Unidade de Saude 067",
+        "tipo": "hospital",
+        "capacidade_diaria": 566,
+        "atendimento_24h": true,
+        "data_implantacao": "2010-04-27"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          690642.049,
+          7807160.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 68,
+        "bairro_id": 7,
+        "nome": "Unidade de Saude 068",
+        "tipo": "clinica_publica",
+        "capacidade_diaria": 114,
+        "atendimento_24h": false,
+        "data_implantacao": "2004-05-23"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          690528.305,
+          7807103.818
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 69,
+        "bairro_id": 7,
+        "nome": "Unidade de Saude 069",
+        "tipo": "ubs",
+        "capacidade_diaria": 119,
+        "atendimento_24h": false,
+        "data_implantacao": "2003-03-09"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          690020.387,
+          7807002.426
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 70,
+        "bairro_id": 7,
+        "nome": "Unidade de Saude 070",
+        "tipo": "upa",
+        "capacidade_diaria": 353,
+        "atendimento_24h": true,
+        "data_implantacao": "2018-06-05"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          690147.565,
+          7806686.601
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 71,
+        "bairro_id": 8,
+        "nome": "Unidade de Saude 071",
+        "tipo": "clinica_publica",
+        "capacidade_diaria": 107,
+        "atendimento_24h": false,
+        "data_implantacao": "2025-12-26"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          691461.378,
+          7807096.505
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 72,
+        "bairro_id": 8,
+        "nome": "Unidade de Saude 072",
+        "tipo": "ubs",
+        "capacidade_diaria": 162,
+        "atendimento_24h": false,
+        "data_implantacao": "2007-12-12"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          691625.213,
+          7807189.729
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 73,
+        "bairro_id": 8,
+        "nome": "Unidade de Saude 073",
+        "tipo": "upa",
+        "capacidade_diaria": 325,
+        "atendimento_24h": true,
+        "data_implantacao": "2016-08-25"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          690931.769,
+          7806421.696
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 74,
+        "bairro_id": 8,
+        "nome": "Unidade de Saude 074",
+        "tipo": "hospital",
+        "capacidade_diaria": 585,
+        "atendimento_24h": true,
+        "data_implantacao": "2026-01-05"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          690981.365,
+          7807144.279
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 75,
+        "bairro_id": 8,
+        "nome": "Unidade de Saude 075",
+        "tipo": "clinica_publica",
+        "capacidade_diaria": 90,
+        "atendimento_24h": false,
+        "data_implantacao": "2007-04-17"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          691318.09,
+          7806787.234
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 76,
+        "bairro_id": 8,
+        "nome": "Unidade de Saude 076",
+        "tipo": "ubs",
+        "capacidade_diaria": 122,
+        "atendimento_24h": false,
+        "data_implantacao": "2002-12-14"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          691677.644,
+          7806717.404
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 77,
+        "bairro_id": 8,
+        "nome": "Unidade de Saude 077",
+        "tipo": "upa",
+        "capacidade_diaria": 354,
+        "atendimento_24h": true,
+        "data_implantacao": "2004-12-22"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          691405.264,
+          7806587.445
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 78,
+        "bairro_id": 8,
+        "nome": "Unidade de Saude 078",
+        "tipo": "hospital",
+        "capacidade_diaria": 574,
+        "atendimento_24h": true,
+        "data_implantacao": "2016-05-23"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          690910.754,
+          7807051.061
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 79,
+        "bairro_id": 8,
+        "nome": "Unidade de Saude 079",
+        "tipo": "clinica_publica",
+        "capacidade_diaria": 86,
+        "atendimento_24h": false,
+        "data_implantacao": "2016-08-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          691401.905,
+          7806879.901
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 80,
+        "bairro_id": 8,
+        "nome": "Unidade de Saude 080",
+        "tipo": "ubs",
+        "capacidade_diaria": 152,
+        "atendimento_24h": false,
+        "data_implantacao": "2008-05-28"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          690939.059,
+          7807005.204
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 81,
+        "bairro_id": 9,
+        "nome": "Unidade de Saude 081",
+        "tipo": "hospital",
+        "capacidade_diaria": 547,
+        "atendimento_24h": true,
+        "data_implantacao": "2015-07-20"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          692068.092,
+          7806721.499
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 82,
+        "bairro_id": 9,
+        "nome": "Unidade de Saude 082",
+        "tipo": "clinica_publica",
+        "capacidade_diaria": 91,
+        "atendimento_24h": false,
+        "data_implantacao": "2020-12-12"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          692362.443,
+          7807088.382
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 83,
+        "bairro_id": 9,
+        "nome": "Unidade de Saude 083",
+        "tipo": "ubs",
+        "capacidade_diaria": 124,
+        "atendimento_24h": false,
+        "data_implantacao": "2008-10-04"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          692552.267,
+          7806674.109
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 84,
+        "bairro_id": 9,
+        "nome": "Unidade de Saude 084",
+        "tipo": "upa",
+        "capacidade_diaria": 333,
+        "atendimento_24h": true,
+        "data_implantacao": "2002-05-20"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          692424.186,
+          7807099.172
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 85,
+        "bairro_id": 9,
+        "nome": "Unidade de Saude 085",
+        "tipo": "hospital",
+        "capacidade_diaria": 601,
+        "atendimento_24h": true,
+        "data_implantacao": "2008-10-03"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          691893.878,
+          7806507.23
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 86,
+        "bairro_id": 9,
+        "nome": "Unidade de Saude 086",
+        "tipo": "clinica_publica",
+        "capacidade_diaria": 109,
+        "atendimento_24h": false,
+        "data_implantacao": "2005-05-19"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          692075.258,
+          7807089.987
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 87,
+        "bairro_id": 9,
+        "nome": "Unidade de Saude 087",
+        "tipo": "ubs",
+        "capacidade_diaria": 172,
+        "atendimento_24h": false,
+        "data_implantacao": "2014-09-09"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          691979.81,
+          7807153.126
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 88,
+        "bairro_id": 9,
+        "nome": "Unidade de Saude 088",
+        "tipo": "upa",
+        "capacidade_diaria": 320,
+        "atendimento_24h": true,
+        "data_implantacao": "2002-08-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          692277.858,
+          7806422.226
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 89,
+        "bairro_id": 9,
+        "nome": "Unidade de Saude 089",
+        "tipo": "hospital",
+        "capacidade_diaria": 570,
+        "atendimento_24h": true,
+        "data_implantacao": "2014-09-27"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          692679.419,
+          7807194.587
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 90,
+        "bairro_id": 9,
+        "nome": "Unidade de Saude 090",
+        "tipo": "clinica_publica",
+        "capacidade_diaria": 116,
+        "atendimento_24h": false,
+        "data_implantacao": "2010-09-16"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          691870.748,
+          7807195.421
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 91,
+        "bairro_id": 10,
+        "nome": "Unidade de Saude 091",
+        "tipo": "upa",
+        "capacidade_diaria": 364,
+        "atendimento_24h": true,
+        "data_implantacao": "2024-11-23"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          693060.276,
+          7806922.226
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 92,
+        "bairro_id": 10,
+        "nome": "Unidade de Saude 092",
+        "tipo": "hospital",
+        "capacidade_diaria": 609,
+        "atendimento_24h": true,
+        "data_implantacao": "2014-05-14"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          693679.605,
+          7806781.282
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 93,
+        "bairro_id": 10,
+        "nome": "Unidade de Saude 093",
+        "tipo": "clinica_publica",
+        "capacidade_diaria": 124,
+        "atendimento_24h": false,
+        "data_implantacao": "2008-01-18"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          693673.45,
+          7806953.219
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 94,
+        "bairro_id": 10,
+        "nome": "Unidade de Saude 094",
+        "tipo": "ubs",
+        "capacidade_diaria": 174,
+        "atendimento_24h": false,
+        "data_implantacao": "2007-01-04"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          693531.452,
+          7806389.418
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 95,
+        "bairro_id": 10,
+        "nome": "Unidade de Saude 095",
+        "tipo": "upa",
+        "capacidade_diaria": 349,
+        "atendimento_24h": true,
+        "data_implantacao": "2022-03-18"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          693532.589,
+          7806671.026
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 96,
+        "bairro_id": 10,
+        "nome": "Unidade de Saude 096",
+        "tipo": "hospital",
+        "capacidade_diaria": 573,
+        "atendimento_24h": true,
+        "data_implantacao": "2022-01-23"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          692888.558,
+          7806474.141
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 97,
+        "bairro_id": 10,
+        "nome": "Unidade de Saude 097",
+        "tipo": "clinica_publica",
+        "capacidade_diaria": 150,
+        "atendimento_24h": false,
+        "data_implantacao": "2017-11-06"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          693671.392,
+          7806856.133
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 98,
+        "bairro_id": 10,
+        "nome": "Unidade de Saude 098",
+        "tipo": "ubs",
+        "capacidade_diaria": 171,
+        "atendimento_24h": false,
+        "data_implantacao": "2002-07-19"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          693028.865,
+          7807089.562
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 99,
+        "bairro_id": 10,
+        "nome": "Unidade de Saude 099",
+        "tipo": "upa",
+        "capacidade_diaria": 373,
+        "atendimento_24h": true,
+        "data_implantacao": "2021-01-19"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          693651.609,
+          7807171.368
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 100,
+        "bairro_id": 10,
+        "nome": "Unidade de Saude 100",
+        "tipo": "hospital",
+        "capacidade_diaria": 593,
+        "atendimento_24h": true,
+        "data_implantacao": "2011-06-12"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          693594.956,
+          7806381.806
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 101,
+        "bairro_id": 11,
+        "nome": "Unidade de Saude 101",
+        "tipo": "ubs",
+        "capacidade_diaria": 123,
+        "atendimento_24h": false,
+        "data_implantacao": "2000-04-22"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          689209.692,
+          7807688.873
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 102,
+        "bairro_id": 11,
+        "nome": "Unidade de Saude 102",
+        "tipo": "upa",
+        "capacidade_diaria": 315,
+        "atendimento_24h": true,
+        "data_implantacao": "2004-11-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          689139.812,
+          7807748.003
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 103,
+        "bairro_id": 11,
+        "nome": "Unidade de Saude 103",
+        "tipo": "hospital",
+        "capacidade_diaria": 542,
+        "atendimento_24h": true,
+        "data_implantacao": "2016-12-24"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          689123.049,
+          7808103.936
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 104,
+        "bairro_id": 11,
+        "nome": "Unidade de Saude 104",
+        "tipo": "clinica_publica",
+        "capacidade_diaria": 79,
+        "atendimento_24h": false,
+        "data_implantacao": "2016-03-24"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          688860.764,
+          7807442.253
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 105,
+        "bairro_id": 11,
+        "nome": "Unidade de Saude 105",
+        "tipo": "ubs",
+        "capacidade_diaria": 103,
+        "atendimento_24h": false,
+        "data_implantacao": "2019-12-18"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          689113.987,
+          7807809.627
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 106,
+        "bairro_id": 11,
+        "nome": "Unidade de Saude 106",
+        "tipo": "upa",
+        "capacidade_diaria": 310,
+        "atendimento_24h": true,
+        "data_implantacao": "2018-10-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          689089.089,
+          7808057.953
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 107,
+        "bairro_id": 11,
+        "nome": "Unidade de Saude 107",
+        "tipo": "hospital",
+        "capacidade_diaria": 578,
+        "atendimento_24h": true,
+        "data_implantacao": "2004-12-04"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          689591.498,
+          7807951.082
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 108,
+        "bairro_id": 11,
+        "nome": "Unidade de Saude 108",
+        "tipo": "clinica_publica",
+        "capacidade_diaria": 127,
+        "atendimento_24h": false,
+        "data_implantacao": "2007-03-28"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          689448.865,
+          7807386.282
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 109,
+        "bairro_id": 11,
+        "nome": "Unidade de Saude 109",
+        "tipo": "ubs",
+        "capacidade_diaria": 150,
+        "atendimento_24h": false,
+        "data_implantacao": "2023-11-16"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          689625.472,
+          7807757.96
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 110,
+        "bairro_id": 11,
+        "nome": "Unidade de Saude 110",
+        "tipo": "upa",
+        "capacidade_diaria": 334,
+        "atendimento_24h": true,
+        "data_implantacao": "2024-06-18"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          689038.017,
+          7807394.546
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 111,
+        "bairro_id": 12,
+        "nome": "Unidade de Saude 111",
+        "tipo": "clinica_publica",
+        "capacidade_diaria": 84,
+        "atendimento_24h": false,
+        "data_implantacao": "2000-03-09"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          690263.664,
+          7807428.039
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 112,
+        "bairro_id": 12,
+        "nome": "Unidade de Saude 112",
+        "tipo": "ubs",
+        "capacidade_diaria": 104,
+        "atendimento_24h": false,
+        "data_implantacao": "2016-10-19"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          690576.356,
+          7807500.44
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 113,
+        "bairro_id": 12,
+        "nome": "Unidade de Saude 113",
+        "tipo": "upa",
+        "capacidade_diaria": 350,
+        "atendimento_24h": true,
+        "data_implantacao": "2005-09-11"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          690369.882,
+          7808192.237
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 114,
+        "bairro_id": 12,
+        "nome": "Unidade de Saude 114",
+        "tipo": "hospital",
+        "capacidade_diaria": 547,
+        "atendimento_24h": true,
+        "data_implantacao": "2014-05-27"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          690115.589,
+          7807704.986
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 115,
+        "bairro_id": 12,
+        "nome": "Unidade de Saude 115",
+        "tipo": "clinica_publica",
+        "capacidade_diaria": 120,
+        "atendimento_24h": false,
+        "data_implantacao": "2021-10-20"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          690232.787,
+          7807892.069
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 116,
+        "bairro_id": 12,
+        "nome": "Unidade de Saude 116",
+        "tipo": "ubs",
+        "capacidade_diaria": 106,
+        "atendimento_24h": false,
+        "data_implantacao": "2004-09-05"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          690560.705,
+          7807678.598
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 117,
+        "bairro_id": 12,
+        "nome": "Unidade de Saude 117",
+        "tipo": "upa",
+        "capacidade_diaria": 379,
+        "atendimento_24h": true,
+        "data_implantacao": "2022-08-10"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          689885.719,
+          7807371.466
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 118,
+        "bairro_id": 12,
+        "nome": "Unidade de Saude 118",
+        "tipo": "hospital",
+        "capacidade_diaria": 538,
+        "atendimento_24h": true,
+        "data_implantacao": "2021-04-12"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          690164.771,
+          7808102.619
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 119,
+        "bairro_id": 12,
+        "nome": "Unidade de Saude 119",
+        "tipo": "clinica_publica",
+        "capacidade_diaria": 118,
+        "atendimento_24h": false,
+        "data_implantacao": "2014-02-22"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          690071.202,
+          7807743.596
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 120,
+        "bairro_id": 12,
+        "nome": "Unidade de Saude 120",
+        "tipo": "ubs",
+        "capacidade_diaria": 145,
+        "atendimento_24h": false,
+        "data_implantacao": "2018-01-02"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          690296.638,
+          7807991.349
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 121,
+        "bairro_id": 13,
+        "nome": "Unidade de Saude 121",
+        "tipo": "hospital",
+        "capacidade_diaria": 607,
+        "atendimento_24h": true,
+        "data_implantacao": "2018-11-26"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          691377.386,
+          7808095.036
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 122,
+        "bairro_id": 13,
+        "nome": "Unidade de Saude 122",
+        "tipo": "clinica_publica",
+        "capacidade_diaria": 84,
+        "atendimento_24h": false,
+        "data_implantacao": "2000-09-25"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          691580.22,
+          7807456.027
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 123,
+        "bairro_id": 13,
+        "nome": "Unidade de Saude 123",
+        "tipo": "ubs",
+        "capacidade_diaria": 117,
+        "atendimento_24h": false,
+        "data_implantacao": "2008-09-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          691626.384,
+          7807716.418
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 124,
+        "bairro_id": 13,
+        "nome": "Unidade de Saude 124",
+        "tipo": "upa",
+        "capacidade_diaria": 348,
+        "atendimento_24h": true,
+        "data_implantacao": "2025-09-11"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          691252.286,
+          7807517.08
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 125,
+        "bairro_id": 13,
+        "nome": "Unidade de Saude 125",
+        "tipo": "hospital",
+        "capacidade_diaria": 554,
+        "atendimento_24h": true,
+        "data_implantacao": "2016-03-14"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          691569.758,
+          7807698.585
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 126,
+        "bairro_id": 13,
+        "nome": "Unidade de Saude 126",
+        "tipo": "clinica_publica",
+        "capacidade_diaria": 131,
+        "atendimento_24h": false,
+        "data_implantacao": "2020-02-05"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          691617.573,
+          7807545.978
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 127,
+        "bairro_id": 13,
+        "nome": "Unidade de Saude 127",
+        "tipo": "ubs",
+        "capacidade_diaria": 120,
+        "atendimento_24h": false,
+        "data_implantacao": "2002-11-28"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          691132.438,
+          7807929.327
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 128,
+        "bairro_id": 13,
+        "nome": "Unidade de Saude 128",
+        "tipo": "upa",
+        "capacidade_diaria": 349,
+        "atendimento_24h": true,
+        "data_implantacao": "2012-10-26"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          691330.764,
+          7808192.482
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 129,
+        "bairro_id": 13,
+        "nome": "Unidade de Saude 129",
+        "tipo": "hospital",
+        "capacidade_diaria": 564,
+        "atendimento_24h": true,
+        "data_implantacao": "2019-08-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          691182.069,
+          7808160.41
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 130,
+        "bairro_id": 13,
+        "nome": "Unidade de Saude 130",
+        "tipo": "clinica_publica",
+        "capacidade_diaria": 125,
+        "atendimento_24h": false,
+        "data_implantacao": "2004-06-10"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          690878.289,
+          7807838.735
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 131,
+        "bairro_id": 14,
+        "nome": "Unidade de Saude 131",
+        "tipo": "upa",
+        "capacidade_diaria": 329,
+        "atendimento_24h": true,
+        "data_implantacao": "2003-11-11"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          692221.641,
+          7808148.232
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 132,
+        "bairro_id": 14,
+        "nome": "Unidade de Saude 132",
+        "tipo": "hospital",
+        "capacidade_diaria": 572,
+        "atendimento_24h": true,
+        "data_implantacao": "2023-07-18"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          692187.243,
+          7807913.186
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 133,
+        "bairro_id": 14,
+        "nome": "Unidade de Saude 133",
+        "tipo": "clinica_publica",
+        "capacidade_diaria": 95,
+        "atendimento_24h": false,
+        "data_implantacao": "2024-01-22"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          692200.64,
+          7807660.284
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 134,
+        "bairro_id": 14,
+        "nome": "Unidade de Saude 134",
+        "tipo": "ubs",
+        "capacidade_diaria": 164,
+        "atendimento_24h": false,
+        "data_implantacao": "2023-05-04"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          692248.287,
+          7807604.419
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 135,
+        "bairro_id": 14,
+        "nome": "Unidade de Saude 135",
+        "tipo": "upa",
+        "capacidade_diaria": 352,
+        "atendimento_24h": true,
+        "data_implantacao": "2002-04-26"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          692088.153,
+          7808099.43
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 136,
+        "bairro_id": 14,
+        "nome": "Unidade de Saude 136",
+        "tipo": "hospital",
+        "capacidade_diaria": 600,
+        "atendimento_24h": true,
+        "data_implantacao": "2020-10-25"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          692322.371,
+          7807883.513
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 137,
+        "bairro_id": 14,
+        "nome": "Unidade de Saude 137",
+        "tipo": "clinica_publica",
+        "capacidade_diaria": 127,
+        "atendimento_24h": false,
+        "data_implantacao": "2006-08-15"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          692546.602,
+          7807742.155
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 138,
+        "bairro_id": 14,
+        "nome": "Unidade de Saude 138",
+        "tipo": "ubs",
+        "capacidade_diaria": 126,
+        "atendimento_24h": false,
+        "data_implantacao": "2003-02-20"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          692623.236,
+          7807554.35
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 139,
+        "bairro_id": 14,
+        "nome": "Unidade de Saude 139",
+        "tipo": "upa",
+        "capacidade_diaria": 347,
+        "atendimento_24h": true,
+        "data_implantacao": "2019-07-07"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          691947.403,
+          7808175.301
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 140,
+        "bairro_id": 14,
+        "nome": "Unidade de Saude 140",
+        "tipo": "hospital",
+        "capacidade_diaria": 538,
+        "atendimento_24h": true,
+        "data_implantacao": "2004-02-25"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          692368.3,
+          7807520.716
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 141,
+        "bairro_id": 15,
+        "nome": "Unidade de Saude 141",
+        "tipo": "ubs",
+        "capacidade_diaria": 104,
+        "atendimento_24h": false,
+        "data_implantacao": "2010-03-24"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          692864.967,
+          7807769.765
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 142,
+        "bairro_id": 15,
+        "nome": "Unidade de Saude 142",
+        "tipo": "upa",
+        "capacidade_diaria": 303,
+        "atendimento_24h": true,
+        "data_implantacao": "2003-01-02"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          693377.668,
+          7807918.377
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 143,
+        "bairro_id": 15,
+        "nome": "Unidade de Saude 143",
+        "tipo": "hospital",
+        "capacidade_diaria": 599,
+        "atendimento_24h": true,
+        "data_implantacao": "2022-11-03"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          693025.938,
+          7807497.334
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 144,
+        "bairro_id": 15,
+        "nome": "Unidade de Saude 144",
+        "tipo": "clinica_publica",
+        "capacidade_diaria": 96,
+        "atendimento_24h": false,
+        "data_implantacao": "2009-09-07"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          693202.579,
+          7807560.181
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 145,
+        "bairro_id": 15,
+        "nome": "Unidade de Saude 145",
+        "tipo": "ubs",
+        "capacidade_diaria": 146,
+        "atendimento_24h": false,
+        "data_implantacao": "2023-04-02"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          693504.836,
+          7807726.724
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 146,
+        "bairro_id": 15,
+        "nome": "Unidade de Saude 146",
+        "tipo": "upa",
+        "capacidade_diaria": 328,
+        "atendimento_24h": true,
+        "data_implantacao": "2019-11-04"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          693150.426,
+          7807513.998
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 147,
+        "bairro_id": 15,
+        "nome": "Unidade de Saude 147",
+        "tipo": "hospital",
+        "capacidade_diaria": 595,
+        "atendimento_24h": true,
+        "data_implantacao": "2012-03-09"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          693643.157,
+          7808029.782
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 148,
+        "bairro_id": 15,
+        "nome": "Unidade de Saude 148",
+        "tipo": "clinica_publica",
+        "capacidade_diaria": 78,
+        "atendimento_24h": false,
+        "data_implantacao": "2016-01-15"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          693544.882,
+          7807418.28
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 149,
+        "bairro_id": 15,
+        "nome": "Unidade de Saude 149",
+        "tipo": "ubs",
+        "capacidade_diaria": 111,
+        "atendimento_24h": false,
+        "data_implantacao": "2013-05-19"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          693476.865,
+          7807711.634
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 150,
+        "bairro_id": 15,
+        "nome": "Unidade de Saude 150",
+        "tipo": "upa",
+        "capacidade_diaria": 306,
+        "atendimento_24h": true,
+        "data_implantacao": "2000-08-13"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          693087.89,
+          7807994.076
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 151,
+        "bairro_id": 16,
+        "nome": "Unidade de Saude 151",
+        "tipo": "clinica_publica",
+        "capacidade_diaria": 92,
+        "atendimento_24h": false,
+        "data_implantacao": "2011-05-10"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          689291.329,
+          7808819.41
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 152,
+        "bairro_id": 16,
+        "nome": "Unidade de Saude 152",
+        "tipo": "ubs",
+        "capacidade_diaria": 168,
+        "atendimento_24h": false,
+        "data_implantacao": "2023-01-24"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          689460.834,
+          7808686.165
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 153,
+        "bairro_id": 16,
+        "nome": "Unidade de Saude 153",
+        "tipo": "upa",
+        "capacidade_diaria": 348,
+        "atendimento_24h": true,
+        "data_implantacao": "2005-04-04"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          689381.563,
+          7808942.364
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 154,
+        "bairro_id": 16,
+        "nome": "Unidade de Saude 154",
+        "tipo": "hospital",
+        "capacidade_diaria": 550,
+        "atendimento_24h": true,
+        "data_implantacao": "2007-03-26"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          689599.635,
+          7808543.971
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 155,
+        "bairro_id": 16,
+        "nome": "Unidade de Saude 155",
+        "tipo": "clinica_publica",
+        "capacidade_diaria": 73,
+        "atendimento_24h": false,
+        "data_implantacao": "2018-10-12"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          689075.377,
+          7808528.826
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 156,
+        "bairro_id": 16,
+        "nome": "Unidade de Saude 156",
+        "tipo": "ubs",
+        "capacidade_diaria": 144,
+        "atendimento_24h": false,
+        "data_implantacao": "2014-02-25"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          689550.928,
+          7809107.305
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 157,
+        "bairro_id": 16,
+        "nome": "Unidade de Saude 157",
+        "tipo": "upa",
+        "capacidade_diaria": 337,
+        "atendimento_24h": true,
+        "data_implantacao": "2004-08-09"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          689182.357,
+          7809137.438
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 158,
+        "bairro_id": 16,
+        "nome": "Unidade de Saude 158",
+        "tipo": "hospital",
+        "capacidade_diaria": 570,
+        "atendimento_24h": true,
+        "data_implantacao": "2004-09-10"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          689495.911,
+          7808702.141
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 159,
+        "bairro_id": 16,
+        "nome": "Unidade de Saude 159",
+        "tipo": "clinica_publica",
+        "capacidade_diaria": 100,
+        "atendimento_24h": false,
+        "data_implantacao": "2015-01-10"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          688940.385,
+          7808785.124
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 160,
+        "bairro_id": 16,
+        "nome": "Unidade de Saude 160",
+        "tipo": "ubs",
+        "capacidade_diaria": 174,
+        "atendimento_24h": false,
+        "data_implantacao": "2006-11-09"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          689314.628,
+          7808821.978
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 161,
+        "bairro_id": 17,
+        "nome": "Unidade de Saude 161",
+        "tipo": "hospital",
+        "capacidade_diaria": 571,
+        "atendimento_24h": true,
+        "data_implantacao": "2002-09-27"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          689989.446,
+          7809066.888
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 162,
+        "bairro_id": 17,
+        "nome": "Unidade de Saude 162",
+        "tipo": "clinica_publica",
+        "capacidade_diaria": 84,
+        "atendimento_24h": false,
+        "data_implantacao": "2012-01-06"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          690671.436,
+          7808870.139
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 163,
+        "bairro_id": 17,
+        "nome": "Unidade de Saude 163",
+        "tipo": "ubs",
+        "capacidade_diaria": 144,
+        "atendimento_24h": false,
+        "data_implantacao": "2008-10-12"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          690594.607,
+          7808811.395
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 164,
+        "bairro_id": 17,
+        "nome": "Unidade de Saude 164",
+        "tipo": "upa",
+        "capacidade_diaria": 379,
+        "atendimento_24h": true,
+        "data_implantacao": "2015-03-27"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          690219.011,
+          7809183.842
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 165,
+        "bairro_id": 17,
+        "nome": "Unidade de Saude 165",
+        "tipo": "hospital",
+        "capacidade_diaria": 591,
+        "atendimento_24h": true,
+        "data_implantacao": "2018-02-04"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          690539.974,
+          7808889.649
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 166,
+        "bairro_id": 17,
+        "nome": "Unidade de Saude 166",
+        "tipo": "clinica_publica",
+        "capacidade_diaria": 136,
+        "atendimento_24h": false,
+        "data_implantacao": "2013-05-10"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          690007.189,
+          7808484.346
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 167,
+        "bairro_id": 17,
+        "nome": "Unidade de Saude 167",
+        "tipo": "ubs",
+        "capacidade_diaria": 122,
+        "atendimento_24h": false,
+        "data_implantacao": "2024-04-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          690242.41,
+          7809030.52
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 168,
+        "bairro_id": 17,
+        "nome": "Unidade de Saude 168",
+        "tipo": "upa",
+        "capacidade_diaria": 332,
+        "atendimento_24h": true,
+        "data_implantacao": "2009-03-10"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          690453.315,
+          7808694.863
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 169,
+        "bairro_id": 17,
+        "nome": "Unidade de Saude 169",
+        "tipo": "hospital",
+        "capacidade_diaria": 536,
+        "atendimento_24h": true,
+        "data_implantacao": "2017-01-06"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          690226.369,
+          7808550.298
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 170,
+        "bairro_id": 17,
+        "nome": "Unidade de Saude 170",
+        "tipo": "clinica_publica",
+        "capacidade_diaria": 88,
+        "atendimento_24h": false,
+        "data_implantacao": "2013-03-03"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          690311.904,
+          7808606.216
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 171,
+        "bairro_id": 18,
+        "nome": "Unidade de Saude 171",
+        "tipo": "upa",
+        "capacidade_diaria": 328,
+        "atendimento_24h": true,
+        "data_implantacao": "2010-11-27"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          691112.133,
+          7808733.937
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 172,
+        "bairro_id": 18,
+        "nome": "Unidade de Saude 172",
+        "tipo": "hospital",
+        "capacidade_diaria": 584,
+        "atendimento_24h": true,
+        "data_implantacao": "2016-11-10"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          690871.884,
+          7808804.56
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 173,
+        "bairro_id": 18,
+        "nome": "Unidade de Saude 173",
+        "tipo": "clinica_publica",
+        "capacidade_diaria": 146,
+        "atendimento_24h": false,
+        "data_implantacao": "2002-09-23"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          691345.542,
+          7809164.462
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 174,
+        "bairro_id": 18,
+        "nome": "Unidade de Saude 174",
+        "tipo": "ubs",
+        "capacidade_diaria": 151,
+        "atendimento_24h": false,
+        "data_implantacao": "2017-04-03"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          691339.36,
+          7808497.796
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 175,
+        "bairro_id": 18,
+        "nome": "Unidade de Saude 175",
+        "tipo": "upa",
+        "capacidade_diaria": 364,
+        "atendimento_24h": true,
+        "data_implantacao": "2011-08-08"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          691119.86,
+          7808697.194
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 176,
+        "bairro_id": 18,
+        "nome": "Unidade de Saude 176",
+        "tipo": "hospital",
+        "capacidade_diaria": 561,
+        "atendimento_24h": true,
+        "data_implantacao": "2010-12-23"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          691113.09,
+          7808938.586
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 177,
+        "bairro_id": 18,
+        "nome": "Unidade de Saude 177",
+        "tipo": "clinica_publica",
+        "capacidade_diaria": 100,
+        "atendimento_24h": false,
+        "data_implantacao": "2000-06-27"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          691251.031,
+          7808867.984
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 178,
+        "bairro_id": 18,
+        "nome": "Unidade de Saude 178",
+        "tipo": "ubs",
+        "capacidade_diaria": 155,
+        "atendimento_24h": false,
+        "data_implantacao": "2024-08-13"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          690897.345,
+          7808907.728
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 179,
+        "bairro_id": 18,
+        "nome": "Unidade de Saude 179",
+        "tipo": "upa",
+        "capacidade_diaria": 316,
+        "atendimento_24h": true,
+        "data_implantacao": "2022-01-20"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          691207.532,
+          7809109.574
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 180,
+        "bairro_id": 18,
+        "nome": "Unidade de Saude 180",
+        "tipo": "hospital",
+        "capacidade_diaria": 552,
+        "atendimento_24h": true,
+        "data_implantacao": "2003-04-09"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          691294.778,
+          7808904.24
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 181,
+        "bairro_id": 19,
+        "nome": "Unidade de Saude 181",
+        "tipo": "ubs",
+        "capacidade_diaria": 171,
+        "atendimento_24h": false,
+        "data_implantacao": "2026-08-05"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          692580.431,
+          7809154.233
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 182,
+        "bairro_id": 19,
+        "nome": "Unidade de Saude 182",
+        "tipo": "upa",
+        "capacidade_diaria": 378,
+        "atendimento_24h": true,
+        "data_implantacao": "2013-08-19"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          692000.653,
+          7808398.558
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 183,
+        "bairro_id": 19,
+        "nome": "Unidade de Saude 183",
+        "tipo": "hospital",
+        "capacidade_diaria": 563,
+        "atendimento_24h": true,
+        "data_implantacao": "2018-08-11"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          692216.465,
+          7808513.431
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 184,
+        "bairro_id": 19,
+        "nome": "Unidade de Saude 184",
+        "tipo": "clinica_publica",
+        "capacidade_diaria": 143,
+        "atendimento_24h": false,
+        "data_implantacao": "2023-12-22"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          692082.668,
+          7808376.404
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 185,
+        "bairro_id": 19,
+        "nome": "Unidade de Saude 185",
+        "tipo": "ubs",
+        "capacidade_diaria": 140,
+        "atendimento_24h": false,
+        "data_implantacao": "2020-08-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          692622.41,
+          7809052.648
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 186,
+        "bairro_id": 19,
+        "nome": "Unidade de Saude 186",
+        "tipo": "upa",
+        "capacidade_diaria": 364,
+        "atendimento_24h": true,
+        "data_implantacao": "2000-06-04"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          692486.576,
+          7808478.218
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 187,
+        "bairro_id": 19,
+        "nome": "Unidade de Saude 187",
+        "tipo": "hospital",
+        "capacidade_diaria": 542,
+        "atendimento_24h": true,
+        "data_implantacao": "2011-03-24"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          692208.207,
+          7809056.395
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 188,
+        "bairro_id": 19,
+        "nome": "Unidade de Saude 188",
+        "tipo": "clinica_publica",
+        "capacidade_diaria": 94,
+        "atendimento_24h": false,
+        "data_implantacao": "2012-12-07"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          692554.102,
+          7808750.315
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 189,
+        "bairro_id": 19,
+        "nome": "Unidade de Saude 189",
+        "tipo": "ubs",
+        "capacidade_diaria": 134,
+        "atendimento_24h": false,
+        "data_implantacao": "2013-12-15"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          692586.375,
+          7809200.626
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 190,
+        "bairro_id": 19,
+        "nome": "Unidade de Saude 190",
+        "tipo": "upa",
+        "capacidade_diaria": 367,
+        "atendimento_24h": true,
+        "data_implantacao": "2000-02-14"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          692387.297,
+          7808753.801
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 191,
+        "bairro_id": 20,
+        "nome": "Unidade de Saude 191",
+        "tipo": "clinica_publica",
+        "capacidade_diaria": 85,
+        "atendimento_24h": false,
+        "data_implantacao": "2008-03-04"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          692972.206,
+          7808840.708
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 192,
+        "bairro_id": 20,
+        "nome": "Unidade de Saude 192",
+        "tipo": "ubs",
+        "capacidade_diaria": 107,
+        "atendimento_24h": false,
+        "data_implantacao": "2016-12-17"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          693521.805,
+          7808987.944
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 193,
+        "bairro_id": 20,
+        "nome": "Unidade de Saude 193",
+        "tipo": "upa",
+        "capacidade_diaria": 358,
+        "atendimento_24h": true,
+        "data_implantacao": "2003-01-15"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          692859.347,
+          7808459.276
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 194,
+        "bairro_id": 20,
+        "nome": "Unidade de Saude 194",
+        "tipo": "hospital",
+        "capacidade_diaria": 581,
+        "atendimento_24h": true,
+        "data_implantacao": "2008-02-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          693007.39,
+          7808759.264
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 195,
+        "bairro_id": 20,
+        "nome": "Unidade de Saude 195",
+        "tipo": "clinica_publica",
+        "capacidade_diaria": 72,
+        "atendimento_24h": false,
+        "data_implantacao": "2011-08-05"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          692933.268,
+          7808783.349
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 196,
+        "bairro_id": 20,
+        "nome": "Unidade de Saude 196",
+        "tipo": "ubs",
+        "capacidade_diaria": 136,
+        "atendimento_24h": false,
+        "data_implantacao": "2012-01-10"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          692867.533,
+          7809083.144
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 197,
+        "bairro_id": 20,
+        "nome": "Unidade de Saude 197",
+        "tipo": "upa",
+        "capacidade_diaria": 374,
+        "atendimento_24h": true,
+        "data_implantacao": "2003-08-16"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          693534.102,
+          7809202.482
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 198,
+        "bairro_id": 20,
+        "nome": "Unidade de Saude 198",
+        "tipo": "hospital",
+        "capacidade_diaria": 574,
+        "atendimento_24h": true,
+        "data_implantacao": "2013-08-22"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          692917.744,
+          7809206.534
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 199,
+        "bairro_id": 20,
+        "nome": "Unidade de Saude 199",
+        "tipo": "clinica_publica",
+        "capacidade_diaria": 83,
+        "atendimento_24h": false,
+        "data_implantacao": "2011-02-24"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          693424.124,
+          7808759.126
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 200,
+        "bairro_id": 20,
+        "nome": "Unidade de Saude 200",
+        "tipo": "ubs",
+        "capacidade_diaria": 177,
+        "atendimento_24h": false,
+        "data_implantacao": "2016-11-08"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          693438.828,
+          7809019.229
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 201,
+        "bairro_id": 21,
+        "nome": "Unidade de Saude 201",
+        "tipo": "hospital",
+        "capacidade_diaria": 567,
+        "atendimento_24h": true,
+        "data_implantacao": "2007-09-16"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          689053.683,
+          7810062.489
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 202,
+        "bairro_id": 21,
+        "nome": "Unidade de Saude 202",
+        "tipo": "clinica_publica",
+        "capacidade_diaria": 97,
+        "atendimento_24h": false,
+        "data_implantacao": "2022-01-17"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          689630.142,
+          7809816.058
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 203,
+        "bairro_id": 21,
+        "nome": "Unidade de Saude 203",
+        "tipo": "ubs",
+        "capacidade_diaria": 106,
+        "atendimento_24h": false,
+        "data_implantacao": "2021-03-05"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          689183.982,
+          7809859.439
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 204,
+        "bairro_id": 21,
+        "nome": "Unidade de Saude 204",
+        "tipo": "upa",
+        "capacidade_diaria": 318,
+        "atendimento_24h": true,
+        "data_implantacao": "2002-01-04"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          689361.617,
+          7810084.472
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 205,
+        "bairro_id": 21,
+        "nome": "Unidade de Saude 205",
+        "tipo": "hospital",
+        "capacidade_diaria": 585,
+        "atendimento_24h": true,
+        "data_implantacao": "2020-11-12"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          689138.214,
+          7809611.396
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 206,
+        "bairro_id": 21,
+        "nome": "Unidade de Saude 206",
+        "tipo": "clinica_publica",
+        "capacidade_diaria": 95,
+        "atendimento_24h": false,
+        "data_implantacao": "2008-12-17"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          689638.219,
+          7809837.604
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 207,
+        "bairro_id": 21,
+        "nome": "Unidade de Saude 207",
+        "tipo": "ubs",
+        "capacidade_diaria": 166,
+        "atendimento_24h": false,
+        "data_implantacao": "2022-02-28"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          689406.344,
+          7809514.044
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 208,
+        "bairro_id": 21,
+        "nome": "Unidade de Saude 208",
+        "tipo": "upa",
+        "capacidade_diaria": 318,
+        "atendimento_24h": true,
+        "data_implantacao": "2014-05-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          689197.594,
+          7810082.614
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 209,
+        "bairro_id": 21,
+        "nome": "Unidade de Saude 209",
+        "tipo": "hospital",
+        "capacidade_diaria": 556,
+        "atendimento_24h": true,
+        "data_implantacao": "2023-02-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          689427.906,
+          7809985.794
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 210,
+        "bairro_id": 21,
+        "nome": "Unidade de Saude 210",
+        "tipo": "clinica_publica",
+        "capacidade_diaria": 75,
+        "atendimento_24h": false,
+        "data_implantacao": "2008-07-13"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          689242.58,
+          7809692.419
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 211,
+        "bairro_id": 22,
+        "nome": "Unidade de Saude 211",
+        "tipo": "upa",
+        "capacidade_diaria": 331,
+        "atendimento_24h": true,
+        "data_implantacao": "2019-08-09"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          690094.165,
+          7810104.349
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 212,
+        "bairro_id": 22,
+        "nome": "Unidade de Saude 212",
+        "tipo": "hospital",
+        "capacidade_diaria": 554,
+        "atendimento_24h": true,
+        "data_implantacao": "2022-06-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          690321.159,
+          7809713.09
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 213,
+        "bairro_id": 22,
+        "nome": "Unidade de Saude 213",
+        "tipo": "clinica_publica",
+        "capacidade_diaria": 131,
+        "atendimento_24h": false,
+        "data_implantacao": "2006-06-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          689857.313,
+          7809662.601
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 214,
+        "bairro_id": 22,
+        "nome": "Unidade de Saude 214",
+        "tipo": "ubs",
+        "capacidade_diaria": 127,
+        "atendimento_24h": false,
+        "data_implantacao": "2009-01-12"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          690017.929,
+          7809527.082
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 215,
+        "bairro_id": 22,
+        "nome": "Unidade de Saude 215",
+        "tipo": "upa",
+        "capacidade_diaria": 317,
+        "atendimento_24h": true,
+        "data_implantacao": "2004-08-20"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          690341.463,
+          7809999.973
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 216,
+        "bairro_id": 22,
+        "nome": "Unidade de Saude 216",
+        "tipo": "hospital",
+        "capacidade_diaria": 595,
+        "atendimento_24h": true,
+        "data_implantacao": "2011-04-11"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          690616.352,
+          7809631.936
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 217,
+        "bairro_id": 22,
+        "nome": "Unidade de Saude 217",
+        "tipo": "clinica_publica",
+        "capacidade_diaria": 77,
+        "atendimento_24h": false,
+        "data_implantacao": "2012-01-02"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          689874.21,
+          7810017.907
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 218,
+        "bairro_id": 22,
+        "nome": "Unidade de Saude 218",
+        "tipo": "ubs",
+        "capacidade_diaria": 144,
+        "atendimento_24h": false,
+        "data_implantacao": "2018-01-16"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          689950.514,
+          7809736.803
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 219,
+        "bairro_id": 22,
+        "nome": "Unidade de Saude 219",
+        "tipo": "upa",
+        "capacidade_diaria": 331,
+        "atendimento_24h": true,
+        "data_implantacao": "2000-11-02"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          690017.413,
+          7809776.647
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 220,
+        "bairro_id": 22,
+        "nome": "Unidade de Saude 220",
+        "tipo": "hospital",
+        "capacidade_diaria": 595,
+        "atendimento_24h": true,
+        "data_implantacao": "2019-08-19"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          690264.824,
+          7810143.382
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 221,
+        "bairro_id": 23,
+        "nome": "Unidade de Saude 221",
+        "tipo": "ubs",
+        "capacidade_diaria": 151,
+        "atendimento_24h": false,
+        "data_implantacao": "2004-12-06"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          691048.786,
+          7809800.769
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 222,
+        "bairro_id": 23,
+        "nome": "Unidade de Saude 222",
+        "tipo": "upa",
+        "capacidade_diaria": 311,
+        "atendimento_24h": true,
+        "data_implantacao": "2005-01-28"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          691282.684,
+          7809869.809
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 223,
+        "bairro_id": 23,
+        "nome": "Unidade de Saude 223",
+        "tipo": "hospital",
+        "capacidade_diaria": 541,
+        "atendimento_24h": true,
+        "data_implantacao": "2000-02-13"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          691135.365,
+          7809801.78
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 224,
+        "bairro_id": 23,
+        "nome": "Unidade de Saude 224",
+        "tipo": "clinica_publica",
+        "capacidade_diaria": 133,
+        "atendimento_24h": false,
+        "data_implantacao": "2007-07-23"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          691671.918,
+          7810073.785
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 225,
+        "bairro_id": 23,
+        "nome": "Unidade de Saude 225",
+        "tipo": "ubs",
+        "capacidade_diaria": 176,
+        "atendimento_24h": false,
+        "data_implantacao": "2006-05-19"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          690893.762,
+          7810009.941
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 226,
+        "bairro_id": 23,
+        "nome": "Unidade de Saude 226",
+        "tipo": "upa",
+        "capacidade_diaria": 321,
+        "atendimento_24h": true,
+        "data_implantacao": "2022-01-13"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          691474.103,
+          7809591.544
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 227,
+        "bairro_id": 23,
+        "nome": "Unidade de Saude 227",
+        "tipo": "hospital",
+        "capacidade_diaria": 577,
+        "atendimento_24h": true,
+        "data_implantacao": "2008-08-25"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          691071.682,
+          7809373.939
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 228,
+        "bairro_id": 23,
+        "nome": "Unidade de Saude 228",
+        "tipo": "clinica_publica",
+        "capacidade_diaria": 131,
+        "atendimento_24h": false,
+        "data_implantacao": "2006-06-22"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          690982.457,
+          7809629.214
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 229,
+        "bairro_id": 23,
+        "nome": "Unidade de Saude 229",
+        "tipo": "ubs",
+        "capacidade_diaria": 114,
+        "atendimento_24h": false,
+        "data_implantacao": "2009-12-01"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          691412.592,
+          7809416.325
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 230,
+        "bairro_id": 23,
+        "nome": "Unidade de Saude 230",
+        "tipo": "upa",
+        "capacidade_diaria": 302,
+        "atendimento_24h": true,
+        "data_implantacao": "2000-07-07"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          691375.518,
+          7809674.534
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 231,
+        "bairro_id": 24,
+        "nome": "Unidade de Saude 231",
+        "tipo": "clinica_publica",
+        "capacidade_diaria": 108,
+        "atendimento_24h": false,
+        "data_implantacao": "2016-02-19"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          691998.434,
+          7810124.824
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 232,
+        "bairro_id": 24,
+        "nome": "Unidade de Saude 232",
+        "tipo": "ubs",
+        "capacidade_diaria": 126,
+        "atendimento_24h": false,
+        "data_implantacao": "2000-12-28"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          692141.024,
+          7809479.003
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 233,
+        "bairro_id": 24,
+        "nome": "Unidade de Saude 233",
+        "tipo": "upa",
+        "capacidade_diaria": 377,
+        "atendimento_24h": true,
+        "data_implantacao": "2026-01-23"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          692054.206,
+          7809802.997
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 234,
+        "bairro_id": 24,
+        "nome": "Unidade de Saude 234",
+        "tipo": "hospital",
+        "capacidade_diaria": 536,
+        "atendimento_24h": true,
+        "data_implantacao": "2019-11-14"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          692119.12,
+          7809991.47
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 235,
+        "bairro_id": 24,
+        "nome": "Unidade de Saude 235",
+        "tipo": "clinica_publica",
+        "capacidade_diaria": 74,
+        "atendimento_24h": false,
+        "data_implantacao": "2012-06-03"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          692676.949,
+          7809870.836
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 236,
+        "bairro_id": 24,
+        "nome": "Unidade de Saude 236",
+        "tipo": "ubs",
+        "capacidade_diaria": 178,
+        "atendimento_24h": false,
+        "data_implantacao": "2008-12-25"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          691898.446,
+          7810134.166
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 237,
+        "bairro_id": 24,
+        "nome": "Unidade de Saude 237",
+        "tipo": "upa",
+        "capacidade_diaria": 367,
+        "atendimento_24h": true,
+        "data_implantacao": "2004-04-20"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          691907.802,
+          7809971.621
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 238,
+        "bairro_id": 24,
+        "nome": "Unidade de Saude 238",
+        "tipo": "hospital",
+        "capacidade_diaria": 558,
+        "atendimento_24h": true,
+        "data_implantacao": "2025-01-03"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          692422.827,
+          7810147.442
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 239,
+        "bairro_id": 24,
+        "nome": "Unidade de Saude 239",
+        "tipo": "clinica_publica",
+        "capacidade_diaria": 128,
+        "atendimento_24h": false,
+        "data_implantacao": "2003-12-24"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          691921.935,
+          7809769.938
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 240,
+        "bairro_id": 24,
+        "nome": "Unidade de Saude 240",
+        "tipo": "ubs",
+        "capacidade_diaria": 152,
+        "atendimento_24h": false,
+        "data_implantacao": "2004-01-20"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          692236.73,
+          7809812.888
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 241,
+        "bairro_id": 25,
+        "nome": "Unidade de Saude 241",
+        "tipo": "hospital",
+        "capacidade_diaria": 567,
+        "atendimento_24h": true,
+        "data_implantacao": "2021-05-20"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          693194.377,
+          7809879.75
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 242,
+        "bairro_id": 25,
+        "nome": "Unidade de Saude 242",
+        "tipo": "clinica_publica",
+        "capacidade_diaria": 109,
+        "atendimento_24h": false,
+        "data_implantacao": "2015-12-17"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          693251.318,
+          7809938.648
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 243,
+        "bairro_id": 25,
+        "nome": "Unidade de Saude 243",
+        "tipo": "ubs",
+        "capacidade_diaria": 167,
+        "atendimento_24h": false,
+        "data_implantacao": "2007-04-05"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          692890.41,
+          7810070.821
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 244,
+        "bairro_id": 25,
+        "nome": "Unidade de Saude 244",
+        "tipo": "upa",
+        "capacidade_diaria": 310,
+        "atendimento_24h": true,
+        "data_implantacao": "2005-11-22"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          693294.564,
+          7809608.893
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 245,
+        "bairro_id": 25,
+        "nome": "Unidade de Saude 245",
+        "tipo": "hospital",
+        "capacidade_diaria": 588,
+        "atendimento_24h": true,
+        "data_implantacao": "2019-03-19"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          693112.363,
+          7809670.816
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 246,
+        "bairro_id": 25,
+        "nome": "Unidade de Saude 246",
+        "tipo": "clinica_publica",
+        "capacidade_diaria": 124,
+        "atendimento_24h": false,
+        "data_implantacao": "2001-10-01"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          692961.188,
+          7810027.654
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 247,
+        "bairro_id": 25,
+        "nome": "Unidade de Saude 247",
+        "tipo": "ubs",
+        "capacidade_diaria": 135,
+        "atendimento_24h": false,
+        "data_implantacao": "2005-02-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          693529.512,
+          7809476.949
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 248,
+        "bairro_id": 25,
+        "nome": "Unidade de Saude 248",
+        "tipo": "upa",
+        "capacidade_diaria": 345,
+        "atendimento_24h": true,
+        "data_implantacao": "2016-01-06"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          692985.768,
+          7810089.657
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 249,
+        "bairro_id": 25,
+        "nome": "Unidade de Saude 249",
+        "tipo": "hospital",
+        "capacidade_diaria": 581,
+        "atendimento_24h": true,
+        "data_implantacao": "2020-06-19"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          693621.591,
+          7809403.686
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 250,
+        "bairro_id": 25,
+        "nome": "Unidade de Saude 250",
+        "tipo": "clinica_publica",
+        "capacidade_diaria": 96,
+        "atendimento_24h": false,
+        "data_implantacao": "2002-12-23"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          693273.795,
+          7809414.682
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 251,
+        "bairro_id": 26,
+        "nome": "Unidade de Saude 251",
+        "tipo": "upa",
+        "capacidade_diaria": 379,
+        "atendimento_24h": true,
+        "data_implantacao": "2012-10-14"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          688882.448,
+          7810631.119
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 252,
+        "bairro_id": 26,
+        "nome": "Unidade de Saude 252",
+        "tipo": "hospital",
+        "capacidade_diaria": 562,
+        "atendimento_24h": true,
+        "data_implantacao": "2010-04-20"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          689196.091,
+          7810741.23
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 253,
+        "bairro_id": 26,
+        "nome": "Unidade de Saude 253",
+        "tipo": "clinica_publica",
+        "capacidade_diaria": 101,
+        "atendimento_24h": false,
+        "data_implantacao": "2000-08-10"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          689437.558,
+          7810657.562
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 254,
+        "bairro_id": 26,
+        "nome": "Unidade de Saude 254",
+        "tipo": "ubs",
+        "capacidade_diaria": 140,
+        "atendimento_24h": false,
+        "data_implantacao": "2014-09-09"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          688892.492,
+          7810748.851
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 255,
+        "bairro_id": 26,
+        "nome": "Unidade de Saude 255",
+        "tipo": "upa",
+        "capacidade_diaria": 301,
+        "atendimento_24h": true,
+        "data_implantacao": "2014-11-28"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          688860.941,
+          7811144.891
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 256,
+        "bairro_id": 26,
+        "nome": "Unidade de Saude 256",
+        "tipo": "hospital",
+        "capacidade_diaria": 583,
+        "atendimento_24h": true,
+        "data_implantacao": "2006-06-13"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          689562.158,
+          7811099.906
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 257,
+        "bairro_id": 26,
+        "nome": "Unidade de Saude 257",
+        "tipo": "clinica_publica",
+        "capacidade_diaria": 100,
+        "atendimento_24h": false,
+        "data_implantacao": "2001-07-16"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          688878.894,
+          7810557.954
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 258,
+        "bairro_id": 26,
+        "nome": "Unidade de Saude 258",
+        "tipo": "ubs",
+        "capacidade_diaria": 171,
+        "atendimento_24h": false,
+        "data_implantacao": "2005-01-18"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          689576.183,
+          7810799.324
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 259,
+        "bairro_id": 26,
+        "nome": "Unidade de Saude 259",
+        "tipo": "upa",
+        "capacidade_diaria": 324,
+        "atendimento_24h": true,
+        "data_implantacao": "2023-04-23"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          688960.899,
+          7810821.038
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 260,
+        "bairro_id": 26,
+        "nome": "Unidade de Saude 260",
+        "tipo": "hospital",
+        "capacidade_diaria": 545,
+        "atendimento_24h": true,
+        "data_implantacao": "2005-07-02"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          689575.429,
+          7810718.451
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 261,
+        "bairro_id": 27,
+        "nome": "Unidade de Saude 261",
+        "tipo": "ubs",
+        "capacidade_diaria": 116,
+        "atendimento_24h": false,
+        "data_implantacao": "2014-03-01"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          690035.845,
+          7810582.622
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 262,
+        "bairro_id": 27,
+        "nome": "Unidade de Saude 262",
+        "tipo": "upa",
+        "capacidade_diaria": 380,
+        "atendimento_24h": true,
+        "data_implantacao": "2004-09-20"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          689875.068,
+          7811194.623
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 263,
+        "bairro_id": 27,
+        "nome": "Unidade de Saude 263",
+        "tipo": "hospital",
+        "capacidade_diaria": 590,
+        "atendimento_24h": true,
+        "data_implantacao": "2026-04-19"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          690055.904,
+          7810640.375
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 264,
+        "bairro_id": 27,
+        "nome": "Unidade de Saude 264",
+        "tipo": "clinica_publica",
+        "capacidade_diaria": 94,
+        "atendimento_24h": false,
+        "data_implantacao": "2017-08-08"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          690181.372,
+          7810497.717
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 265,
+        "bairro_id": 27,
+        "nome": "Unidade de Saude 265",
+        "tipo": "ubs",
+        "capacidade_diaria": 127,
+        "atendimento_24h": false,
+        "data_implantacao": "2021-12-28"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          690618.605,
+          7811120.358
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 266,
+        "bairro_id": 27,
+        "nome": "Unidade de Saude 266",
+        "tipo": "upa",
+        "capacidade_diaria": 374,
+        "atendimento_24h": true,
+        "data_implantacao": "2003-11-06"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          690152.76,
+          7811115.217
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 267,
+        "bairro_id": 27,
+        "nome": "Unidade de Saude 267",
+        "tipo": "hospital",
+        "capacidade_diaria": 540,
+        "atendimento_24h": true,
+        "data_implantacao": "2012-07-02"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          690176.869,
+          7810897.64
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 268,
+        "bairro_id": 27,
+        "nome": "Unidade de Saude 268",
+        "tipo": "clinica_publica",
+        "capacidade_diaria": 77,
+        "atendimento_24h": false,
+        "data_implantacao": "2014-10-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          689885.775,
+          7811085.13
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 269,
+        "bairro_id": 27,
+        "nome": "Unidade de Saude 269",
+        "tipo": "ubs",
+        "capacidade_diaria": 130,
+        "atendimento_24h": false,
+        "data_implantacao": "2019-01-11"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          690542.807,
+          7811152.796
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 270,
+        "bairro_id": 27,
+        "nome": "Unidade de Saude 270",
+        "tipo": "upa",
+        "capacidade_diaria": 336,
+        "atendimento_24h": true,
+        "data_implantacao": "2006-11-25"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          690633.33,
+          7810525.642
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 271,
+        "bairro_id": 28,
+        "nome": "Unidade de Saude 271",
+        "tipo": "clinica_publica",
+        "capacidade_diaria": 133,
+        "atendimento_24h": false,
+        "data_implantacao": "2003-08-01"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          691244.346,
+          7810840.467
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 272,
+        "bairro_id": 28,
+        "nome": "Unidade de Saude 272",
+        "tipo": "ubs",
+        "capacidade_diaria": 174,
+        "atendimento_24h": false,
+        "data_implantacao": "2024-06-07"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          691273.724,
+          7811029.359
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 273,
+        "bairro_id": 28,
+        "nome": "Unidade de Saude 273",
+        "tipo": "upa",
+        "capacidade_diaria": 331,
+        "atendimento_24h": true,
+        "data_implantacao": "2016-12-26"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          691594.779,
+          7810584.548
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 274,
+        "bairro_id": 28,
+        "nome": "Unidade de Saude 274",
+        "tipo": "hospital",
+        "capacidade_diaria": 610,
+        "atendimento_24h": true,
+        "data_implantacao": "2016-12-26"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          691538.34,
+          7810620.467
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 275,
+        "bairro_id": 28,
+        "nome": "Unidade de Saude 275",
+        "tipo": "clinica_publica",
+        "capacidade_diaria": 85,
+        "atendimento_24h": false,
+        "data_implantacao": "2017-11-07"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          691534.143,
+          7810937.059
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 276,
+        "bairro_id": 28,
+        "nome": "Unidade de Saude 276",
+        "tipo": "ubs",
+        "capacidade_diaria": 161,
+        "atendimento_24h": false,
+        "data_implantacao": "2013-06-09"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          690855.237,
+          7810931.063
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 277,
+        "bairro_id": 28,
+        "nome": "Unidade de Saude 277",
+        "tipo": "upa",
+        "capacidade_diaria": 346,
+        "atendimento_24h": true,
+        "data_implantacao": "2002-06-14"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          691687.976,
+          7810950.867
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 278,
+        "bairro_id": 28,
+        "nome": "Unidade de Saude 278",
+        "tipo": "hospital",
+        "capacidade_diaria": 531,
+        "atendimento_24h": true,
+        "data_implantacao": "2010-08-06"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          691525.335,
+          7810992.949
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 279,
+        "bairro_id": 28,
+        "nome": "Unidade de Saude 279",
+        "tipo": "clinica_publica",
+        "capacidade_diaria": 115,
+        "atendimento_24h": false,
+        "data_implantacao": "2017-06-03"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          691047.279,
+          7811188.386
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 280,
+        "bairro_id": 28,
+        "nome": "Unidade de Saude 280",
+        "tipo": "ubs",
+        "capacidade_diaria": 111,
+        "atendimento_24h": false,
+        "data_implantacao": "2018-01-27"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          691480.815,
+          7810615.652
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 281,
+        "bairro_id": 29,
+        "nome": "Unidade de Saude 281",
+        "tipo": "hospital",
+        "capacidade_diaria": 568,
+        "atendimento_24h": true,
+        "data_implantacao": "2018-05-06"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          692140.134,
+          7811100.415
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 282,
+        "bairro_id": 29,
+        "nome": "Unidade de Saude 282",
+        "tipo": "clinica_publica",
+        "capacidade_diaria": 78,
+        "atendimento_24h": false,
+        "data_implantacao": "2014-03-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          691875.91,
+          7811131.792
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 283,
+        "bairro_id": 29,
+        "nome": "Unidade de Saude 283",
+        "tipo": "ubs",
+        "capacidade_diaria": 102,
+        "atendimento_24h": false,
+        "data_implantacao": "2001-09-01"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          692425.584,
+          7811120.05
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 284,
+        "bairro_id": 29,
+        "nome": "Unidade de Saude 284",
+        "tipo": "upa",
+        "capacidade_diaria": 363,
+        "atendimento_24h": true,
+        "data_implantacao": "2022-10-27"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          692310.045,
+          7811031.874
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 285,
+        "bairro_id": 29,
+        "nome": "Unidade de Saude 285",
+        "tipo": "hospital",
+        "capacidade_diaria": 577,
+        "atendimento_24h": true,
+        "data_implantacao": "2012-03-25"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          692235.393,
+          7810800.057
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 286,
+        "bairro_id": 29,
+        "nome": "Unidade de Saude 286",
+        "tipo": "clinica_publica",
+        "capacidade_diaria": 74,
+        "atendimento_24h": false,
+        "data_implantacao": "2025-08-14"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          692359.507,
+          7810444.048
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 287,
+        "bairro_id": 29,
+        "nome": "Unidade de Saude 287",
+        "tipo": "ubs",
+        "capacidade_diaria": 124,
+        "atendimento_24h": false,
+        "data_implantacao": "2020-03-20"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          691870.803,
+          7810693.57
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 288,
+        "bairro_id": 29,
+        "nome": "Unidade de Saude 288",
+        "tipo": "upa",
+        "capacidade_diaria": 319,
+        "atendimento_24h": true,
+        "data_implantacao": "2010-05-02"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          692441.003,
+          7811071.322
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 289,
+        "bairro_id": 29,
+        "nome": "Unidade de Saude 289",
+        "tipo": "hospital",
+        "capacidade_diaria": 582,
+        "atendimento_24h": true,
+        "data_implantacao": "2003-03-15"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          692502.648,
+          7810720.236
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 290,
+        "bairro_id": 29,
+        "nome": "Unidade de Saude 290",
+        "tipo": "clinica_publica",
+        "capacidade_diaria": 95,
+        "atendimento_24h": false,
+        "data_implantacao": "2016-11-23"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          691912.207,
+          7810381.041
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 291,
+        "bairro_id": 30,
+        "nome": "Unidade de Saude 291",
+        "tipo": "upa",
+        "capacidade_diaria": 354,
+        "atendimento_24h": true,
+        "data_implantacao": "2000-10-16"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          692977.322,
+          7811139.484
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 292,
+        "bairro_id": 30,
+        "nome": "Unidade de Saude 292",
+        "tipo": "hospital",
+        "capacidade_diaria": 588,
+        "atendimento_24h": true,
+        "data_implantacao": "2009-06-22"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          693510.333,
+          7810666.427
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 293,
+        "bairro_id": 30,
+        "nome": "Unidade de Saude 293",
+        "tipo": "clinica_publica",
+        "capacidade_diaria": 71,
+        "atendimento_24h": false,
+        "data_implantacao": "2004-05-28"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          693388.952,
+          7810504.562
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 294,
+        "bairro_id": 30,
+        "nome": "Unidade de Saude 294",
+        "tipo": "ubs",
+        "capacidade_diaria": 110,
+        "atendimento_24h": false,
+        "data_implantacao": "2019-01-06"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          692951.768,
+          7810577.424
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 295,
+        "bairro_id": 30,
+        "nome": "Unidade de Saude 295",
+        "tipo": "upa",
+        "capacidade_diaria": 311,
+        "atendimento_24h": true,
+        "data_implantacao": "2013-10-13"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          693194.719,
+          7810575.157
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 296,
+        "bairro_id": 30,
+        "nome": "Unidade de Saude 296",
+        "tipo": "hospital",
+        "capacidade_diaria": 550,
+        "atendimento_24h": true,
+        "data_implantacao": "2003-01-05"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          692920.296,
+          7810882.04
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 297,
+        "bairro_id": 30,
+        "nome": "Unidade de Saude 297",
+        "tipo": "clinica_publica",
+        "capacidade_diaria": 101,
+        "atendimento_24h": false,
+        "data_implantacao": "2001-02-12"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          693188.841,
+          7810707.683
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 298,
+        "bairro_id": 30,
+        "nome": "Unidade de Saude 298",
+        "tipo": "ubs",
+        "capacidade_diaria": 151,
+        "atendimento_24h": false,
+        "data_implantacao": "2010-06-12"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          692879.158,
+          7810369.611
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 299,
+        "bairro_id": 30,
+        "nome": "Unidade de Saude 299",
+        "tipo": "upa",
+        "capacidade_diaria": 341,
+        "atendimento_24h": true,
+        "data_implantacao": "2004-02-15"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          693360.738,
+          7810851.616
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_unidade": 300,
+        "bairro_id": 30,
+        "nome": "Unidade de Saude 300",
+        "tipo": "hospital",
+        "capacidade_diaria": 597,
+        "atendimento_24h": true,
+        "data_implantacao": "2014-03-10"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          692954.504,
+          7810780.042
+        ]
+      }
+    }
+  ]
+}
