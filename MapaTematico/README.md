@@ -106,8 +106,3 @@ A visualização também mostra que os terremotos não se distribuem de maneira 
 - **OpenStreetMap:** mapa-base.
 - **QGIS:** elaboração e exportação do mapa temático.
 
-## Repositório
-
-Este trabalho está disponível em:
-
-https://github.com/luccas00/BD_Geograficos/tree/main/MapaTematico
