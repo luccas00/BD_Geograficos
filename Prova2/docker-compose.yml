@@ -1,0 +1,73 @@
+name: prova2
+
+services:
+  db:
+    image: postgis/postgis:16-3.4
+    container_name: prova2-db
+    restart: unless-stopped
+
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: postgres
+
+    ports:
+      - "5433:5432"
+
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./dataset:/dataset:ro
+
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d postgres"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+
+  restore:
+    image: postgis/postgis:16-3.4
+    container_name: prova2-restore
+    restart: "no"
+
+    environment:
+      PGHOST: db
+      PGPORT: 5432
+      PGUSER: postgres
+      PGPASSWORD: postgres
+
+    volumes:
+      - ./dataset:/dataset:ro
+      - ./docker:/scripts:ro
+
+    depends_on:
+      db:
+        condition: service_healthy
+
+    command: ["bash", "/scripts/restore.sh"]
+
+  pgadmin:
+    image: dpage/pgadmin4:9.19
+    container_name: prova2-pgadmin
+    restart: unless-stopped
+
+    environment:
+      PGADMIN_DEFAULT_EMAIL: admin@admin.com
+      PGADMIN_DEFAULT_PASSWORD: admin
+      PGADMIN_SERVER_JSON_FILE: /pgadmin4/servers.json
+      PGADMIN_REPLACE_SERVERS_ON_STARTUP: "True"
+      PGADMIN_DISABLE_POSTFIX: "1"
+
+    ports:
+      - "5050:80"
+
+    volumes:
+      - pgadmin_data:/var/lib/pgadmin
+      - ./docker/servers.json:/pgadmin4/servers.json:ro
+
+    depends_on:
+      restore:
+        condition: service_completed_successfully
+
+volumes:
+  pgdata:
+  pgadmin_data:
