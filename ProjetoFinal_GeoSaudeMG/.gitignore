@@ -1,0 +1,14 @@
+.env
+.DS_Store
+__MACOSX/
+*.zip
+*.log
+
+# GeoSaúde MG - fonte nacional muito grande
+data/cnes_estabelecimentos_cadastrados_2026_csv.zip
+
+# macOS
+.DS_Store
+
+data/cnes_estabelecimentos_cadastrados_*.csv
+__pycache__/

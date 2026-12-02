@@ -1,0 +1,13 @@
+{
+  "Servers": {
+    "1": {
+      "Name": "GeoSaúde MG",
+      "Group": "Projeto",
+      "Host": "db",
+      "Port": 5432,
+      "MaintenanceDB": "geosaude",
+      "Username": "postgres",
+      "SSLMode": "prefer"
+    }
+  }
+}

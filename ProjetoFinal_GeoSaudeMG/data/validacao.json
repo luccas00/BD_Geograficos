@@ -1,0 +1,46 @@
+{
+  "competencia": "202601",
+  "arquivo_original": "cnes_estabelecimentos_cadastrados_jan_2026.csv",
+  "contagens": {
+    "mg_total": 74434,
+    "ativos": 61602,
+    "inativos": 12832,
+    "excluidos_sem_atendimento_fixo": 2601,
+    "municipio_divergente": 1357,
+    "excluidos_divergencia_geografica": 1194,
+    "nomes_normalizados": 167,
+    "divergencia_geografica_tolerada": 163,
+    "fora_malha_mg": 63,
+    "coordenadas_invalidas": 3,
+    "duplicados_identidade_endereco_coordenada": 1,
+    "pessoas_fisicas_mantidas": 16639,
+    "consultorios_isolados_mantidos": 28213,
+    "coordenadas_compartilhadas_excedentes": 2695,
+    "incluidos": 57740,
+    "municipios": 853,
+    "municipios_com_estabelecimentos": 851
+  },
+  "categorias": {
+    "Consultório isolado": 28213,
+    "Assistência farmacêutica": 3382,
+    "Clínica / Policlínica": 12452,
+    "Atenção básica": 6153,
+    "Diagnóstico": 4515,
+    "Outros": 1631,
+    "Saúde mental": 472,
+    "Hospital": 753,
+    "Urgência e emergência": 169
+  },
+  "tipos_excluidos": {
+    "42 - UNIDADE MOVEL DE NIVEL PRE-HOSPITALAR NA AREA DE URGENCIA": 580,
+    "82 - CENTRAL DE NOTIFICACAO,CAPTACAO E DISTRIB DE ORGAOS ESTADUAL": 14,
+    "81 - CENTRAL DE REGULACAO DO ACESSO": 92,
+    "77 - SERVICO DE ATENCAO DOMICILIAR ISOLADO(HOME CARE)": 200,
+    "68 - CENTRAL DE GESTAO EM SAUDE": 920,
+    "60 - COOPERATIVA OU EMPRESA DE CESSAO DE TRABALHADORES NA SAUDE": 275,
+    "40 - UNIDADE MOVEL TERRESTRE": 344,
+    "84 - CENTRAL DE ABASTECIMENTO": 125,
+    "75 - TELESSAUDE": 30,
+    "76 - CENTRAL DE REGULACAO MEDICA DAS URGENCIAS": 21
+  }
+}

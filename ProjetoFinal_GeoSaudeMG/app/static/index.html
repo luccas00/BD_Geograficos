@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="GeoSaúde MG - encontre estabelecimentos de saúde próximos em Minas Gerais." />
+  <title>GeoSaúde MG</title>
+  <link rel="preconnect" href="https://unpkg.com" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand" aria-label="GeoSaúde MG">
+        <div class="brand-mark">+</div>
+        <div>
+          <strong>GeoSaúde MG</strong>
+          <span>Acesso à saúde mais perto de você</span>
+        </div>
+      </div>
+
+      <div class="global-search">
+        <span class="search-icon">⌕</span>
+        <input id="globalSearch" type="search" autocomplete="off"
+               placeholder="Buscar nome, município, tipo ou CNES" />
+        <div id="searchResults" class="search-results hidden"></div>
+      </div>
+
+      <nav class="top-actions">
+        <button id="compareTopButton" class="ghost-button hidden">Comparar <span id="compareBadge">0</span></button>
+        <button id="aboutButton" class="ghost-button">Sobre</button>
+      </nav>
+    </header>
+
+    <main class="workspace">
+      <aside class="sidebar">
+        <section class="hero-panel">
+          <p class="eyebrow">Sua referência</p>
+          <h1>Encontre serviços de saúde próximos</h1>
+          <p class="muted">Defina uma residência e compare estabelecimentos pela distância em linha reta.</p>
+
+          <div class="location-actions">
+            <button id="useLocationButton" class="primary-button">Usar minha localização</button>
+            <button id="pickLocationButton" class="secondary-button">Marcar no mapa</button>
+          </div>
+
+          <div id="homeStatus" class="home-status empty">
+            <span class="home-dot"></span>
+            <div>
+              <strong>Residência não definida</strong>
+              <small>A localização fica somente neste navegador.</small>
+            </div>
+            <button id="clearHomeButton" class="icon-button hidden" title="Remover residência">×</button>
+          </div>
+        </section>
+
+        <section class="filter-panel">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Filtros</p>
+              <h2>Refine a busca</h2>
+            </div>
+            <button id="resetFiltersButton" class="text-button">Limpar</button>
+          </div>
+
+          <label class="field">
+            <span>Município</span>
+            <select id="municipalitySelect">
+              <option value="">Todos os municípios</option>
+            </select>
+          </label>
+
+          <label class="field">
+            <span>Tipo de serviço</span>
+            <select id="categorySelect">
+              <option value="Todos">Todos os serviços</option>
+            </select>
+          </label>
+
+          <label class="field">
+            <span>Raio a partir da residência</span>
+            <select id="radiusSelect">
+              <option value="2">2 km</option>
+              <option value="5">5 km</option>
+              <option value="10">10 km</option>
+              <option value="25" selected>25 km</option>
+              <option value="50">50 km</option>
+              <option value="100">100 km</option>
+            </select>
+          </label>
+        </section>
+
+        <section id="municipalityProfile" class="municipality-panel hidden"></section>
+
+        <section class="nearby-panel">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Proximidade</p>
+              <h2>Mais próximos</h2>
+            </div>
+            <span id="nearbyCount" class="pill">—</span>
+          </div>
+          <div id="nearbyEmpty" class="empty-state">
+            <div class="empty-icon">⌖</div>
+            <strong>Defina sua residência</strong>
+            <p>Os estabelecimentos mais próximos aparecerão aqui.</p>
+          </div>
+          <div id="nearbyList" class="nearby-list hidden"></div>
+        </section>
+      </aside>
+
+      <section class="map-panel">
+        <div id="map"></div>
+
+        <div class="map-summary">
+          <div class="metric">
+            <span>Municípios</span>
+            <strong id="municipalityMetric">—</strong>
+          </div>
+          <div class="metric">
+            <span>Estabelecimentos</span>
+            <strong id="facilityMetric">—</strong>
+          </div>
+        </div>
+
+        <div id="municipalityHover" class="municipality-hover hidden">
+          <span>Município sob o cursor</span>
+          <strong id="municipalityHoverName"></strong>
+        </div>
+
+        <div class="map-tools">
+          <button id="fitMgButton" title="Enquadrar Minas Gerais">MG</button>
+          <button id="toggleThemeButton" class="active" title="Mapa temático">◫</button>
+          <button id="toggleFacilitiesButton" class="active" title="Estabelecimentos">●</button>
+        </div>
+
+        <div id="mapHint" class="map-hint">Aproxime o mapa para visualizar os estabelecimentos.</div>
+
+        <div class="legend" id="legend">
+          <strong>Estabelecimentos por município</strong>
+          <div><i class="l1"></i><span>0–10</span></div>
+          <div><i class="l2"></i><span>11–25</span></div>
+          <div><i class="l3"></i><span>26–50</span></div>
+          <div><i class="l4"></i><span>51–100</span></div>
+          <div><i class="l5"></i><span>Mais de 100</span></div>
+        </div>
+
+        <div id="loadingToast" class="loading-toast hidden">Carregando dados…</div>
+      </section>
+    </main>
+  </div>
+
+  <aside id="detailDrawer" class="detail-drawer hidden">
+    <button id="closeDetailButton" class="drawer-close">×</button>
+    <div id="detailContent"></div>
+  </aside>
+
+  <div id="modalBackdrop" class="modal-backdrop hidden">
+    <div id="modal" class="modal">
+      <button id="closeModalButton" class="modal-close">×</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <footer class="footer-note">
+    Fontes públicas: IBGE · CNES/OpenDataSUS · OpenStreetMap
+  </footer>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <script src="/app.js"></script>
+</body>
+</html>

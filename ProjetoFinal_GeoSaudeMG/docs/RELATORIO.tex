@@ -1,0 +1,77 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazil]{babel}
+\usepackage[a4paper,margin=2.2cm]{geometry}
+\usepackage{hyperref}
+\usepackage{listings}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\definecolor{codebg}{RGB}{245,247,248}
+\lstset{basicstyle=\ttfamily\small,backgroundcolor=\color{codebg},breaklines=true,frame=single}
+
+\title{\textbf{GeoSaúde MG}\\Sistema Geográfico de Análise de Proximidade de Estabelecimentos de Saúde}
+\author{Luccas Vinicius \and Thiago Ker}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section{Problema}
+Uma relação tabular de estabelecimentos de saúde não permite compreender facilmente como esses serviços estão distribuídos no território nem quais unidades estão mais próximas de uma residência. O GeoSaúde MG foi desenvolvido para permitir essa análise espacial de forma interativa.
+
+\section{Objetivo}
+O sistema permite visualizar estabelecimentos de saúde em Minas Gerais, definir uma residência, localizar os serviços mais próximos, calcular distâncias em linha reta, analisar áreas de cobertura, filtrar resultados e comparar estabelecimentos.
+
+\section{Fontes de dados}
+Os limites municipais são provenientes da malha municipal do IBGE fornecida ao projeto. Os estabelecimentos são obtidos do Cadastro Nacional de Estabelecimentos de Saúde (CNES/OpenDataSUS). O OpenStreetMap é utilizado como mapa-base da interface.
+
+\section{Arquitetura}
+A solução é executada em Docker e possui três componentes principais: PostgreSQL/PostGIS, um processo de importação de dados públicos e uma aplicação Flask com interface Leaflet.
+
+\begin{lstlisting}
+Navegador / Leaflet
+        |
+        v
+Flask / Gunicorn
+        |
+        v
+PostgreSQL + PostGIS
+        ^
+        |
+Importer (IBGE + CNES)
+\end{lstlisting}
+
+\section{Modelo geográfico}
+A tabela \texttt{municipio} armazena geometrias \texttt{MultiPolygon} em SIRGAS 2000 (EPSG:4674). A tabela \texttt{estabelecimento} armazena pontos em WGS 84 (EPSG:4326). A relação entre estabelecimento e município é validada espacialmente com \texttt{ST\_Covers} após a transformação de SRID.
+
+\section{Operações espaciais}
+As principais funções utilizadas são:
+\begin{itemize}[noitemsep]
+  \item \texttt{ST\_Covers}: associação do ponto ao município;
+  \item \texttt{ST\_Transform}: compatibilização dos sistemas de referência;
+  \item \texttt{ST\_DWithin}: seleção de unidades em um raio;
+  \item \texttt{ST\_Distance}: distância da residência ao estabelecimento;
+  \item \texttt{ST\_Buffer}: criação de áreas de cobertura;
+  \item índices GiST para aceleração das consultas espaciais.
+\end{itemize}
+
+\section{Funcionalidades}
+A interface permite definir uma residência por geolocalização ou clique, pesquisar e filtrar estabelecimentos, listar unidades próximas, exibir a distância em linha reta, visualizar áreas de cobertura de 2, 5 e 10 km, consultar o perfil de um município, visualizar um mapa temático da oferta e comparar até três estabelecimentos.
+
+\section{Privacidade}
+A residência marcada pelo usuário não é persistida no banco de dados. Ela permanece apenas no armazenamento local do navegador e é utilizada como parâmetro nas consultas espaciais.
+
+\section{Limitações e evolução}
+A versão atual calcula distância geodésica em linha reta. Como evolução futura, a rede viária do OpenStreetMap pode ser importada e utilizada com pgRouting para calcular menor caminho e comparar distância linear e distância por vias.
+
+\section{Execução}
+A aplicação é iniciada com:
+\begin{lstlisting}
+./start.sh
+\end{lstlisting}
+O processo cria o banco, baixa os dados públicos quando necessário, executa a importação e inicia o portal web.
+
+\end{document}
