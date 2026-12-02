@@ -3,7 +3,7 @@
 set -euo pipefail
 
 echo "=========================================="
-echo " CSI803 - Dataset Minas Gerais"
+echo " Prova2 - Dataset Minas Gerais"
 echo " Restore automático"
 echo "=========================================="
 
@@ -70,18 +70,17 @@ if [ "$DB_EXISTS" = "1" ]; then
         "${PSQL_BASE[@]}" \
             -d geosql_minasgerais \
             -tAc "
-                SELECT
-                    CASE
-                        WHEN to_regclass(
-                            'geodata.municipio_mg'
-                        ) IS NULL
-                        THEN -1
+                SELECT CASE
+                    WHEN to_regclass(
+                        'geodata.municipio_mg'
+                    ) IS NULL
+                    THEN -1
 
-                        ELSE (
-                            SELECT COUNT(*)
-                            FROM geodata.municipio_mg
-                        )
-                    END;
+                    ELSE (
+                        SELECT COUNT(*)
+                        FROM geodata.municipio_mg
+                    )
+                END;
             " 2>/dev/null || echo "-1"
     )
 
@@ -90,12 +89,19 @@ if [ "$DB_EXISTS" = "1" ]; then
     if [ "$MUNICIPIOS" = "853" ]; then
         echo "Banco já restaurado e validado."
         echo "Municípios: 853"
-        echo "Restore não será executado novamente."
         exit 0
     fi
 
-    echo "Banco existente está incompleto."
-    echo "Será recriado."
+    echo "Banco incompleto. Será recriado."
+
+    "${PSQL_BASE[@]}" \
+        -d postgres \
+        -c "
+            SELECT pg_terminate_backend(pid)
+            FROM pg_stat_activity
+            WHERE datname = 'geosql_minasgerais'
+              AND pid <> pg_backend_pid();
+        "
 fi
 
 echo ""
@@ -112,9 +118,11 @@ BEGIN
         FROM pg_roles
         WHERE rolname = 'geosql'
     ) THEN
+
         CREATE ROLE geosql
-            LOGIN
-            PASSWORD 'geosql';
+        LOGIN
+        PASSWORD 'geosql';
+
     END IF;
 
     IF NOT EXISTS (
@@ -122,9 +130,11 @@ BEGIN
         FROM pg_roles
         WHERE rolname = 'matheus'
     ) THEN
+
         CREATE ROLE matheus
-            LOGIN
-            PASSWORD 'matheus';
+        LOGIN
+        PASSWORD 'matheus';
+
     END IF;
 
 END
@@ -140,25 +150,15 @@ cp \
     /dataset/restore.sql \
     /tmp/restore_base.sql
 
-# Substitui $$PATH$$ pelo caminho
-# dos arquivos dentro do container.
-
 sed \
     's#\$\$PATH\$\$#/dataset#g' \
     /tmp/restore_base.sql \
     > /tmp/restore_path.sql
 
-# O dump original usa DROP DATABASE sem IF EXISTS.
-# Assim funciona inclusive em uma instalação limpa.
-
 sed \
-    's/^DROP DATABASE geosql_minasgerais;$/DROP DATABASE IF EXISTS geosql_minasgerais;/' \
+    's/DROP DATABASE geosql_minasgerais;/DROP DATABASE IF EXISTS geosql_minasgerais;/' \
     /tmp/restore_path.sql \
     > /tmp/restore_drop.sql
-
-# O dump utiliza public.geometry.
-# Portanto PostGIS deve existir antes da
-# criação das tabelas espaciais.
 
 awk '
 {
@@ -178,7 +178,7 @@ awk '
 
 echo ""
 echo "[6/7] Restaurando banco..."
-echo "Isso pode levar alguns minutos."
+echo "A primeira execução pode levar alguns minutos."
 
 "${PSQL_BASE[@]}" \
     -v ON_ERROR_STOP=1 \
@@ -186,7 +186,7 @@ echo "Isso pode levar alguns minutos."
     -f /tmp/restore_final.sql
 
 echo ""
-echo "[7/7] Configurando banco..."
+echo "[7/7] Configurando e validando banco..."
 
 "${PSQL_BASE[@]}" \
     -v ON_ERROR_STOP=1 \
@@ -196,15 +196,10 @@ echo "[7/7] Configurando banco..."
         SET search_path TO geodata, public;
     "
 
-echo ""
-echo "Validando..."
-
 POSTGIS_VERSION=$(
     "${PSQL_BASE[@]}" \
         -d geosql_minasgerais \
-        -tAc "
-            SELECT PostGIS_Version();
-        " |
+        -tAc "SELECT PostGIS_Version();" |
     xargs
 )
 
@@ -242,12 +237,10 @@ echo ""
 echo "=========================================="
 echo " RESTORE CONCLUÍDO COM SUCESSO"
 echo "=========================================="
-echo ""
 echo "Banco:       geosql_minasgerais"
 echo "Schema:      geodata"
 echo "Municípios:  $MUNICIPIOS"
 echo "Tabelas:     $TABELAS"
 echo "PostGIS:     $POSTGIS_VERSION"
 echo "Search path: geodata, public"
-echo ""
 echo "=========================================="

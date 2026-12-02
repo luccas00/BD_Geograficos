@@ -3,7 +3,6 @@ name: prova2
 services:
   db:
     image: postgis/postgis:16-3.4
-    container_name: prova2-db
     restart: unless-stopped
 
     environment:
@@ -12,7 +11,7 @@ services:
       POSTGRES_DB: postgres
 
     ports:
-      - "5433:5432"
+      - "${POSTGRES_HOST_PORT:-55432}:5432"
 
     volumes:
       - pgdata:/var/lib/postgresql/data
@@ -26,7 +25,6 @@ services:
 
   restore:
     image: postgis/postgis:16-3.4
-    container_name: prova2-restore
     restart: "no"
 
     environment:
@@ -47,7 +45,6 @@ services:
 
   pgadmin:
     image: dpage/pgadmin4:9.19
-    container_name: prova2-pgadmin
     restart: unless-stopped
 
     environment:
@@ -58,7 +55,7 @@ services:
       PGADMIN_DISABLE_POSTFIX: "1"
 
     ports:
-      - "5050:80"
+      - "${PGADMIN_HOST_PORT:-5051}:80"
 
     volumes:
       - pgadmin_data:/var/lib/pgadmin
