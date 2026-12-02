@@ -6,6 +6,7 @@ const state = {
   municipalities: [],
   municipalityGeoJson: null,
   thematicEnabled: true,
+  thematicMetric: "estabelecimentos",
   facilitiesEnabled: true,
   pickHomeMode: false,
   home: null,
@@ -61,7 +62,10 @@ const els = {
   searchResults: document.getElementById('searchResults'),
   municipalitySelect: document.getElementById('municipalitySelect'),
   categorySelect: document.getElementById('categorySelect'),
+  legalGroupSelect: document.getElementById('legalGroupSelect'),
+  susSelect: document.getElementById('susSelect'),
   radiusSelect: document.getElementById('radiusSelect'),
+  thematicMetricSelect: document.getElementById('thematicMetricSelect'),
   useLocationButton: document.getElementById('useLocationButton'),
   pickLocationButton: document.getElementById('pickLocationButton'),
   clearHomeButton: document.getElementById('clearHomeButton'),
@@ -100,6 +104,10 @@ function escapeHtml(value) {
     .replaceAll("'", '&#039;');
 }
 
+function susLabel(value) {
+  return value === true ? 'Vinculado ao SUS' : value === false ? 'Não vinculado ao SUS' : 'Não informado';
+}
+
 function formatNumber(value) {
   return new Intl.NumberFormat('pt-BR').format(Number(value || 0));
 }
@@ -119,17 +127,34 @@ function categoryColor(category) {
   return colors[category] || colors.Outros;
 }
 
+const thematicMetrics = {
+  estabelecimentos: { title: 'Estabelecimentos por município', breaks: [10,25,50,100], labels: ['0–10','11–25','26–50','51–100','Mais de 100'] },
+  populacao: { title: 'População estimada (2026)', breaks: [10000,25000,50000,100000], labels: ['Até 10 mil','> 10–25 mil','> 25–50 mil','> 50–100 mil','Mais de 100 mil'] },
+  densidade_demografica: { title: 'Densidade (hab./km²)', breaks: [10,25,50,100], labels: ['Até 10','> 10–25','> 25–50','> 50–100','Mais de 100'] },
+  estabelecimentos_por_10_mil: { title: 'Estabelecimentos / 10 mil hab.', breaks: [5,10,20,40], labels: ['Até 5','> 5–10','> 10–20','> 20–40','Mais de 40'] },
+};
+
 function municipalityFill(count) {
-  count = Number(count || 0);
-  if (count <= 10) return '#e6effb';
-  if (count <= 25) return '#bed5f4';
-  if (count <= 50) return '#84afe8';
-  if (count <= 100) return '#467dc5';
-  return '#164580';
+  if (count == null || !Number.isFinite(Number(count))) return '#d5dbe4';
+  const metric = thematicMetrics[state.thematicMetric];
+  const colors = ['#e6effb','#bed5f4','#84afe8','#467dc5','#164580'];
+  const index = metric.breaks.findIndex(max => Number(count) <= max);
+  return colors[index < 0 ? 4 : index];
+}
+
+function updateThematicLegend() {
+  const metric = thematicMetrics[state.thematicMetric];
+  const legend = document.getElementById('legend');
+  legend.querySelector('strong').textContent = metric.title;
+  legend.querySelectorAll('div span').forEach((span, i) => { span.textContent = metric.labels[i]; });
+}
+
+function formatIndicator(value, digits = 1) {
+  return value == null ? '—' : Number(value).toLocaleString('pt-BR', {maximumFractionDigits: digits});
 }
 
 function municipalityStyle(feature) {
-  const count = feature?.properties?.estabelecimentos || 0;
+  const count = feature?.properties?.[state.thematicMetric];
   return {
     color: '#ffffff',
     weight: state.thematicEnabled ? 0.7 : 0.9,
@@ -264,15 +289,20 @@ async function showMunicipalityProfile(cdMun) {
       <p class="eyebrow">Perfil municipal</p>
       <h3>${escapeHtml(data.nome)}</h3>
       <div class="profile-grid">
+        <div class="profile-stat"><span>População (${escapeHtml(data.ano_populacao || '—')})</span><strong>${formatIndicator(data.populacao, 0)}</strong></div>
+        <div class="profile-stat"><span>Densidade demográfica</span><strong>${formatIndicator(data.densidade_demografica)} hab./km²</strong></div>
+        <div class="profile-stat"><span>Estab. por 10 mil hab.</span><strong>${formatIndicator(data.estabelecimentos_por_10_mil)}</strong></div>
+        <div class="profile-stat"><span>Hab. por estabelecimento</span><strong>${formatIndicator(data.habitantes_por_estabelecimento, 0)}</strong></div>
         <div class="profile-stat"><span>Estabelecimentos</span><strong>${formatNumber(data.estabelecimentos)}</strong></div>
         <div class="profile-stat"><span>Área</span><strong>${Number(data.area_km2).toLocaleString('pt-BR', {maximumFractionDigits: 0})} km²</strong></div>
       </div>
       <div>
-        ${data.categorias.slice(0, 6).map(c => `
+        ${data.categorias.map(c => `
           <div class="profile-category"><span>${escapeHtml(c.categoria)}</span><strong>${formatNumber(c.quantidade)}</strong></div>
         `).join('')}
       </div>
     `;
+    els.municipalityProfile.insertAdjacentHTML('beforeend', '<p class="muted">IBGE: população estimada em 01/07/2026. CNES: recorte de janeiro/2026. Indicadores não medem capacidade assistencial.</p>');
     els.municipalityProfile.classList.remove('hidden');
   } catch (error) {
     console.error(error);
@@ -285,6 +315,8 @@ function currentQueryParams(includeBbox = true) {
   const categoria = els.categorySelect.value;
   if (municipio) params.set('municipio', municipio);
   if (categoria && categoria !== 'Todos') params.set('categoria', categoria);
+  if (els.legalGroupSelect.value) params.set('grupo_natureza_juridica', els.legalGroupSelect.value);
+  if (els.susSelect.value) params.set('vinc_sus', els.susSelect.value);
   if (state.home) {
     params.set('lat', state.home.lat);
     params.set('lng', state.home.lng);
@@ -306,7 +338,7 @@ async function loadVisibleFacilities(force = false) {
     return;
   }
 
-  const hasFilter = Boolean(els.municipalitySelect.value || els.categorySelect.value !== 'Todos');
+  const hasFilter = Boolean(els.municipalitySelect.value || els.categorySelect.value !== 'Todos' || els.legalGroupSelect.value || els.susSelect.value);
   if (!force && map.getZoom() < 8 && !hasFilter && !state.home) {
     facilityLayer.clearLayers();
     els.mapHint.textContent = 'Aproxime o mapa ou aplique um filtro para visualizar os estabelecimentos.';
@@ -334,7 +366,26 @@ async function loadVisibleFacilities(force = false) {
 
 function renderFacilityMarkers(items) {
   facilityLayer.clearLayers();
+  const seenLocations = new Set();
   items.forEach(item => {
+    const key = `${item.latitude},${item.longitude}`;
+    if (seenLocations.has(key)) return;
+    seenLocations.add(key);
+    if (Number(item.quantidade_local) > 1) {
+      const count = Number(item.quantidade_local);
+      const marker = L.marker([item.latitude, item.longitude], {
+        pane: 'facilityPane',
+        icon: L.divIcon({ className: 'shared-location-marker', html: `<span>${count}</span>`, iconSize: [25, 25], iconAnchor: [12, 12] }),
+        title: `${count} estabelecimentos na mesma coordenada`,
+        alt: `${count} estabelecimentos na mesma coordenada`,
+        bubblingMouseEvents: true,
+        keyboard: true,
+      });
+      marker.bindTooltip(`${count} estabelecimentos nesta coordenada`, { direction: 'bottom', interactive: false });
+      marker.on('click', () => { if (!state.pickHomeMode) showSharedLocation(item); });
+      facilityLayer.addLayer(marker);
+      return;
+    }
     const marker = L.circleMarker([item.latitude, item.longitude], {
       radius: map.getZoom() >= 15 ? 6 : (map.getZoom() >= 12 ? 5 : 3.5),
       pane: 'facilityPane',
@@ -348,6 +399,35 @@ function renderFacilityMarkers(items) {
     marker.on('click', () => { if (!state.pickHomeMode) selectFacility(item); });
     facilityLayer.addLayer(marker);
   });
+}
+
+let sharedLocationRequest = 0;
+async function showSharedLocation(item) {
+  const requestId = ++sharedLocationRequest;
+  const filterRequest = facilityRequest;
+  try {
+    const params = currentQueryParams(false);
+    const items = await api(`/api/estabelecimentos/${item.id}/local?${params.toString()}`);
+    if (requestId !== sharedLocationRequest || filterRequest !== facilityRequest || state.pickHomeMode) return;
+    if (!items.length) { showMessage('Nenhum estabelecimento neste local com os filtros atuais.'); return; }
+    els.modalContent.innerHTML = `
+      <p class="eyebrow">Localização compartilhada</p>
+      <h2>${formatNumber(items.length)} estabelecimentos</h2>
+      <p class="about-copy">Registros CNES distintos com coordenadas iguais. A coincidência não indica vínculo jurídico nem garante que os endereços sejam iguais.</p>
+      <div class="shared-location-list">${items.map((r, i) => `
+        <button type="button" class="nearby-item shared-location-item" data-index="${i}">
+          <strong>${escapeHtml(r.nome_fantasia)}</strong>
+          <span class="nearby-meta">${escapeHtml(r.categoria)} · ${escapeHtml(r.grupo_natureza_juridica || 'Não informado')} · ${susLabel(r.vinc_sus)} · CNES ${escapeHtml(r.cnes)}</span>
+          <span class="nearby-meta">${escapeHtml(addressText(r))}</span>
+        </button>`).join('')}</div>`;
+    els.modalContent.querySelectorAll('.shared-location-item').forEach(button => {
+      button.addEventListener('click', () => { closeModal(); selectFacility(items[Number(button.dataset.index)]); });
+    });
+    openModal();
+  } catch (error) {
+    console.error(error);
+    showMessage('Não foi possível consultar os estabelecimentos desta localização.', true);
+  }
 }
 
 function homeIcon() {
@@ -428,6 +508,8 @@ async function refreshNearest() {
     limit: '12',
   });
   if (els.categorySelect.value !== 'Todos') params.set('categoria', els.categorySelect.value);
+  if (els.legalGroupSelect.value) params.set('grupo_natureza_juridica', els.legalGroupSelect.value);
+  if (els.susSelect.value) params.set('vinc_sus', els.susSelect.value);
   if (els.municipalitySelect.value) params.set('municipio', els.municipalitySelect.value);
 
   try {
@@ -461,7 +543,7 @@ function renderNearby(items) {
         <span class="rank">${index + 1}</span>
         <div>
           <strong>${escapeHtml(item.nome_fantasia)}</strong>
-          <div class="nearby-meta">${escapeHtml(item.categoria)} · ${escapeHtml(item.municipio_nome)}</div>
+          <div class="nearby-meta">${escapeHtml(item.categoria)} · ${escapeHtml(item.municipio_nome)} · ${susLabel(item.vinc_sus)}</div>
         </div>
         <span class="distance">${Number(item.distancia_km).toLocaleString('pt-BR')} km</span>
       </div>
@@ -518,7 +600,10 @@ function addressText(item) {
   const parts = [];
   if (item.logradouro) parts.push(item.logradouro);
   if (item.numero) parts.push(item.numero);
+  if (item.complemento) parts.push(item.complemento);
   if (item.bairro) parts.push(item.bairro);
+  if (item.municipio_nome) parts.push(`${item.municipio_nome} - MG`);
+  if (item.cep) parts.push(`CEP ${String(item.cep).replace(/^(\d{5})(\d{3})$/, '$1-$2')}`);
   return parts.join(', ') || 'Endereço não informado';
 }
 
@@ -537,6 +622,9 @@ function showFacilityDetail(item) {
       <div class="detail-row"><span>Distância da residência</span><strong>${escapeHtml(distance)}</strong></div>
       <div class="detail-row"><span>Município</span><strong>${escapeHtml(item.municipio_nome || '—')}</strong></div>
       <div class="detail-row"><span>Endereço</span><strong>${escapeHtml(addressText(item))}</strong></div>
+      <div class="detail-row"><span>Grupo jurídico</span><strong>${escapeHtml(item.grupo_natureza_juridica || 'Não informado')}</strong></div>
+      <div class="detail-row"><span>Natureza jurídica</span><strong>${escapeHtml(item.natureza_juridica || 'Não informada')}</strong></div>
+      <div class="detail-row"><span>Vínculo com o SUS</span><strong>${susLabel(item.vinc_sus)}</strong></div>
       <div class="detail-row"><span>CNES</span><strong>${escapeHtml(item.cnes || '—')}</strong></div>
       ${item.telefone ? `<div class="detail-row"><span>Telefone</span><strong>${escapeHtml(item.telefone)}</strong></div>` : ''}
     </div>
@@ -602,6 +690,7 @@ function updateCompareUi() {
 }
 
 async function showComparison() {
+  sharedLocationRequest++;
   if (state.compare.length < 2) return;
   let items;
   try { items = await Promise.all(state.compare.map(fetchFacility)); }
@@ -616,6 +705,8 @@ async function showComparison() {
       <div class="label">Distância</div>${cell(i => `<div>${i.distancia_km != null ? Number(i.distancia_km).toLocaleString('pt-BR') + ' km' : '—'}</div>`)}
       <div class="label">Categoria</div>${cell(i => `<div>${escapeHtml(i.categoria)}</div>`)}
       <div class="label">Tipo</div>${cell(i => `<div>${escapeHtml(i.tipo || '—')}</div>`)}
+      <div class="label">Grupo jurídico</div>${cell(i => `<div>${escapeHtml(i.grupo_natureza_juridica || '—')}</div>`)}
+      <div class="label">Vínculo SUS</div>${cell(i => `<div>${susLabel(i.vinc_sus)}</div>`)}
       <div class="label">Município</div>${cell(i => `<div>${escapeHtml(i.municipio_nome || '—')}</div>`)}
       <div class="label">CNES</div>${cell(i => `<div>${escapeHtml(i.cnes || '—')}</div>`)}
     </div>
@@ -624,12 +715,15 @@ async function showComparison() {
 }
 
 function showAbout() {
+  sharedLocationRequest++;
   els.modalContent.innerHTML = `
     <p class="eyebrow">Sobre o projeto</p>
     <h2>GeoSaúde MG</h2>
     <div class="about-copy">
       <p>O GeoSaúde MG é uma prova de conceito de um sistema geográfico para explorar a distribuição e a proximidade de estabelecimentos de saúde em Minas Gerais.</p>
       <p><strong>Dados:</strong> limites municipais da malha municipal do IBGE fornecida ao projeto e estabelecimentos do Cadastro Nacional de Estabelecimentos de Saúde (CNES/OpenDataSUS). O mapa-base é do OpenStreetMap. A base local passou por filtragem de coordenadas, duplicidades e tipos sem atendimento presencial fixo; consultórios isolados permanecem disponíveis.</p>
+      <p><strong>Cadastro:</strong> endereço, complemento, CEP e natureza jurídica vêm do CNES. O vínculo SUS vem do DATASUS (STMG2601.dbc, janeiro/2026), independentemente do grupo jurídico. Não garante atendimento imediato ou por especialidade. Pontos de coordenadas iguais são apresentados em uma lista de registros distintos.</p>
+      <p><strong>População:</strong> estimativa do IBGE em 01/07/2026, integrada pelo código municipal. Os indicadores usam a base CNES filtrada de janeiro/2026.</p>
       <p><strong>Análises espaciais:</strong> proximidade por <code>ST_Distance</code>/<code>ST_DWithin</code>, associação ponto-polígono por <code>ST_Covers</code>, áreas de cobertura por <code>ST_Buffer</code> e índices espaciais GiST.</p>
       <p><strong>Autores:</strong> Luccas Vinicius e Thiago Ker.</p>
       <p>Projeto acadêmico desenvolvido para a disciplina CSI803 — Banco de Dados Geográficos, UFOP.</p>
@@ -639,7 +733,7 @@ function showAbout() {
 }
 
 function openModal() { els.modalBackdrop.classList.remove('hidden'); }
-function closeModal() { els.modalBackdrop.classList.add('hidden'); }
+function closeModal() { sharedLocationRequest++; els.modalBackdrop.classList.add('hidden'); }
 
 function showMessage(message, error = false) {
   els.loadingToast.textContent = message;
@@ -659,20 +753,25 @@ function selectMunicipalityOnMap(cdMun) {
   if (target) map.fitBounds(target.getBounds(), { padding: [24, 24] });
 }
 
+let searchRequest = 0;
 async function performSearch(q) {
+  const requestId = ++searchRequest;
   if (q.trim().length < 2) {
     els.searchResults.classList.add('hidden');
     return;
   }
   try {
-    const results = await api(`/api/search?q=${encodeURIComponent(q.trim())}`);
+    const params = new URLSearchParams({q: q.trim()});
+    if (els.susSelect.value) params.set('vinc_sus', els.susSelect.value);
+    const results = await api(`/api/search?${params.toString()}`);
+    if (requestId !== searchRequest || q.trim() !== els.globalSearch.value.trim()) return;
     if (!results.length) {
       els.searchResults.innerHTML = '<div class="search-result"><small>Nenhum estabelecimento encontrado.</small></div>';
     } else {
       els.searchResults.innerHTML = results.map((r, i) => `
         <div class="search-result" data-index="${i}">
           <strong>${escapeHtml(r.nome_fantasia)}</strong>
-          <small>${escapeHtml(r.categoria)} · ${escapeHtml(r.municipio_nome)}</small>
+          <small>${escapeHtml(r.categoria)} · ${escapeHtml(r.municipio_nome)} · ${susLabel(r.vinc_sus)}</small>
         </div>
       `).join('');
       els.searchResults.querySelectorAll('.search-result[data-index]').forEach(el => {
@@ -694,6 +793,10 @@ async function performSearch(q) {
 function resetFilters() {
   els.municipalitySelect.value = '';
   els.categorySelect.value = 'Todos';
+  els.legalGroupSelect.value = '';
+  els.susSelect.value = '';
+  els.searchResults.classList.add('hidden');
+  searchRequest++;
   els.radiusSelect.value = '25';
   els.municipalityProfile.classList.add('hidden');
   state.currentMunicipalityFeature = null;
@@ -735,6 +838,17 @@ function wireEvents() {
   els.resetFiltersButton.addEventListener('click', resetFilters);
   els.fitMgButton.addEventListener('click', () => map.fitBounds(MG_BOUNDS));
 
+  els.thematicMetricSelect.addEventListener('change', () => {
+    state.thematicMetric = els.thematicMetricSelect.value;
+    if (!state.thematicEnabled) {
+      state.thematicEnabled = true;
+      els.toggleThemeButton.classList.add('active');
+      document.getElementById('legend').classList.remove('hidden');
+    }
+    municipalityLayer.setStyle(municipalityStyle);
+    updateThematicLegend();
+  });
+
   els.toggleThemeButton.addEventListener('click', () => {
     state.thematicEnabled = !state.thematicEnabled;
     els.toggleThemeButton.classList.toggle('active', state.thematicEnabled);
@@ -767,6 +881,16 @@ function wireEvents() {
   });
 
   els.categorySelect.addEventListener('change', async () => {
+    await loadVisibleFacilities(true);
+    if (state.home) await refreshNearest();
+  });
+  els.legalGroupSelect.addEventListener('change', async () => {
+    await loadVisibleFacilities(true);
+    if (state.home) await refreshNearest();
+  });
+  els.susSelect.addEventListener('change', async () => {
+    els.searchResults.classList.add('hidden');
+    searchRequest++;
     await loadVisibleFacilities(true);
     if (state.home) await refreshNearest();
   });

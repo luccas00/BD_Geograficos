@@ -13,6 +13,8 @@ from pathlib import Path
 from shapely.geometry import Point, shape
 from shapely.strtree import STRtree
 
+from enrich_data import enrich
+
 DATA = Path(__file__).resolve().parents[1] / 'data'
 # Tipos sem ponto fixo de atendimento presencial (recorte do portal).
 NON_FIXED_TYPES = {'40', '42', '60', '68', '75', '76', '77', '81', '82', '84'}
@@ -137,7 +139,13 @@ def main(source):
     counts['municipios'] = len(codes)
     counts['municipios_com_estabelecimentos'] = len({r['municipio_cd'] for r in records.values()})
     report = dict(competencia='202601', arquivo_original=source.name, contagens=dict(counts), categorias=dict(collections.Counter(r['categoria'] for r in records.values())), tipos_excluidos=dict(excluded_types))
-    (DATA / 'validacao.json').write_text(json.dumps(report, ensure_ascii=False, indent=2)+'\n', encoding='utf-8')
+    report_path = DATA / 'validacao.json'
+    if report_path.exists():
+        previous = json.loads(report_path.read_text(encoding='utf-8'))
+        if 'populacao' in previous:
+            report['populacao'] = previous['populacao']
+    report_path.write_text(json.dumps(report, ensure_ascii=False, indent=2)+'\n', encoding='utf-8')
+    enrich(source)
     print(json.dumps(report, ensure_ascii=False, indent=2))
 
 

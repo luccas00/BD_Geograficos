@@ -42,5 +42,40 @@
     "84 - CENTRAL DE ABASTECIMENTO": 125,
     "75 - TELESSAUDE": 30,
     "76 - CENTRAL DE REGULACAO MEDICA DAS URGENCIAS": 21
+  },
+  "populacao": {
+    "fonte": "IBGE",
+    "arquivo": "POP2026_20261029.xlsx",
+    "data_referencia": "2026-07-01",
+    "municipios": 853,
+    "total": 21460311,
+    "codigos_sem_correspondencia": 0
+  },
+  "enriquecimento": {
+    "correspondencias_cnes": 57740,
+    "campos_preenchidos": {
+      "complemento": 26927,
+      "cep": 57740,
+      "natureza_juridica": 57740,
+      "grupo_natureza_juridica": 57740
+    },
+    "grupos_juridicos": {
+      "Privado": 45507,
+      "Público": 10693,
+      "Sem fins lucrativos": 1540
+    },
+    "coordenadas_compartilhadas": 1467,
+    "registros_em_coordenadas_compartilhadas": 4162,
+    "maior_grupo": 59
+  },
+  "vinculo_sus": {
+    "arquivo": "STMG2601.dbc",
+    "competencia": "202601",
+    "registros_origem": 61602,
+    "correspondencias_cnes": 57740,
+    "sim": 14114,
+    "nao": 43626,
+    "nao_informado": 0,
+    "divergencias_municipais": 0
   }
 }

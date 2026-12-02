@@ -47,3 +47,19 @@ SELECT indexname, indexdef
 FROM pg_indexes
 WHERE schemaname = 'geosaude'
   AND indexdef ILIKE '%gist%';
+
+-- 6. Oferta por grupo jurídico (natureza jurídica, não atendimento SUS)
+SELECT grupo_natureza_juridica, COUNT(*) AS estabelecimentos
+FROM geosaude.estabelecimento GROUP BY grupo_natureza_juridica;
+
+-- 7. Coordenadas compartilhadas (CNES distintos, sem inferir vínculo empresarial)
+SELECT latitude, longitude, COUNT(*) AS quantidade
+FROM geosaude.estabelecimento
+GROUP BY latitude, longitude HAVING COUNT(*) > 1
+ORDER BY quantidade DESC LIMIT 20;
+
+-- 7. Vínculo cadastral SUS por grupo jurídico
+SELECT grupo_natureza_juridica, vinc_sus, COUNT(*) AS quantidade
+FROM geosaude.estabelecimento
+GROUP BY grupo_natureza_juridica, vinc_sus
+ORDER BY grupo_natureza_juridica, vinc_sus;

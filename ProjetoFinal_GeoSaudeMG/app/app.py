@@ -3,7 +3,7 @@ import math
 import os
 from contextlib import contextmanager
 
-from flask import Flask, jsonify, request, send_from_directory
+from flask import Flask, abort, jsonify, request, send_from_directory
 from psycopg2 import pool
 from psycopg2.extras import RealDictCursor
 
@@ -120,11 +120,15 @@ def municipalities():
                 m.cd_mun,
                 m.nome,
                 m.area_km2,
+                m.populacao,
+                m.ano_populacao,
+                m.populacao::numeric / NULLIF(m.area_km2, 0) AS densidade_demografica,
+                COUNT(e.id) * 10000.0 / NULLIF(m.populacao, 0) AS estabelecimentos_por_10_mil,
                 COUNT(e.id) AS estabelecimentos,
                 ST_AsGeoJSON(ST_Transform(m.geom, 4326)) AS geometry
             FROM geosaude.municipio m
             LEFT JOIN geosaude.estabelecimento e ON e.municipio_cd = m.cd_mun
-            GROUP BY m.cd_mun, m.nome, m.area_km2, m.geom
+            GROUP BY m.cd_mun, m.nome, m.area_km2, m.geom, m.populacao, m.ano_populacao
             ORDER BY m.nome
         """)
         rows = cur.fetchall()
@@ -139,6 +143,10 @@ def municipalities():
                 "nome": row["nome"],
                 "area_km2": float(row["area_km2"] or 0),
                 "estabelecimentos": row["estabelecimentos"],
+                "populacao": row["populacao"],
+                "ano_populacao": row["ano_populacao"],
+                "densidade_demografica": float(row["densidade_demografica"]) if row["densidade_demografica"] is not None else None,
+                "estabelecimentos_por_10_mil": float(row["estabelecimentos_por_10_mil"]) if row["estabelecimentos_por_10_mil"] is not None else None,
             },
         })
     return jsonify({"type": "FeatureCollection", "features": features})
@@ -148,7 +156,8 @@ def municipalities():
 def municipality_stats(cd_mun):
     with db_cursor() as cur:
         cur.execute("""
-            SELECT cd_mun, nome, area_km2
+            SELECT cd_mun, nome, area_km2, populacao, ano_populacao,
+                   populacao::numeric / NULLIF(area_km2, 0) AS densidade_demografica
             FROM geosaude.municipio
             WHERE cd_mun = %s
         """, (cd_mun,))
@@ -166,28 +175,50 @@ def municipality_stats(cd_mun):
         categories = cur.fetchall()
 
         cur.execute("""
-            SELECT COUNT(*) AS total
+            SELECT COUNT(*) AS total,
+                   COUNT(*) * 10000.0 / NULLIF(%s::numeric, 0) AS estabelecimentos_por_10_mil,
+                   %s::numeric / NULLIF(COUNT(*), 0) AS habitantes_por_estabelecimento
             FROM geosaude.estabelecimento
             WHERE municipio_cd = %s
-        """, (cd_mun,))
-        total = cur.fetchone()["total"]
+        """, (municipality["populacao"], municipality["populacao"], cd_mun))
+        indicators = cur.fetchone()
+        total = indicators["total"]
 
     return jsonify({
         "cd_mun": municipality["cd_mun"],
         "nome": municipality["nome"],
         "area_km2": float(municipality["area_km2"] or 0),
         "estabelecimentos": total,
+        "populacao": municipality["populacao"],
+        "ano_populacao": municipality["ano_populacao"],
+        "densidade_demografica": float(municipality["densidade_demografica"]) if municipality["densidade_demografica"] is not None else None,
+        "estabelecimentos_por_10_mil": float(indicators["estabelecimentos_por_10_mil"]) if indicators["estabelecimentos_por_10_mil"] is not None else None,
+        "habitantes_por_estabelecimento": float(indicators["habitantes_por_estabelecimento"]) if indicators["habitantes_por_estabelecimento"] is not None else None,
         "categorias": categories,
     })
+
+
+def sus_filter():
+    value = request.args.get("vinc_sus", "")
+    predicates = {"": "", "1": "e.vinc_sus IS TRUE", "0": "e.vinc_sus IS FALSE", "unknown": "e.vinc_sus IS NULL"}
+    if value not in predicates:
+        abort(400, description="Filtro de vínculo SUS inválido")
+    return predicates[value]
 
 
 def build_facility_filters():
     clauses = []
     params = []
+    if sus_filter():
+        clauses.append(sus_filter())
 
     municipio = request.args.get("municipio")
     categoria = request.args.get("categoria")
     q = (request.args.get("q") or "").strip()
+    grupo = request.args.get("grupo_natureza_juridica")
+    if grupo:
+        clauses.append("e.grupo_natureza_juridica = %s")
+        params.append(grupo)
 
     if municipio:
         clauses.append("e.municipio_cd = %s")
@@ -245,7 +276,9 @@ def facilities():
                 e.id, e.cnes, e.nome_fantasia, e.razao_social,
                 e.tipo, e.categoria, e.logradouro, e.numero,
                 e.bairro, e.telefone, e.municipio_cd, e.municipio_nome,
-                e.latitude, e.longitude
+                e.latitude, e.longitude, e.complemento, e.cep,
+                e.natureza_juridica, e.grupo_natureza_juridica, e.vinc_sus,
+                COUNT(*) OVER (PARTITION BY e.latitude, e.longitude) AS quantidade_local
             FROM geosaude.estabelecimento e
             {where}
             ORDER BY e.nome_fantasia NULLS LAST, e.id
@@ -261,6 +294,24 @@ def facilities():
     })
 
 
+@app.get("/api/estabelecimentos/<int:facility_id>/local")
+def facilities_at_location(facility_id):
+    clauses, params = build_facility_filters()
+    clauses.append("e.latitude = origin.latitude AND e.longitude = origin.longitude")
+    where = " AND ".join(clauses)
+    with db_cursor() as cur:
+        cur.execute(f"""
+            SELECT e.id, e.cnes, e.nome_fantasia, e.categoria, e.tipo,
+                   e.municipio_nome, e.latitude, e.longitude, e.logradouro,
+                   e.numero, e.complemento, e.cep, e.grupo_natureza_juridica, e.vinc_sus
+            FROM geosaude.estabelecimento e
+            JOIN geosaude.estabelecimento origin ON origin.id = %s
+            WHERE {where}
+            ORDER BY e.nome_fantasia NULLS LAST, e.id
+        """, (facility_id, *params))
+        return jsonify(cur.fetchall())
+
+
 @app.get("/api/search")
 def search():
     q = (request.args.get("q") or "").strip()
@@ -268,17 +319,19 @@ def search():
         return jsonify([])
     with db_cursor() as cur:
         term = f"%{q}%"
-        cur.execute("""
+        sus = sus_filter()
+        cur.execute(f"""
             SELECT
                 id, cnes, nome_fantasia, tipo, categoria,
-                municipio_nome, bairro, latitude, longitude
-            FROM geosaude.estabelecimento
-            WHERE nome_fantasia ILIKE %s
+                municipio_nome, bairro, latitude, longitude, vinc_sus
+            FROM geosaude.estabelecimento e
+            WHERE (nome_fantasia ILIKE %s
                OR razao_social ILIKE %s
                OR cnes ILIKE %s
                OR municipio_nome ILIKE %s
                OR tipo ILIKE %s
-               OR categoria ILIKE %s
+               OR categoria ILIKE %s)
+            {"AND " + sus if sus else ""}
             ORDER BY
                 CASE WHEN nome_fantasia ILIKE %s THEN 0 ELSE 1 END,
                 nome_fantasia NULLS LAST
@@ -298,6 +351,7 @@ def nearest():
     limit = max(1, min(as_int("limit", 10), 30))
     categoria = request.args.get("categoria")
     municipio = request.args.get("municipio")
+    grupo = request.args.get("grupo_natureza_juridica")
 
     clauses = ["ST_DWithin(e.geom::geography, p.g, %s)"]
     params = [lng, lat, radius_km * 1000]
@@ -308,6 +362,13 @@ def nearest():
     if municipio:
         clauses.append("e.municipio_cd = %s")
         params.append(municipio)
+
+    if grupo:
+        clauses.append("e.grupo_natureza_juridica = %s")
+        params.append(grupo)
+
+    if sus_filter():
+        clauses.append(sus_filter())
 
     params.append(limit)
     where = " AND ".join(clauses)
@@ -321,7 +382,8 @@ def nearest():
                 e.id, e.cnes, e.nome_fantasia, e.razao_social,
                 e.tipo, e.categoria, e.logradouro, e.numero,
                 e.bairro, e.telefone, e.municipio_cd, e.municipio_nome,
-                e.latitude, e.longitude,
+                e.latitude, e.longitude, e.complemento, e.cep,
+                e.natureza_juridica, e.grupo_natureza_juridica, e.vinc_sus,
                 ROUND((ST_Distance(e.geom::geography, p.g) / 1000.0)::numeric, 2) AS distancia_km
             FROM geosaude.estabelecimento e
             CROSS JOIN p
@@ -352,7 +414,8 @@ def facility_detail(facility_id):
         cur.execute(f"""
             SELECT
                 id, cnes, nome_fantasia, razao_social, tipo, categoria,
-                logradouro, numero, bairro, telefone,
+                logradouro, numero, bairro, telefone, complemento, cep,
+                natureza_juridica, grupo_natureza_juridica, vinc_sus,
                 municipio_cd, municipio_nome, latitude, longitude,
                 {distance} AS distancia_km
             FROM geosaude.estabelecimento

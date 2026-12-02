@@ -79,6 +79,26 @@
           </label>
 
           <label class="field">
+            <span>Natureza do estabelecimento</span>
+            <select id="legalGroupSelect">
+              <option value="">Todos</option>
+              <option value="Público">Público</option>
+              <option value="Privado">Privado</option>
+              <option value="Sem fins lucrativos">Sem fins lucrativos</option>
+            </select>
+          </label>
+
+          <label class="field">
+            <span>Vínculo com o SUS</span>
+            <select id="susSelect">
+              <option value="">Todos</option>
+              <option value="1">Vinculado ao SUS</option>
+              <option value="0">Não vinculado ao SUS</option>
+              <option value="unknown">Não informado</option>
+            </select>
+          </label>
+
+          <label class="field">
             <span>Raio a partir da residência</span>
             <select id="radiusSelect">
               <option value="2">2 km</option>
@@ -89,6 +109,19 @@
               <option value="100">100 km</option>
             </select>
           </label>
+        </section>
+
+        <section class="thematic-panel">
+          <div class="section-heading"><h2>Mapa temático</h2></div>
+          <label class="field"><span>Indicador municipal</span>
+            <select id="thematicMetricSelect">
+              <option value="estabelecimentos">Quantidade de estabelecimentos</option>
+              <option value="populacao">População estimada (2026)</option>
+              <option value="densidade_demografica">Densidade demográfica</option>
+              <option value="estabelecimentos_por_10_mil">Estabelecimentos por 10 mil hab.</option>
+            </select>
+          </label>
+          <p class="muted">Indicadores municipais totais, independentes dos filtros de pontos.</p>
         </section>
 
         <section id="municipalityProfile" class="municipality-panel hidden"></section>

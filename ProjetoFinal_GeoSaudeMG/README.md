@@ -12,14 +12,18 @@ A interface foi concebida como uma prova de conceito de produto: o uso normal ac
 - mapa temático dos 853 municípios de Minas Gerais;
 - nome do município sob o cursor em indicador fixo, sem bloquear os pontos de saúde;
 - estabelecimentos de saúde reais cadastrados no CNES;
-- filtro por município e categoria de serviço;
+- filtro por município, categoria de serviço e grupo jurídico (público, privado ou sem fins lucrativos);
+- filtro independente de vínculo SUS (DATASUS, janeiro/2026);
+- endereço cadastral com complemento e CEP, natureza jurídica oficial;
+- marcador numerado para coordenadas exatamente iguais, com lista de CNES independentes;
 - pesquisa por nome, município, tipo ou CNES;
 - residência definida por geolocalização ou clique no mapa;
 - ranking dos estabelecimentos mais próximos dentro de um raio escolhido;
 - distância em linha reta calculada no PostGIS;
 - linha visual entre residência e estabelecimento selecionado;
 - áreas de cobertura de 2, 5 e 10 km com `ST_Buffer`;
-- perfil municipal com quantidade de estabelecimentos e distribuição por categoria;
+- perfil municipal com população estimada de 2026, área, densidade demográfica, estabelecimentos por 10 mil habitantes e habitantes por estabelecimento;
+- quatro indicadores selecionáveis no mapa temático, com legenda correspondente;
 - comparação de até três estabelecimentos;
 - persistência da residência apenas no `localStorage` do navegador;
 - pgAdmin opcional para inspeção acadêmica do banco.
@@ -32,11 +36,21 @@ A base inclui a malha municipal de Minas Gerais já preparada. Referência da fo
 
 https://www.ibge.gov.br/geociencias/organizacao-do-territorio/malhas-territoriais.html
 
+### IBGE — Estimativas de população 2026
+
+O recorte local `data/populacao_mg_2026.csv` contém os 853 municípios mineiros, cruzados pelo código IBGE, com referência de 01/07/2026. Total: 21.460.311 habitantes. Os indicadores combinam população 2026, área calculada no PostGIS e CNES filtrado de janeiro/2026; não representam capacidade ou acesso assistencial.
+
+https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx
+
 ### Ministério da Saúde — CNES/OpenDataSUS
 
 A base local inclui 57.740 registros selecionados do CNES de janeiro de 2026, após revisão de coordenadas, duplicidades e tipos sem ponto fixo de atendimento. Consultórios isolados permanecem em categoria própria. Consulte `data/README.md` para critérios e limitações. O CSV nacional não é necessário na execução:
 
 https://dadosabertos.saude.gov.br/dataset/cnes_estabelecimentos_cadastrados
+
+### DATASUS — vínculo SUS
+
+`STMG2601.dbc` (CNES ST, MG, janeiro/2026), obtido em https://datasus.saude.gov.br/transferencia-de-arquivos/. Cruzamento por CNES com validação do município: 57.740 correspondências, 14.114 vinculados, 43.626 não vinculados. Apenas o campo `vinc_sus` é incorporado; não há dados pessoais adicionais.
 
 ### OpenStreetMap
 
@@ -86,7 +100,7 @@ O script:
 1. escolhe portas livres;
 2. constrói as imagens;
 3. inicia o PostGIS;
-4. importa os arquivos locais IBGE e CNES em uma transação;
+4. importa os arquivos locais IBGE (malha e população) e CNES em uma transação;
 5. valida os dados;
 6. inicia a aplicação;
 7. exibe e tenta abrir o endereço do portal.
@@ -148,6 +162,17 @@ A localização definida como residência não é enviada para uma tabela de usu
 
 Após executar `./start.sh`, rode `python3 tests/test_api.py http://localhost:8080` (ajuste a porta se necessário).
 
-## Próxima evolução
+## Limitações e escopo final
 
-O projeto foi estruturado para permitir, sem alterar o MVP atual, a inclusão futura de malha viária OpenStreetMap + pgRouting para comparar distância em linha reta com menor caminho pela rede de vias.
+- A distância é exclusivamente em linha reta. Não há roteamento.
+- O grupo jurídico é independente do vínculo SUS. O vínculo cadastral não garante atendimento imediato ou de todas as especialidades.
+- Coordenadas iguais não comprovam endereço ou vínculo jurídico comum. O agrupamento não altera os pontos nem elimina CNES. Não há clustering por distância: o mapa mantém o limite de 2.500 registros por consulta e recomenda aproximar o zoom quando truncado.
+- Filtros afetam os pontos do mapa, os grupos sobrepostos e a lista de próximos. A busca global respeita apenas o filtro SUS; indicadores municipais permanecem independentes dos filtros.
+- Bairro não consta no arquivo original; complemento e CEP são exibidos conforme disponíveis.
+- As bases são locais; o Leaflet e os tiles do mapa-base ainda precisam de internet. Credenciais Docker são destinadas ao ambiente acadêmico local, não à produção.
+
+## Entrega
+
+`docs/DOCUMENTACAO.md` descreve o modelo e o dicionário de dados; `docs/RELATORIO.tex` é o fonte do relatório; `docs/APRESENTACAO.md` é o roteiro de até 10 minutos. `sql/consultas_demonstracao.sql` reúne consultas para a apresentação.
+
+Antes do envio, publicar o repositório, substituir o marcador de URL no relatório pelo link real e conferir os integrantes. Compilar o PDF do relatório e verificar o acesso ao repositório.

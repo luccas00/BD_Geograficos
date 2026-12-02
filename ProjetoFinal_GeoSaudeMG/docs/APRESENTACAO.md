@@ -26,20 +26,20 @@ Explicar:
 - municípios são polígonos do IBGE;
 - estabelecimentos são pontos do CNES;
 - Docker reproduz todo o ambiente;
-- o município de cada unidade é validado pela própria geometria.
+- a posição é conferida na preparação dos dados; o vínculo cadastral usa o código IBGE.
 
 ## 3. Demonstração principal — Thiago
 
 1. abrir o portal;
 2. mostrar o mapa temático de MG;
-3. selecionar um município;
-4. mostrar o perfil municipal;
+3. selecionar um município e alternar o indicador temático;
+4. mostrar população, densidade e estabelecimentos por 10 mil habitantes;
 5. definir residência por clique no mapa;
-6. escolher uma categoria e um raio;
+6. escolher uma categoria, grupo jurídico e raio;
 7. mostrar a lista das unidades mais próximas;
-8. selecionar uma unidade e destacar a linha até a residência;
+8. selecionar uma unidade, mostrar endereço/CEP e natureza jurídica, e destacar a linha até a residência;
 9. exibir cobertura de 5 km;
-10. selecionar duas ou três unidades e abrir a comparação.
+10. mostrar um marcador de localização compartilhada e selecionar um CNES; se houver tempo, abrir a comparação.
 
 ## 4. Banco geográfico — Thiago
 
@@ -58,6 +58,6 @@ Destacar que o cálculo de proximidade acontece no PostGIS, e não apenas no Jav
 
 Limitação atual:
 
-> A versão atual calcula distância em linha reta. Como evolução, a rede viária do OpenStreetMap pode ser incorporada com pgRouting para calcular rotas reais.
+> A versão atual calcula distância em linha reta. Não há roteamento; grupo jurídico é independente do vínculo SUS (DATASUS, janeiro/2026) e o raio não mede capacidade assistencial.
 
 Fechar reforçando que o sistema usa dados públicos reais e entrega um caso de uso completo de banco de dados geográfico, da ingestão à visualização.

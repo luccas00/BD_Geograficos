@@ -1,1 +1,1 @@
-GeoSaúde MG v6 - indicador municipal fixo e prioridade dos pontos de saúde
+GeoSaúde MG v10 - vínculo SUS (DATASUS STMG2601) e filtros integrados

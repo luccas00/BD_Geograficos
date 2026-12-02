@@ -1,96 +1,76 @@
-# Documentação funcional e técnica — GeoSaúde MG
+# Documentação técnica — GeoSaúde MG V10
 
-## 1. Problema
+## Problema e solução
 
-A presença de um estabelecimento de saúde em um município não informa, por si só, quão próximo esse serviço está de uma residência ou como a oferta está distribuída territorialmente. O GeoSaúde MG permite explorar espacialmente os estabelecimentos cadastrados no CNES dentro de Minas Gerais e responder perguntas de proximidade e distribuição.
+Localizar estabelecimentos de saúde próximos a uma residência e explorar sua distribuição nos municípios mineiros. O portal web utiliza Flask, Leaflet, PostgreSQL/PostGIS e dados públicos locais de IBGE/CNES. Não calcula rotas nem garante disponibilidade de atendimento.
 
-## 2. Objetivo
-
-Disponibilizar uma interface cartográfica simples para:
-
-- identificar estabelecimentos próximos de uma residência;
-- comparar distâncias em linha reta;
-- filtrar serviços por tipo e município;
-- visualizar concentração de estabelecimentos por município;
-- analisar áreas de cobertura simples;
-- comparar estabelecimentos selecionados.
-
-## 3. Dados
-
-### Município
-
-Fonte: malha municipal do IBGE fornecida ao projeto.
-
-Atributos principais:
-
-- `cd_mun`;
-- `nome`;
-- `area_km2`;
-- `geom` — `MultiPolygon`, SRID 4674.
-
-### Estabelecimento
-
-Fonte: CNES/OpenDataSUS 2026.
-
-Atributos principais:
-
-- CNES;
-- nome fantasia;
-- razão social;
-- tipo e categoria;
-- endereço;
-- município associado espacialmente;
-- latitude/longitude;
-- `geom` — `Point`, SRID 4326.
-
-## 4. Modelo espacial
+## Modelo geográfico
 
 ```text
-MUNICIPIO (MultiPolygon)
-    1
-    │ contém espacialmente
-    N
-ESTABELECIMENTO (Point)
+MUNICIPIO (MultiPolygon, EPSG:4674)
+  PK cd_mun
+  1 ───────── N ESTABELECIMENTO (Point, EPSG:4326)
+                 FK municipio_cd; UNIQUE cnes
 ```
 
-A relação entre estabelecimento e município é calculada por geometria durante a carga, não apenas por código textual.
+A chave estrangeira referencia o município declarado no CNES. A preparação offline verifica a posição contra os polígonos; pequenas divergências (163) são mantidas. A consulta de demonstração com `ST_Covers` verifica a associação espacial, sem confundi-la com a relação cadastral. `carga_dados` registra fonte, referência, URL, data de carga e contagem.
 
-## 5. Consultas principais
+### Dicionário de dados
 
-### Unidade mais próxima
+| Município | Tipo | Descrição |
+|---|---|---|
+| cd_mun | varchar(7) | Código IBGE, chave primária |
+| nome | varchar(120) | Nome municipal |
+| area_km2 | numeric | Área calculada no PostGIS |
+| populacao | integer | Estimativa IBGE |
+| ano_populacao | smallint | Ano da estimativa (2026) |
+| geom | MultiPolygon 4674 | Malha municipal |
 
-O ponto da residência é construído em WGS 84 e convertido para `geography`. `ST_DWithin` reduz a busca ao raio selecionado e `ST_Distance` ordena os resultados.
+| Estabelecimento | Tipo | Descrição |
+|---|---|---|
+| id | bigserial | Chave primária interna |
+| cnes | varchar(20) | Código CNES único |
+| nome_fantasia / razao_social | varchar(220) | Identificação cadastral |
+| tipo / categoria | varchar(180) / varchar(80) | Tipo CNES e categoria derivada |
+| logradouro / numero | varchar(220) / varchar(80) | Endereço cadastrado |
+| bairro | varchar(160) | Não consta na fonte; vazio |
+| complemento / cep | text / varchar(8) | Complemento e CEP normalizado |
+| telefone | varchar(120) | Telefone cadastral |
+| natureza_juridica / grupo_natureza_juridica | text / text | Código e descrição oficiais; grupo normalizado |
+| vinc_sus | boolean, anulável | Vínculo cadastral SUS do DATASUS ST (202601) |
+| municipio_cd / municipio_nome | varchar(7) / varchar(120) | Município declarado, chave estrangeira e nome |
+| latitude / longitude | double precision | Coordenadas originais |
+| geom | Point 4326 | Posição geográfica |
 
-### Área de cobertura
+## Operações espaciais
 
-`ST_Buffer` é aplicado sobre `geography`, portanto o raio é informado em metros. O polígono resultante volta ao frontend em GeoJSON.
+- `ST_DWithin` com `geography`: filtro por raio em metros.
+- `ST_Distance` com `geography`: distância geodésica em linha reta, exibida em km.
+- `ST_Buffer` com `geography`: círculo de proximidade (não cobertura assistencial oficial).
+- `ST_Transform`, `ST_Covers`: compatibilização de SRID e relação ponto-polígono em consulta de demonstração.
+- `ST_Area`: área territorial em km².
+- GiST de geometria e `geography`, índices B-tree para grupo jurídico, posição, município e categoria.
 
-### Mapa temático
+## API e comportamento
 
-A API agrega a quantidade de estabelecimentos por município e devolve os limites municipais simplificados apenas para visualização.
+| Rota GET | Resultado |
+|---|---|
+| `/api/health`, `/api/summary` | Saúde do banco, totais e fontes |
+| `/api/municipios`, `/api/municipios/list` | GeoJSON e lista de municípios |
+| `/api/municipios/<cd_mun>/stats` | Perfil, população e indicadores |
+| `/api/estabelecimentos` | Pontos filtrados, contagem de CNES na mesma posição |
+| `/api/estabelecimentos/<id>` | Detalhes, endereço e distância opcional |
+| `/api/estabelecimentos/<id>/local` | CNES distintos na mesma coordenada, com os filtros atuais |
+| `/api/estabelecimentos/<id>/coverage` | Buffer em GeoJSON |
+| `/api/nearest` | Ranking de proximidade |
+| `/api/search` | Busca global |
 
-## 6. Interface
+Os filtros de pontos e proximidade incluem município, categoria, grupo jurídico, vínculo SUS e raio (quando há residência). A busca global respeita apenas o filtro SUS; as estatísticas municipais permanecem independentes. A consulta de pontos usa a janela visível e limite de registros; a lista de coordenadas compartilhadas não sofre esse limite. O marcador numerado não agrupa pontos diferentes por distância e não move coordenadas.
 
-O produto não expõe conceitos acadêmicos na tela principal. O usuário encontra:
+## Dados e validação
 
-- busca global;
-- definição de residência;
-- filtros;
-- ranking de proximidade;
-- mapa temático;
-- perfil municipal;
-- painel de detalhes;
-- comparação.
+Malha de 853 municípios, população estimada em 01/07/2026 e 57.740 CNES ativos selecionados da competência janeiro/2026. Os arquivos preparados, critérios e contagens estão em `data/`. Não há download das bases em tempo de execução. População e estabelecimento são de referências temporais diferentes; os indicadores descrevem cadastros selecionados, não capacidade assistencial.
 
-A contextualização acadêmica e os autores ficam em "Sobre o projeto".
+## Testes e entrega
 
-## 7. Limitações
-
-- a distância atual é geodésica/em linha reta e não considera a rede viária;
-- a qualidade do ponto depende das coordenadas cadastradas no CNES;
-- o mapa-base depende do serviço público de tiles do OpenStreetMap;
-- a carga inicial depende da disponibilidade das fontes públicas.
-
-## 8. Evolução futura
-
-Importar a rede viária do OpenStreetMap para PostGIS/pgRouting e calcular menor caminho entre residência e estabelecimento, comparando distância linear e distância pela rede.
+Após `./start.sh`, executar `python3 tests/test_api.py http://localhost:8080`. Conferir manualmente: hover do município, filtros combinados e limpeza dos filtros; residência arrastável, ranking e distância; detalhes, comparação, cobertura e quatro indicadores temáticos; marcador numerado e abertura de cada CNES; zoom e layout. O mapa-base precisa de internet. As coordenadas da residência não são persistidas no banco, mas são enviadas como parâmetros de consulta à API local.
