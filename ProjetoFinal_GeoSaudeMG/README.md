@@ -171,8 +171,3 @@ Após executar `./start.sh`, rode `python3 tests/test_api.py http://localhost:80
 - Bairro não consta no arquivo original; complemento e CEP são exibidos conforme disponíveis.
 - As bases são locais; o Leaflet e os tiles do mapa-base ainda precisam de internet. Credenciais Docker são destinadas ao ambiente acadêmico local, não à produção.
 
-## Entrega
-
-`docs/DOCUMENTACAO.md` descreve o modelo e o dicionário de dados; `docs/RELATORIO.tex` é o fonte do relatório; `docs/APRESENTACAO.md` é o roteiro de até 10 minutos. `sql/consultas_demonstracao.sql` reúne consultas para a apresentação.
-
-Antes do envio, publicar o repositório, substituir o marcador de URL no relatório pelo link real e conferir os integrantes. Compilar o PDF do relatório e verificar o acesso ao repositório.
