@@ -7,6 +7,8 @@ Aplicação geográfica para exploração da distribuição e da proximidade de 
 
 A interface foi concebida como uma prova de conceito de produto: o uso normal acontece no navegador; PostgreSQL/PostGIS e as ferramentas administrativas ficam no backend.
 
+Apresentacao: https://www.youtube.com/watch?v=5KzfejUs0uo
+
 ## Funcionalidades
 
 - mapa temático dos 853 municípios de Minas Gerais;
