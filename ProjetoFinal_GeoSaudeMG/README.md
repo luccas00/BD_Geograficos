@@ -86,47 +86,68 @@ Serviços Docker:
 - acesso à internet na primeira construção para obter imagens e dependências Docker (os dados IBGE/CNES já estão incluídos);
 - navegador com acesso à internet para carregar o mapa-base OpenStreetMap/Leaflet.
 
-## Executar
+## Executar (Windows, macOS e Linux)
 
-No macOS ou Linux:
+1. Instale e inicie o Docker Desktop (Windows/macOS) ou Docker Engine com Compose v2 (Linux). No Windows, utilize Linux containers.
+2. Extraia o ZIP ou clone o repositório. Mantenha as pastas `app`, `importer`, `sql` e `data` na raiz do projeto.
+3. Execute o comando correspondente ao seu sistema operacional.
 
-```bash
-chmod +x start.sh reset.sh stop.sh admin.sh
-./start.sh
+### Windows
+
+Dê dois cliques em `start.bat` na pasta do projeto ou, no PowerShell/CMD aberto nessa pasta, execute:
+
+```powershell
+.\start.bat
 ```
 
-O script:
+Não é necessário instalar Git Bash, WSL como terminal, Python ou PostgreSQL separadamente. O script usa o Windows PowerShell já disponível no Windows. O Docker Desktop pode utilizar WSL 2 internamente, conforme sua instalação.
 
-1. escolhe portas livres;
-2. constrói as imagens;
-3. inicia o PostGIS;
-4. importa os arquivos locais IBGE (malha e população) e CNES em uma transação;
-5. valida os dados;
-6. inicia a aplicação;
-7. exibe e tenta abrir o endereço do portal.
+### macOS e Linux
 
-A porta padrão da aplicação é `8080`, mas outra porta é escolhida automaticamente caso ela esteja ocupada.
+Abra um terminal na raiz do projeto e execute:
+
+```bash
+bash start.sh
+```
+
+Não é necessário executar `chmod` quando o script é chamado com `bash`. Se desejar usar `./start.sh`, conceda permissão com `chmod +x start.sh stop.sh reset.sh admin.sh`.
+
+### O que acontece na inicialização
+
+O script de cada sistema operacional:
+
+1. verifica o Docker e libera as portas dos containers do próprio projeto, preservando os volumes;
+2. escolhe portas livres e registra a configuração em `.env`;
+3. constrói as imagens;
+4. inicia o PostGIS;
+5. importa os arquivos locais IBGE (malha e população) e CNES em uma transação;
+6. verifica o código de saída do importador;
+7. inicia a aplicação e aguarda o healthcheck;
+8. exibe e tenta abrir o endereço do portal.
+
+A porta padrão da aplicação é `8080`, mas outra porta é escolhida automaticamente caso ela esteja ocupada. Use a URL exibida no terminal, normalmente http://localhost:8080.
 
 ## Comandos úteis
 
-Parar sem apagar os dados:
+| Operação | Windows (PowerShell/CMD) | macOS / Linux |
+| --- | --- | --- |
+| Iniciar | `.\start.bat` | `bash start.sh` |
+| Parar sem apagar dados | `.\stop.bat` | `bash stop.sh` |
+| Recriar banco do zero | `.\reset.bat` | `bash reset.sh` |
+| Abrir pgAdmin | `.\admin.bat` | `bash admin.sh` |
+| Ver containers | `docker compose ps -a` | `docker compose ps -a` |
+| Ver logs do importador | `docker compose logs importer` | `docker compose logs importer` |
+| Ver logs da aplicação | `docker compose logs app` | `docker compose logs app` |
 
-```bash
-./stop.sh
-```
+**Atenção:** o reset remove os volumes e dados locais. No Windows, o script solicita confirmação. Após o reset, execute novamente o script de inicialização.
 
-Recriar todo o banco e executar uma carga limpa:
+### Problemas comuns
 
-```bash
-./reset.sh
-./start.sh
-```
-
-Abrir o pgAdmin opcional:
-
-```bash
-./admin.sh
-```
+- **Docker não está disponível:** abra o Docker Desktop, aguarde o engine iniciar e execute novamente o script. No Linux, verifique o serviço Docker e suas permissões.
+- **`/app/import.sh: line 2: set: pipefail` ou erros com `\r`:** os scripts Bash devem usar LF. O `.gitattributes` preserva LF no Git e o Dockerfile do importador normaliza CRLF durante o build. Execute o script atualizado; se necessário, execute `docker compose build --no-cache importer` e inicie novamente. Não é necessário apagar o banco.
+- **Arquivos indisponíveis no Windows:** confirme que a pasta do projeto está acessível ao Docker Desktop, especialmente se estiver em uma unidade externa ou de rede.
+- **A aplicação não iniciou:** confira `docker compose ps -a` e os logs do serviço indicado pelo script.
+- **Mapa-base não aparece:** confirme a conexão com a internet. Os dados IBGE/CNES já estão incluídos, mas os tiles e o Leaflet são externos.
 
 Credenciais do pgAdmin:
 
@@ -143,7 +164,7 @@ Usuário: postgres
 Senha: postgres
 ```
 
-A porta PostgreSQL do host é exibida pelo `start.sh` e gravada localmente no arquivo `.env`.
+A porta PostgreSQL do host é exibida pelo script de inicialização e gravada localmente no arquivo `.env`.
 
 ## Operações espaciais utilizadas
 
@@ -160,7 +181,7 @@ A localização definida como residência não é enviada para uma tabela de usu
 
 ## Teste integrado
 
-Após executar `./start.sh`, rode `python3 tests/test_api.py http://localhost:8080` (ajuste a porta se necessário).
+Após iniciar o sistema, execute `python3 tests/test_api.py http://localhost:8080` (macOS/Linux) ou `py -3 tests/test_api.py http://localhost:8080` (Windows). Ajuste a porta se necessário. Python no host é opcional, necessário apenas para executar esse teste.
 
 ## Limitações e escopo final
 

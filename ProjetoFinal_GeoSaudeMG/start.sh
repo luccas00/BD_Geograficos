@@ -13,17 +13,26 @@ port_in_use() {
     nc -z localhost "$port" >/dev/null 2>&1
     return $?
   fi
-  return 1
+  (echo > /dev/tcp/127.0.0.1/"$port") >/dev/null 2>&1
 }
 
 free_port() {
   local port="$1"
-  while port_in_use "$port"; do port=$((port + 1)); done
+  while port_in_use "$port"; do
+    port=$((port + 1))
+    if [ "$port" -gt 65535 ]; then echo "ERRO: nenhuma porta livre." >&2; return 1; fi
+  done
   echo "$port"
 }
 
-# Libera as portas do próprio projeto antes de recalculá-las.
-docker compose --profile admin down --remove-orphans >/dev/null 2>&1 || true
+# Confere Docker antes de alterar o ambiente.
+if ! command -v docker >/dev/null 2>&1 || ! docker compose version >/dev/null 2>&1 || ! docker info >/dev/null 2>&1; then
+  echo "ERRO: inicie o Docker e verifique o Docker Compose v2." >&2
+  exit 1
+fi
+
+# Libera as portas do próprio projeto antes de recalculá-las (preserva volumes).
+docker compose --profile admin down --remove-orphans
 
 APP_PORT=$(free_port 8080)
 DB_PORT=$(free_port 55433)
@@ -54,11 +63,12 @@ echo "[3/4] Carregando dados públicos IBGE + CNES..."
 docker compose up -d importer
 IMPORTER_ID=$(docker compose ps -a -q importer)
 
-docker compose logs -f importer &
-LOG_PID=$!
+if [ -z "$IMPORTER_ID" ]; then
+  echo "ERRO: container do importador não encontrado." >&2
+  exit 1
+fi
+docker logs -f "$IMPORTER_ID"
 IMPORT_EXIT=$(docker wait "$IMPORTER_ID")
-kill "$LOG_PID" >/dev/null 2>&1 || true
-wait "$LOG_PID" 2>/dev/null || true
 
 if [ "$IMPORT_EXIT" != "0" ]; then
   echo ""
@@ -68,14 +78,24 @@ if [ "$IMPORT_EXIT" != "0" ]; then
 fi
 
 echo "[4/4] Iniciando aplicação..."
-docker compose up -d app
+docker compose up -d --no-deps app
 
 URL="http://localhost:$APP_PORT"
-if command -v curl >/dev/null 2>&1; then
-  for _ in $(seq 1 30); do
-    if curl -fsS "$URL/api/health" >/dev/null 2>&1; then break; fi
-    sleep 1
-  done
+APP_ID=$(docker compose ps -q app)
+if [ -z "$APP_ID" ]; then
+  echo "ERRO: container da aplicação não encontrado." >&2
+  exit 1
+fi
+READY=0
+for _ in $(seq 1 60); do
+  STATUS=$(docker inspect --format '{{.State.Health.Status}}' "$APP_ID")
+  if [ "$STATUS" = "healthy" ]; then READY=1; break; fi
+  if [ "$STATUS" = "unhealthy" ]; then break; fi
+  sleep 2
+done
+if [ "$READY" != "1" ]; then
+  echo "ERRO: aplicação não ficou saudável. Consulte: docker compose logs app" >&2
+  exit 1
 fi
 echo ""
 echo "=============================================="
@@ -94,6 +114,7 @@ echo "Para abrir pgAdmin opcionalmente: ./admin.sh"
 echo "=============================================="
 
 case "$(uname -s)" in
+  MINGW*|MSYS*|CYGWIN*) cmd.exe //c start "" "$URL" >/dev/null 2>&1 || true ;;
   Darwin) open "$URL" >/dev/null 2>&1 || true ;;
   Linux)
     if command -v xdg-open >/dev/null 2>&1; then
